@@ -171,6 +171,7 @@ export const industryGuides: Record<string, IndustryGuide> = {
       "Be ready to explain the numbers you produced and the decisions they informed, not just the teams you sat in.",
     ],
     relatedGuides: [
+      { slug: "finance-staffing-chicago", label: "Finance Staffing in Chicago: How to Hire" },
       { slug: "chicago-salary-guide-2026-what-skilled-roles-pay", label: "Chicago Salary Guide 2026" },
       { slug: "evaluating-staffing-agencies-permanent-placements", label: "Evaluating an Agency for Permanent Placement" },
     ],
