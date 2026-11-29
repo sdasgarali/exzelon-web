@@ -7,7 +7,9 @@ import { site } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Us",
+  // "Contact Us" (36 characters with the brand) spent the SERP line on a word nobody
+  // searches alone; name the service, the market and the intent instead.
+  title: "Contact Exzelon — Chicago Staffing and Recruiting Agency",
   description: "Reach Exzelon's Chicago recruiting team by phone, email or the contact form — for hiring briefs, applications, and questions about open roles.",
   path: "/contact",
 });
