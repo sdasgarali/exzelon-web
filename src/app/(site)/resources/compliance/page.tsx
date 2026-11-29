@@ -8,9 +8,13 @@ import { CtaBanner } from "@/components/cta-banner";
 import { complianceItems } from "@/content/site-content";
 import { pageMetadata } from "@/lib/seo";
 
+// The title was a bare "Compliance": this page is linked from the footer of every route, so
+// it is one of the most-crawled URLs on the site, and it was the only indexable page whose
+// title carried no query term. It now names the market and the work.
 export const metadata: Metadata = pageMetadata({
-  title: "Compliance",
-  description: "How Exzelon handles licensing, credentialing, background screening, and industry standards for every placement.",
+  title: "Staffing Compliance in Chicago: Licensing and Screening",
+  description:
+    "How Exzelon verifies licences at the primary source, runs background and I-9 checks, and keeps each placement's credentials current and audit-ready.",
   path: "/resources/compliance",
 });
 
@@ -44,6 +48,102 @@ export default function CompliancePage() {
             </MotionItem>
           ))}
         </StaggerGroup>
+      </Section>
+
+      {/* What the pillars mean when they are actually run. Written as process, not as claims:
+          no certifications, audit results or client names are asserted anywhere below. */}
+      <Section className="bg-sand-50">
+        <SectionHeading
+          eyebrow="In practice"
+          title="What each check actually involves"
+          description="Compliance language is easy to write and hard to prove. Here is what those six checks mean when we run them."
+        />
+        <div className="mx-auto mt-12 max-w-3xl space-y-8 leading-relaxed text-slate-600">
+          <div>
+            <h3 className="text-lg font-bold text-ink-900">License verification at the primary source</h3>
+            <p className="mt-2">
+              A licence number typed into a form proves nothing. We check against the register that
+              issues it — the state licensing board for nurses and clinicians, the municipal or
+              county register for trades that license locally, the issuing body for a specialty
+              certification — and the licence number, the jurisdiction and the expiry date are
+              recorded on the candidate&apos;s file. If a register cannot be checked independently,
+              the credential stays unverified and is not presented.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-ink-900">Licensing is local, not national</h3>
+            <p className="mt-2">
+              Where the work happens decides which credential matters. Electricians in Illinois are
+              licensed largely at the municipal level rather than by the state, so a journeyman card
+              from one city does not automatically travel to a site in another. Nurses are licensed
+              by the board of the state they practise in. Professional engineers are licensed by
+              state board, and a PE does not cross a state line until the comity application clears.
+              For any role carrying a credential, the first question on a brief is which jurisdiction
+              governs the site — not what the CV says.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-ink-900">Background screening scoped to the role</h3>
+            <p className="mt-2">
+              Screening is set by the client and the role rather than applied uniformly: criminal
+              history at county, state or national level, employment and reference checks, motor
+              vehicle records for driving roles, drug testing and occupational-health steps where
+              the worksite requires them. What matters commercially is that the scope is agreed in
+              writing before the search starts, because a candidate who clears one scope and fails a
+              wider one costs everyone a fortnight.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-ink-900">Right-to-work and I-9</h3>
+            <p className="mt-2">
+              Employment eligibility is confirmed with the Form I-9 and the documents it requires,
+              completed inside the legal window after the start date rather than after the first
+              invoice. Where a client is enrolled in E-Verify, that step runs as part of onboarding
+              so the case is closed before the placement is billed.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-ink-900">Credentialing that stays current</h3>
+            <p className="mt-2">
+              In healthcare and other regulated settings a credential that lapses mid-assignment
+              stops the placement. Files carry expiry dates for licences, certifications,
+              immunisation records and required training, and those dates are tracked so renewals
+              are chased before they fall due rather than after a compliance officer asks for them.
+            </p>
+          </div>
+        </div>
+      </Section>
+
+      <Section>
+        <div className="mx-auto max-w-3xl">
+          <h2 className="text-2xl font-bold text-ink-900">Questions worth asking any staffing vendor</h2>
+          <p className="mt-3 leading-relaxed text-slate-600">
+            The answers separate an agency that runs a compliance process from one that inherits
+            whatever paperwork the candidate happened to have. Ask these before the first placement:
+          </p>
+          <ul className="mt-6 space-y-3 leading-relaxed text-slate-600">
+            <li className="flex gap-3">
+              <Icon name="badge-check" className="mt-1 h-4 w-4 shrink-0 text-brand-600" />
+              <span>Who verifies the licence, against which register, and where is that recorded?</span>
+            </li>
+            <li className="flex gap-3">
+              <Icon name="badge-check" className="mt-1 h-4 w-4 shrink-0 text-brand-600" />
+              <span>How are expiry dates tracked, and who tells you when one is about to lapse?</span>
+            </li>
+            <li className="flex gap-3">
+              <Icon name="badge-check" className="mt-1 h-4 w-4 shrink-0 text-brand-600" />
+              <span>What is the screening scope in writing, and who absorbs the cost if it has to widen?</span>
+            </li>
+            <li className="flex gap-3">
+              <Icon name="badge-check" className="mt-1 h-4 w-4 shrink-0 text-brand-600" />
+              <span>Who employs the worker — the agency or you — and whose insurance covers the site?</span>
+            </li>
+            <li className="flex gap-3">
+              <Icon name="badge-check" className="mt-1 h-4 w-4 shrink-0 text-brand-600" />
+              <span>Where do candidate and client records live, who can read them, and how long are they kept?</span>
+            </li>
+          </ul>
+        </div>
       </Section>
 
       <Section className="bg-sand-50">
