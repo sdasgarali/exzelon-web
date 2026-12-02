@@ -160,7 +160,9 @@ export function articleMetadata({
   return {
     title: { absolute: headline },
     description,
-    alternates: { canonical: url },
+    // Advertise the RSS feed from every article, not just the blog index: a reader or
+    // aggregator that lands on a post via search has no other way to discover it.
+    alternates: { canonical: url, types: { "application/rss+xml": `${site.url}/feed.xml` } },
     openGraph: {
       type: "article",
       title: headline,
