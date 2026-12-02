@@ -9,10 +9,19 @@ import { site } from "@/lib/site";
  * gives feed readers, aggregators and AI crawlers a dated, machine-readable list of the published
  * posts — the same URLs the sitemap carries, with their real publication dates.
  *
- * Posts live in Mongo, so the feed is regenerated hourly rather than baked at build time (the
- * build can run without a database and would then emit an empty channel).
+ * Posts live in Mongo, so the feed is rendered per request rather than baked at build time. A
+ * cached copy froze at its last render: measured live 2026-12-02, `/feed.xml` listed 30 items
+ * while the sitemap (already `force-dynamic`) listed 33 — the newest three guides were missing
+ * from the feed that aggregators and AI crawlers actually read.
  */
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
+
+/** Publication date used for ordering and `pubDate` (falls back to the insert time). */
+function publishedDate(post: Record<string, unknown>): Date {
+  const value = (post.publishedAt ?? post.createdAt) as string | undefined;
+  const date = value ? new Date(value) : new Date(0);
+  return Number.isNaN(date.getTime()) ? new Date(0) : date;
+}
 
 const escapeXml = (value: string) =>
   value
@@ -23,8 +32,14 @@ const escapeXml = (value: string) =>
     .replace(/'/g, "&apos;");
 
 export async function GET() {
-  const posts = await listPublishedPosts();
+  // Newest first: `listPublishedPosts` pins `featured` posts to the top for the blog and home
+  // page, which is a UI decision. In a feed it puts three August posts ahead of November ones,
+  // so readers that trust item order (rather than sorting by pubDate) see a stale timeline.
+  const posts = [...(await listPublishedPosts())].sort(
+    (a, b) => publishedDate(b).getTime() - publishedDate(a).getTime(),
+  );
   const feedUrl = `${site.url}/feed.xml`;
+  const lastBuild = publishedDate(posts[0] ?? {}).toUTCString();
 
   const items = posts
     .map((post) => {
@@ -55,6 +70,7 @@ export async function GET() {
       "Practical hiring and career guides from Exzelon's Chicago recruiters — how staffing works, what roles pay, and how to hire in the metro.",
     )}</description>
     <language>en-us</language>
+    <lastBuildDate>${lastBuild}</lastBuildDate>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />
 ${items}
   </channel>
