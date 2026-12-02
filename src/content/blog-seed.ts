@@ -2794,4 +2794,95 @@ Most accounting hires who fail do not fail on technical ability; they fail becau
 
 If a seat is open now, [tell us which close the person has to own and which system they have to run](/contact). That brief takes one call, and the shortlist is built against it rather than against a job title.`,
   },
+  {
+    slug: "marketing-staffing-chicago",
+    title: "Marketing Staffing in Chicago: How to Hire Marketers",
+    excerpt:
+      "Marketing hires fail on evidence, not talent. What each seat owns, how to screen for proof of work, and what to settle before you brief a search.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-02",
+    body: `Marketing staffing in Chicago means filling a seat that owns a channel, a funnel stage, or a customer segment — and the brief, not the job title, decides whether the hire works. Most marketing searches that go wrong do not go wrong on talent. They go wrong because the description said "marketing manager" and never said which channel, which stack, which measure the person is accountable for, or who they answer to. This guide covers what each marketing seat actually owns, how to write a brief that produces a comparable shortlist, how to screen for evidence instead of adjectives, and what to settle before anyone signs.
+
+## The Chicago marketing market has three hiring pools
+
+Marketing looks like one job market from the outside. In Chicago it is at least three, and they rarely overlap inside a single search.
+
+**Agency-side.** Agencies concentrate in the Loop, River North and the West Loop, with media, production and support teams spread further out. Agency people are trained on client cadence, pitching, deadlines and being reviewed by someone who is paying for the work. What they often have not done is own a roadmap, a budget or a single long-term number — an account manager manages the client relationship, not the business outcome.
+
+**In-house at mid-market companies.** Manufacturers, distributors, logistics operators, healthcare groups, insurers and financial firms with headquarters or large offices in the metro all carry small marketing teams — frequently one to five people covering brand, content, digital and events between them. These are broad seats. The person briefs the agency, runs the CRM, writes the case study and reports to a sales director who wants pipeline.
+
+**Startup and scale-up growth teams.** Product marketing, lifecycle, paid acquisition, content and marketing operations. Titles inflate fastest here: a "head of growth" at an early-stage company and the same title at a funded scale-up can be jobs with almost nothing in common.
+
+Two consequences follow. A shortlist drawn from one pool will look impressive on paper and fail in another, because the work is different even when the title matches. And the hiring manager usually has one pool in mind without saying so — name it in the brief, or you will interview the wrong market twice.
+
+## Name the channel, not the title
+
+"Marketing manager" covers at least six different jobs: paid media buyer, content strategist, lifecycle and CRM owner, product marketer, brand guardian, and marketing operations analyst. They screen differently, they interview differently, and they cost differently. Writing one advert for "a marketing manager" invites all six and compares none of them.
+
+### A brief that produces a comparable shortlist
+
+- **The channel or function the seat owns.** Paid search, paid social, SEO and content, lifecycle and CRM, events and field marketing, product marketing, brand and creative, or marketing operations and analytics. Pick one primary and, at most, one secondary.
+- **The funnel stage.** Acquisition, activation, retention, or the whole path. A demand-generation hire and a brand hire are different searches with different candidates.
+- **The stack they will run.** HubSpot, Marketo or Salesforce Marketing Cloud; Google Ads and Meta; GA4; your CMS; and the CRM the sales team already lives in. Name the systems, and say whether migrating off one is part of the job — that is a project, not a habit.
+- **The measure they are accountable for.** Pipeline, qualified leads, cost per acquisition, retention, share of voice. One measure, agreed before the search. If the honest answer is "we do not measure it yet", say that instead, because the first six months of the job are then standing up the measurement.
+- **The management shape.** Individual contributor, player-coach, or a team of three — and who they report to. Reporting to a founder, a CMO, or a sales director changes the job more than the title does.
+- **Budget authority.** Whether they spend the media budget or ask permission for it decides whether they can test anything.
+
+## Screen on evidence, not adjectives
+
+Every marketing CV in the market says data-driven, strategic, full-funnel and results-oriented. None of those words survive a work sample.
+
+Ask for one campaign or one piece of work and walk through it in a fixed order: the brief they were given, the constraint they worked under — a small budget, a fixed launch date, a legal review, a sales team that would not follow up — the decision they made, and what happened. Then ask what they would do differently. People who did the work answer in the first person and with specifics: "we cut the channel, we rewrote the landing page, we moved the spend after the second week". People who only presented the work stay in abstractions, because the slides were the deliverable.
+
+### Three questions that separate operators from presenters
+
+1. **"Show me the version of this you changed."** Not the campaign — the decision inside it. Cutting a channel, killing a tactic, rewriting a page, refusing a brief. Anyone who has run marketing has at least one of these and can explain why.
+2. **"What did you have to persuade someone of?"** Marketing work is approved by other people: a founder, a sales director, a client, a legal team. The answer tells you how the person operates inside an organisation, which is most of the job.
+3. **"How do you know it worked?"** What measure, compared with what baseline, and what would have happened anyway. Attribution literacy separates a marketer who can defend a budget from one who reports on activity.
+
+## Use a work sample, not a portfolio review
+
+A portfolio shows outputs. A work sample shows judgement. Give every shortlisted candidate the same real, non-confidential brief from your own pipeline — a channel you are under-investing in, a landing page that is not converting, a launch with a fixed date — and ask for a one-page plan and a short walkthrough.
+
+Keep it bounded: one question, a defined time limit, and payment if the exercise is substantial enough to be work rather than a sample. Then score every candidate against the same three criteria: did they find the real constraint, did they name a measure, and did they propose a first step you could run next week. A work sample also sells the role — the candidates who enjoy the problem are the ones who accept the offer.
+
+## Contract, temp-to-hire, or direct hire
+
+- **A campaign or launch with a date** — a product launch, a trade show, a rebrand — usually suits a fixed-term contract. You are buying throughput for a defined period, and the engagement ends when the campaign does.
+- **Cover for leave or a gap** — parental leave, a departure, a team that lost its manager — suits temp-to-hire, so you can see the person run your calendar before you commit a permanent seat.
+- **Building a function** — first marketing hire, standing up lifecycle or marketing operations — suits a permanent hire, and the brief should say what "built" looks like at six months: which systems live, which reports exist, which channels are producing.
+- **A capability you do not have in-house** — analytics, marketing operations, paid media buying — is often a contractor first and a permanent hire second. You learn the shape of the job before you attach a headcount to it.
+
+Chicago's agency market makes the middle option practical more often than in smaller cities: people who have worked agency accounts are used to fixed-term engagements and to being measured on delivery rather than attendance.
+
+## What stalls a marketing search
+
+- **Committee hiring.** Five stakeholders with five definitions of the role produce a brief that describes nobody, and the strongest candidates drop out before the third round.
+- **Benchmarking on title rather than scope.** A "manager" who owns paid media spend and a "manager" who coordinates a content calendar are not the same job; pricing them the same way loses the first and overpays the second.
+- **Wanting the full-stack marketer.** Someone who runs paid, SEO, lifecycle, design and analytics is five jobs. You can hire it, briefly, at a price — or you can hire one channel owner and contract the rest.
+- **Hiring for tools instead of judgement.** Tool fluency takes a month to acquire. Judgement about what to test, when to stop and what to ignore does not.
+- **A slow first interview.** The marketers you want are usually in two or three processes. A week of internal scheduling is enough for them to accept somewhere else.
+
+## What to check before the offer
+
+- **References from the people who received the work** — a sales lead, a product manager, a customer success manager — not only the marketing director who managed them. Ask what the person changed and whether it stuck.
+- **Account and access ownership.** Who owns the ad accounts, the analytics property and the domain? A marketer who has only worked inside an agency's accounts may never have held admin access; a marketer who insists on personal ownership of your ad account is a risk worth naming in the contract.
+- **IP, portfolio rights and confidentiality.** Agree in writing what the person may show as work later, and what they may not. This matters most for agency-side candidates who will want to present the campaign in their next interview.
+- **Non-compete and notice.** Illinois notice periods and any restrictive covenant belong in the conversation before the offer, not after it.
+
+## What candidates should have ready
+
+- **Three pieces of work**, each with the brief, the decision and the result — not a gallery of deliverables.
+- **A plain list of platforms** you run day to day, and an honest depth for each. "I can build the campaign but not the attribution model" is a stronger sentence than a list of logos.
+- **A view on what you want more of**, especially if you are moving between agency and in-house, or between channels. It makes you easier to place well rather than quickly.
+
+## Working with a specialist recruiter
+
+If a seat is open now, [send us the brief](/contact) — channel, funnel stage, stack and the number the person owns — and the shortlist is built against it rather than against a job title. To see how an engagement runs from intake to start date, read [how to hire through a staffing agency in Chicago](/resources/blog/how-to-hire-through-a-staffing-agency-chicago). For what a permanent seat costs and what the fee has to cover, the [guide to staffing agency fees in Chicago](/resources/blog/staffing-agency-fees-chicago) sets out the components. Employers can see the full [client service list](/for-clients); candidates can browse [marketing and creative roles](/opportunities/marketing).
+
+## The short version
+
+Marketing staffing works when the brief names the channel, the stack, the measure and the management shape; when the shortlist comes from the right pool rather than the same pool; and when screening is a work sample instead of a portfolio tour. The candidates are in the market — most of them are employed, doing the work now, and not reading job boards. A brief specific enough to fail is specific enough to fill.`,
+  },
 ];
