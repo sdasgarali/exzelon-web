@@ -45,7 +45,17 @@ export default async function HomePage() {
   // board is disabled the cards route to /contact (see Hero); the Featured *section* below
   // stays gated by jobsEnabled.
   const featured = await listFeaturedPublicJobs(6);
-  const posts = (await listPublishedPosts()).slice(0, 3);
+  // Newest guides, not the pinned trio. `listPublishedPosts` puts `featured` posts first for
+  // the archive, so this block showed the same three August posts on the site's most-crawled
+  // page every week — a newly published guide got no link from anywhere except the archive.
+  const posts = (await listPublishedPosts())
+    .slice()
+    .sort(
+      (a, b) =>
+        new Date((b.publishedAt ?? b.createdAt) as string).getTime() -
+        new Date((a.publishedAt ?? a.createdAt) as string).getTime(),
+    )
+    .slice(0, 3);
 
   return (
     <>
