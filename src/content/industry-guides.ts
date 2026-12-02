@@ -252,6 +252,7 @@ export const industryGuides: Record<string, IndustryGuide> = {
       "Say which work you want more of, especially if you are moving between channels — it makes you easier to place well.",
     ],
     relatedGuides: [
+      { slug: "marketing-staffing-chicago", label: "Marketing Staffing in Chicago: How to Hire" },
       { slug: "how-employers-win-the-talent-race", label: "How Employers Win Top Talent Faster" },
       { slug: "how-to-hire-through-a-staffing-agency-chicago", label: "How to Hire Through a Staffing Agency" },
     ],
