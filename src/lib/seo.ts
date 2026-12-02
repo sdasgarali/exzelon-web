@@ -315,6 +315,8 @@ export function blogPostingJsonLd(post: {
   title: string;
   excerpt: string;
   author: string;
+  category?: string;
+  body?: string;
   publishedAt?: string | null;
   updatedAt?: string;
   createdAt?: string;
@@ -322,12 +324,18 @@ export function blogPostingJsonLd(post: {
 }) {
   const url = `${site.url}/resources/blog/${post.slug}`;
   const published = post.publishedAt ?? post.createdAt;
+  // `wordCount` is what answer engines and Google's article understanding use to size the
+  // piece; it is derived from the body that is actually rendered, not asserted.
+  const wordCount = post.body ? post.body.trim().split(/\s+/).filter(Boolean).length : undefined;
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "@id": `${url}#article`,
     headline: post.title,
     description: post.excerpt,
+    inLanguage: "en-US",
+    ...(post.category ? { articleSection: post.category } : {}),
+    ...(wordCount ? { wordCount } : {}),
     ...(published ? { datePublished: published } : {}),
     ...(post.updatedAt || published ? { dateModified: post.updatedAt ?? published } : {}),
     author: { "@type": "Person", name: post.author },
@@ -336,6 +344,15 @@ export function blogPostingJsonLd(post: {
       "@id": ORG_ID,
       name: site.name,
       logo: LOGO_OBJECT,
+    },
+    // Ties every post to the blog it belongs to. Without it each article is a standalone
+    // BlogPosting with no collection behind it, so the archive has no entity to rank as.
+    isPartOf: {
+      "@type": "Blog",
+      "@id": `${site.url}/resources/blog#blog`,
+      name: `${site.brand} — Career & Hiring Insights`,
+      url: `${site.url}/resources/blog`,
+      publisher: { "@id": ORG_ID },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     // Always emit an image so the post stays eligible for the Article rich result; fall

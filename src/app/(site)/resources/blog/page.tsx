@@ -41,8 +41,36 @@ function formatDate(iso: string) {
 export default async function BlogPage() {
   const posts = await listPublishedPosts();
 
+  // The Blog entity every article's `isPartOf` points at, plus a dated inventory of its
+  // posts. Measured live before this: 33 BlogPosting nodes across the site and no collection
+  // behind any of them, so answer engines had no single page that claims the archive.
+  const blogJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": `${site.url}/resources/blog#blog`,
+    name: `${site.brand} — Career & Hiring Insights`,
+    description:
+      "Practical hiring and career guides from Exzelon's Chicago recruiters — how staffing works, what roles pay, and how to hire in the metro.",
+    url: `${site.url}/resources/blog`,
+    publisher: { "@id": `${site.url}/#organization` },
+    isPartOf: { "@id": `${site.url}/#website` },
+    blogPost: posts.map((post) => ({
+      "@type": "BlogPosting",
+      "@id": `${site.url}/resources/blog/${post.slug}#article`,
+      url: `${site.url}/resources/blog/${post.slug}`,
+      headline: post.title,
+      ...(post.publishedAt || post.createdAt
+        ? { datePublished: post.publishedAt ?? post.createdAt }
+        : {}),
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogJsonLd).replace(/</g, "\\u003c") }}
+      />
       <PageHeader
         eyebrow="Blog"
         crumbs={[{ label: "Resources", href: "/resources" }, { label: "Blog" }]}

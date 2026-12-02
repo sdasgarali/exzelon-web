@@ -80,6 +80,8 @@ export default async function BlogPostPage({
     title: post.title,
     excerpt: post.excerpt,
     author: post.author,
+    category: post.category,
+    body: post.body,
     publishedAt: post.publishedAt as string | null,
     updatedAt: post.updatedAt as string | undefined,
     createdAt: post.createdAt as string,
