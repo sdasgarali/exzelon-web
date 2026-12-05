@@ -33,7 +33,7 @@ export const site = {
 /**
  * Public jobs board feature flag. When `false`, the `/jobs` board is disabled site-wide:
  * the Jobs nav/footer links are hidden, the home hero job search + Featured section are
- * hidden, and `/jobs` + `/jobs/[id]` redirect to `/contact`. Flip to `true` to re-enable.
+ * hidden, and `/jobs` + `/jobs/[id]` redirect to `/opportunities`. Flip to `true` to re-enable.
  */
 export const jobsEnabled: boolean = false;
 
