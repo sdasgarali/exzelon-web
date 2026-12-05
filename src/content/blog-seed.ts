@@ -17,6 +17,105 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "staffing-for-customer-experience",
+    title: "Staffing for Better Customer Experience: Which Roles Move It",
+    excerpt:
+      "Which front-line seats decide how customers rate you, and how to brief, screen and roster them so the experience improves.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-05",
+    body: `Customer experience is decided by the people a customer actually deals with — the person who answers the phone, the one at the front desk, the technician who turns up on site, the account manager who owns the relationship after the sale. So most CX problems are staffing problems before they are training problems: the seat was never scoped for the interaction it has to carry, the shift does not match when customers call, or the person was hired on availability rather than on the behaviour the role rewards. Fix the seat and the experience improves; buy software first and you have bought a dashboard.
+
+## Why the experience usually breaks at the seat, not the script
+
+Every service business has a script, and almost none of them are what customers remember. What they remember is whether the person they spoke to understood the problem, whether they had authority to fix it, and whether the next person in the chain knew what had already happened.
+
+That is a hiring and scheduling question. It shows up in four places:
+
+- **The role was written around tasks, not interactions.** A "front desk coordinator" job description that lists filing, supplies and scheduling tells you nothing about whether the person will be good with an anxious customer standing in front of them.
+- **Coverage is designed around the org chart.** Support is staffed to the working day of the internal team rather than to when customers actually reach out, so the busiest hours are handled by the thinnest coverage.
+- **Nobody owns the handoff.** The customer repeats their story three times because two teams each did their part and neither passed the context on.
+- **The hire was made on availability.** For front-line and temporary seats the temptation is to fill the gap with whoever can start Monday. That is a reasonable trade for a stock-count, and a poor one for a seat that talks to customers all day.
+
+## The four seats that carry most of the experience
+
+Not every role needs the same treatment. In most service organisations, four kinds of seat decide how customers rate you.
+
+### The first person a customer meets
+
+Reception, front desk, the person who picks up the main line. This seat sets the tone for everything after it, and it is usually the least carefully hired. The skills that matter are composure, plain language and the ability to hold a queue without letting it show — not the software list that ends up in the advert.
+
+When you brief this seat, describe the traffic it handles: how many people arrive at once, what the peak hours are, what the escalation path is when the answer is no. A candidate who has worked a busy clinic reception or a hotel desk understands that brief immediately, and one who has only worked a quiet office does not.
+
+### The person who answers when something has gone wrong
+
+Support and service-desk roles are where satisfaction is won or lost, because the customer is already dissatisfied when the interaction starts. The behaviour to screen for is ownership: does the person talk about the problem as theirs to resolve, or as something to route to somebody else?
+
+This is testable. Ask what the last complaint they handled was, what they did, and where it ended. Listen for whether they describe a resolution or a handoff. Both are sometimes correct, but the candidates who can tell you why they escalated and what they told the customer are the ones who will protect the relationship.
+
+### The person on site
+
+Field service, delivery, installation, maintenance. Here the experience is decided by reliability and by how the person behaves in someone else's building: whether the arrival window is honoured, whether the site is left the way it was found, whether the customer is told what happens next.
+
+Screening for this is mostly about verifying the practical things — the licence or certification the work requires, the driving record where a vehicle is involved, the ability to work unsupervised and represent the company without a manager present. It is also worth asking what they do when the job takes longer than the slot. The answer separates people who communicate from people who disappear.
+
+### The person who owns the relationship after the sale
+
+Account management and customer success seats are the ones where a single hire compounds for years, in both directions. The brief here should name the accounts, the renewal cycle, the escalation authority and the commercial pressure — because an account manager without authority is a message-taker, and customers notice quickly.
+
+## Screen for the behaviour the role rewards
+
+Once the seat is scoped, the interview should test the interaction rather than the CV. Three questions do most of the work:
+
+1. **"Tell me about a customer who was difficult to help."** Vague answers are common; specific ones describe the person, the constraint and the outcome.
+2. **"What did you do when you could not give them what they asked for?"** This surfaces whether the candidate can hold a boundary and still keep the relationship.
+3. **"How did you hand that on?"** Handoff discipline is the single most under-tested skill in front-line hiring, and the easiest to ask about.
+
+Add a short practical step where the role allows it — a written reply to a sample complaint, a role-play of a call, a review of a real queue — and keep it under an hour. Front-line candidates are usually interviewing in several places at once, so a long process loses the good ones first.
+
+## Shift design is part of the hiring brief
+
+The most common reason a well-hired front-line team still delivers a poor experience is that the rota was built for the team's convenience. Customers do not distribute their calls evenly across the working day, and they rarely complain during office hours only.
+
+Before recruiting, answer these in writing:
+
+- When do customers actually contact us, by hour and by day?
+- What is the minimum coverage that keeps the queue from building?
+- Who covers lunch, absence and the first hour?
+- What happens outside the rota — voicemail, a queue, an on-call number?
+- Which communications need a person, and which can be self-service?
+
+Those answers decide whether the role is one full-time seat, two part-time seats, a temp-to-hire arrangement or a seasonal contract. Getting that wrong is expensive in a way that is easy to miss: the headcount is right, the coverage is not.
+
+## What to measure, and what to ignore
+
+Measure the interaction, not the sentiment alone. Useful signals for a front-line seat:
+
+- **First-response time** — how long a customer waits before a human replies.
+- **Reopen rate** — how often a ticket or issue comes back because the first answer did not resolve it.
+- **Time to resolution** — and specifically the share of that time the customer was waiting on you rather than the other way round.
+- **Handoff count** — how many people a customer has to speak to for one problem.
+- **Repeat contact** — whether the same customer comes back with the same issue.
+
+A satisfaction score on its own tells you a customer was unhappy but not which seat, shift or handoff caused it. Pair it with the operational numbers and the cause usually becomes obvious.
+
+## Temp, temp-to-hire, or direct hire for front-line seats
+
+The structure should follow the certainty you have about the role. A defined peak — a seasonal rush, a product launch, coverage for a leave — suits a temporary arrangement where you pay for the hours you need. A seat where the work is real and permanent but the exact shape is still being settled suits temp-to-hire: you see someone run the queue before committing. A role that carries the relationship, or that will be the whole department, should be a direct hire, because continuity is the point.
+
+If you are weighing those, [how hiring through a staffing agency works](/resources/blog/how-to-hire-through-a-staffing-agency-chicago) sets out who carries payroll, compliance and risk at each step, and [what a staffing agency fee actually covers](/resources/blog/staffing-agency-fees-chicago) explains why two quotes for the same seat can differ.
+
+## Where to start this week
+
+Pick one seat that customers deal with directly, and do three things:
+
+- Rewrite the brief around the interaction it carries — the traffic, the peak hours, the escalation path — rather than the software it touches.
+- Test handoff discipline in the interview, with one specific question and one practical step.
+- Check the rota against the hours customers actually contact you. If the busiest two hours of the day are covered by the newest person on their own, that is your experience problem, and no amount of training will fix it.
+
+Our [administrative and customer-facing recruitment practice](/opportunities/administrative) works these seats every week, and [administrative staffing in Chicago](/resources/blog/administrative-staffing-chicago) covers how the local market for them actually behaves. If you would rather hand the brief to a specialist, [tell us which interactions the seat has to carry](/for-clients) and we will build the shortlist against that.`,
+  },
+  {
     slug: "staffing-agency-fees-chicago",
     title: "Staffing Agency Fees in Chicago: What You Pay For",
     excerpt:
