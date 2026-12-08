@@ -35,7 +35,7 @@ export default async function JobDetailPage({
 }: {
   params: Promise<{ id: string }>;
 }) {
-  if (!jobsEnabled) redirect("/contact");
+  if (!jobsEnabled) redirect("/opportunities");
 
   const { id } = await params;
   const job = await getPublicJobBySlug(id);

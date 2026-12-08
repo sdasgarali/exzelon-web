@@ -64,7 +64,10 @@ export default async function JobsPage({
 }: {
   searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
-  if (!jobsEnabled) redirect("/contact");
+  // The board is off: send job-seeker traffic to the opportunities hub, which is the page
+  // that actually lists what we staff and offers a CV submission — a 307 to /contact
+  // landed anyone following a stale /jobs link on a contact form with no explanation.
+  if (!jobsEnabled) redirect("/opportunities");
 
   const sp = await searchParams;
   const q = one(sp.q);
