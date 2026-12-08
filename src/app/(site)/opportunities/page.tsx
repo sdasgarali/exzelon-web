@@ -8,7 +8,7 @@ import { IndustryCard } from "@/components/cards/industry-card";
 import { ButtonLink } from "@/components/ui/button";
 import { CtaBanner } from "@/components/cta-banner";
 import { industries, industryCountWord } from "@/content/industries";
-import { jobsEnabled } from "@/lib/site";
+import { jobsEnabled, site } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -22,8 +22,29 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function OpportunitiesPage() {
+  // The hub links all twelve sector pages but published no machine-readable list of them, so
+  // the only signal that these twelve URLs are one set came from the links themselves.
+  // An ItemList gives crawlers and answer engines the grouping and the order.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": `${site.url}/opportunities#industries`,
+    name: `Industries Exzelon staffs in Chicago`,
+    numberOfItems: industries.length,
+    itemListElement: industries.map((industry, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: `${industry.name} staffing`,
+      url: `${site.url}/opportunities/${industry.slug}`,
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <PageHeader
         eyebrow="Opportunities"
         crumbs={[{ label: "Opportunities" }]}
