@@ -973,7 +973,7 @@ If you are hiring in Chicago and want to talk through a role, [contact our team]
     slug: "5-steps-to-a-standout-resume",
     title: "5 Resume Tips That Actually Get You Noticed",
     excerpt:
-      "Recruiters spend seconds on each resume. Make yours count with these five field-tested tips from our recruiting team.",
+      "Recruiters spend seconds on each resume. What actually gets read, the five fixes that change the outcome, and how to write one a recruiter can screen.",
     category: "Career",
     author: "Aisha Rahman",
     date: "2026-05-12",
@@ -1134,7 +1134,7 @@ If you are hiring in Chicago and want a shortlist against a bar you set, [tell u
     slug: "will-ai-take-over-software-developer-jobs",
     title: "Will AI Take Over Software Developer Jobs?",
     excerpt:
-      "AI writes code, but does that mean fewer developers? Here's what's actually happening to software jobs — and how to stay in demand as the tools get smarter.",
+      "AI writes code, but that does not mean fewer developers. What is actually changing in software hiring, which tasks shift first, and what to learn next.",
     category: "AI & Work",
     author: "Marcus Bell",
     date: "2026-08-16",
@@ -1237,7 +1237,7 @@ The organisations and individuals who treat AI as a tool to be mastered — rath
     slug: "which-jobs-are-most-affected-by-ai",
     title: "Which Jobs Are Most Affected by AI? A Sector-by-Sector Guide",
     excerpt:
-      "Not all roles feel AI equally. Here's a grounded, sector-by-sector look at which jobs are most and least exposed — across healthcare, trades, tech, finance, and more.",
+      "Not every role feels AI the same way. A sector-by-sector look at the jobs most and least exposed, the tasks that shift first, and how to read the risk.",
     category: "AI & Work",
     author: "Aisha Rahman",
     date: "2026-08-12",
@@ -1388,7 +1388,7 @@ Future-proofing is not a one-time decision; it is a direction. Choose roles and 
     slug: "ai-in-recruitment-what-employers-should-know",
     title: "AI in Recruitment: What Employers Should Know in 2026",
     excerpt:
-      "AI can speed up sourcing and screening — or quietly introduce bias and compliance risk. Here's how to use it well when hiring, and where human judgment still wins.",
+      "AI speeds up sourcing and screening — or quietly adds bias and compliance risk. What to check before a model filters candidates, and what needs a person.",
     category: "Hiring",
     author: "Marcus Bell",
     date: "2026-08-04",
