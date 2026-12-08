@@ -214,6 +214,102 @@ Pick one seat that customers deal with directly, and do three things:
 Our [administrative and customer-facing recruitment practice](/opportunities/administrative) works these seats every week, and [administrative staffing in Chicago](/resources/blog/administrative-staffing-chicago) covers how the local market for them actually behaves. If you would rather hand the brief to a specialist, [tell us which interactions the seat has to carry](/for-clients) and we will build the shortlist against that.`,
   },
   {
+    slug: "accounting-finance-headhunters-chicago",
+    title: "Accounting and Finance Headhunters in Chicago",
+    excerpt:
+      "Retained search, contingency, interim cover: how accounting and finance headhunting actually works in Chicago, and how to judge a firm before you commit.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-08",
+    body: `A Chicago employer hiring a controller, a technical accounting lead or a finance director is usually not shopping for applicants. The people who can do that seat already hold one, and the ones worth talking to are not reading job boards. A headhunter — a recruiter who works by direct, targeted outreach rather than advertising — is who you call for that situation. In accounting and finance the word is used loosely and priced very differently from firm to firm, so this guide is about how the work actually runs in Chicago, what a real search needs from you, and how to tell a headhunter from a database with a fee schedule.
+
+## Headhunter, recruiter, staffing agency: three different products
+
+A staffing agency supplies people. On temporary and contract work it employs the worker, pays them on its own payroll and bills you an hourly rate; on permanent work it places a candidate and charges a fee on the hire. The engine is volume — an advert, a database, a pool of applicants, a shortlist.
+
+A recruiter is the person doing that work. The title describes the job, not the commercial model: the same recruiter may run contingency placements one month and a retained search the next, and the difference matters far more to you than the job title on their email signature.
+
+A headhunter works the other way round. The search begins with a map of who holds the seat you need rather than with a posting, and the people approached are employed, usually not looking, and often unable to appear in public because the search is confidential. That work happens before there is any placement to bill, which is why it is normally paid on a retained or exclusive basis. On senior, confidential or narrow seats in finance it earns its keep. On a staff accountant role with a healthy applicant pool it is an expensive way to receive the same resumes.
+
+## Why accounting and finance seats are searched rather than advertised
+
+- **Confidentiality.** A sitting controller being replaced, a finance director leaving before a raise, a CFO search at a company that has not told the market it is for sale — none of these can be posted. A headhunter can hold a conversation that a job advert cannot.
+- **The pool is small and already employed.** The gap between a senior accountant and an accounting manager is not a bigger advert; it is a list of a few hundred people in the metro who already have the title, the system experience and the reason to move.
+- **The screen is technical.** "Owned the close" and "helped with the close" look identical on a resume and are different jobs. So do "used NetSuite" and "administered NetSuite". A recruiter who cannot tell a reconciliation from a reclass passes the wrong people through.
+- **The calendar does not wait.** A seat that empties in November, ahead of year-end and audit field work, cannot absorb a six-week posting cycle and a two-week notice period. Timing is part of the brief.
+
+## Retained, contingency or interim: pick by the risk, not the brand
+
+**Contingency** means two or three firms working the same role, and you pay only when someone they introduced accepts. It suits seats with a real applicant pool: staff and senior accountants, AP/AR, payroll, billing, credit and collections. The risk is duplication — the same three candidates circulate through every agency you briefed.
+
+**Retained** means one firm, a fee paid in stages, and a dedicated search of the market rather than a sweep of the database. It suits seats where the shortlist has to be built: controller, assistant controller, technical accounting and SEC reporting, tax director, FP&A lead, CFO and finance leadership in private-equity portfolio companies. You are buying the mapping work and the approach to people who will not answer an advert.
+
+**Interim** means a defined skill for a defined period — audit readiness, a carve-out, an ERP conversion, parental leave cover, a backlog in reconciliations. It is priced hourly like contract work and is often the honest answer when the need is eight weeks long and the hiring plan is twelve months away.
+
+Retained is a commitment, not a badge. If a firm cannot describe how it will map the market — which companies, which seats, who reports to whom — retention buys you exclusivity without effort. Ask that question before you sign, not after the first shortlist.
+
+## What a headhunter needs from you
+
+The brief is not a job description. A job description lists duties; a brief names the artefact the seat has to produce. Prepare these before the first call:
+
+- **The artefact.** What will exist at the end of a month or quarter because this person was in the seat? A close finished by day eight, a reconciled intercompany ledger, a board pack that does not need reworking, an audit file that survives field work, a forecast the operations team actually uses.
+- **The calendar.** Close days, board dates, audit timing, budget cycle and fiscal year-end. If your fiscal year is not December, say so early — half of the urgency in a finance search is calendar-driven.
+- **The system.** The ERP they will run (NetSuite, SAP, Oracle, Dynamics, Sage Intacct, a legacy system nobody loves), the consolidation and reporting tools around it, and how deep the Excel work goes. "Advanced Excel" means nothing until you say whether that is a three-statement model or a pivot table.
+- **The reporting line and the mess.** Who they answer to, what the last person left behind, and whether the role fixes a process or inherits one. A seat that inherits a broken close is a different job at the same title.
+- **The band, with its shape.** Base, bonus, equity or phantom equity, sign-on, hybrid days, and what you will flex. A number without the shape produces candidates who accept and then leave.
+- **Must-haves against trainable.** A CPA or an active licence is a genuine constraint on some seats and a habit on others. If the software is trainable, say so — it widens the pool more than any advert will.
+
+## How a finance search is screened
+
+The screen is where a search is won or lost, because the wrong five questions produce a shortlist that interviews badly. What to ask, by seat:
+
+- **Close ownership.** What did they own rather than support, how many business days did their close take, and what changed when it improved? Anyone who has genuinely closed a book can describe the exceptions in it.
+- **Technical depth.** Revenue recognition, lease accounting, consolidation, inventory, percentage-of-completion for construction and project work, tax provision support. Ask for the last transaction they had to research and how they resolved it, not for a definition.
+- **Systems.** Which ERP they administered rather than used, and which migration or implementation they survived. A person who has been through a conversion knows what breaks.
+- **Modelling, for FP&A.** A three-statement model, a driver-based forecast, a mid-quarter re-forecast. Ask how they rebuild a forecast when the assumptions move in week six.
+- **Audit and controls.** Who prepared the PBC list, who wrote the memo, who sat in the room with the auditors. The answer separates the person who supplied documents from the person who owned the position.
+- **References off the resume.** The auditor, the controller they reported to, the operating partner at the sponsor. A reference from someone who did not work with them daily is a character reference, not a work reference.
+
+## What a retainer buys, and what the contract should say
+
+A retained search is normally billed in stages — at kickoff, at shortlist and at completion — with the balance due when the person starts. The schedule varies by firm, so the number to compare is the total, not the first instalment. Three things belong in writing whatever the schedule:
+
+- **What happens if the search is cancelled** at each stage, and how much of the fee is refundable.
+- **How the guarantee is worded** — replacement search or refund, how long it runs, and which events void it.
+- **The candidate-ownership window** — how long after a submission you owe a fee if you hire that person by another route.
+
+On the mechanics of bill rate and placement fee, [what staffing agency fees actually cover](/resources/blog/staffing-agency-fees-chicago) is the longer read. On judging a firm for permanent work specifically, [how to evaluate an agency for permanent placement](/resources/blog/evaluating-staffing-agencies-permanent-placements) covers the questions in order.
+
+## Six questions that separate a headhunter from a database
+
+1. Who have you placed in the last twelve months at this level, in this market, and can you describe the search without naming the client?
+2. How will you map the market — which companies, which seats, which reporting lines — and when will I see that map?
+3. What did you reject in the last search like this one, and why?
+4. Who actually runs the search: the person in this meeting, or a researcher I will never speak to?
+5. What is your process when the shortlist misses the brief?
+6. What does the guarantee cover, and what voids it?
+
+The answers are testable. A firm that has done the work describes specific searches and specific rejections; a firm that has not describes its process in adjectives.
+
+## Red flags
+
+- A shortlist inside forty-eight hours made up of people already in your own pipeline or fresh off a job board. That is a database search wearing a retainer.
+- A fee described as "market rate" with no schedule, no cancellation terms and no guarantee wording.
+- No questions about the close calendar, the ERP or the reporting line during intake.
+- Pressure to widen the salary band instead of widening the search.
+- A guarantee that excludes the events that actually happen — a restructure, a change in scope, a resignation in the first month.
+
+## What to have ready before the first call
+
+One page is enough: the artefact, the calendar, the system, the band with its shape, the must-haves, and the two things you will not compromise on. That page is the difference between a search that produces three interviews and one that produces three months of shortlists.
+
+If the seat is in accounting, [the roles we place in accounting](/opportunities/accounting) and [our finance recruiting](/opportunities/finance) show the bands we work across, including tax and legal-adjacent seats on the [tax and legal page](/opportunities/tax-legal). For how to run the hire once the shortlist arrives, [how to hire accountants in Chicago](/resources/blog/accounting-staffing-chicago) covers the interview loop and the first close. And if you want the market view first, [where Chicago's finance and accounting talent actually sits](/resources/blog/where-to-hire-in-chicago-talent-clusters) maps the corridors.
+
+## The short version
+
+A headhunter is worth paying for when the seat is senior, confidential or narrow enough that the right people are not applying anywhere — and when you can hand over a brief specific enough to search against. Retained search buys mapping, discretion and a named shortlist. It does not buy a better database, and it will not fix a brief that describes a title instead of an outcome. [Brief our team](/for-clients) with the artefact the seat has to produce and the calendar it has to hit, and the search can start from there.`,
+  },
+  {
     slug: "staffing-agency-fees-chicago",
     title: "Staffing Agency Fees in Chicago: What You Pay For",
     excerpt:
@@ -2952,6 +3048,8 @@ A ten-minute walk-through beats a checklist: ask them to describe, step by step,
 - **Direct hire** fits the controller, senior accountant and payroll-ownership seats, where continuity and institutional knowledge are the point.
 
 In every structure the agency carries payroll, workers' compensation and the employment paperwork while the person works on assignment; you carry the onboarding and the review. [How hiring through a staffing agency works](/resources/blog/how-to-hire-through-a-staffing-agency-chicago) sets out who holds what risk at each step, and [how we work with employers](/for-clients) covers the engagement itself.
+
+For the senior end of that spectrum — controller, technical accounting, FP&A lead — [how accounting and finance headhunting works in Chicago](/resources/blog/accounting-finance-headhunters-chicago) covers retained search, how those seats are screened, and what the brief has to contain.
 
 ## Where accounting talent sits in metro Chicago
 
