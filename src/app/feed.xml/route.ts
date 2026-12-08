@@ -39,7 +39,9 @@ export async function GET() {
     (a, b) => publishedDate(b).getTime() - publishedDate(a).getTime(),
   );
   const feedUrl = `${site.url}/feed.xml`;
-  const lastBuild = publishedDate(posts[0] ?? {}).toUTCString();
+  // Only claim a build date when there is something in the channel — an unreachable
+  // database would otherwise stamp the epoch and read as a broken feed.
+  const lastBuild = posts[0] ? publishedDate(posts[0]).toUTCString() : null;
 
   const items = posts
     .map((post) => {
@@ -70,7 +72,7 @@ export async function GET() {
       "Practical hiring and career guides from Exzelon's Chicago recruiters — how staffing works, what roles pay, and how to hire in the metro.",
     )}</description>
     <language>en-us</language>
-    <lastBuildDate>${lastBuild}</lastBuildDate>
+    ${lastBuild ? `<lastBuildDate>${lastBuild}</lastBuildDate>` : ""}
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml" />
 ${items}
   </channel>
