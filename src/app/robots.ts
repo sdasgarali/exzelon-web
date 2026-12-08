@@ -20,6 +20,7 @@ export default function robots(): MetadataRoute.Robots {
       ...AI_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/", disallow })),
     ],
     sitemap: `${site.url}/sitemap.xml`,
-    host: site.url,
+    // `Host` (Yandex) expects a hostname, not an origin — the full URL was emitted before.
+    host: site.url.replace(/^https?:\/\//, ""),
   };
 }
