@@ -10,6 +10,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { JobCard } from "@/components/cards/job-card";
 import { CtaBanner } from "@/components/cta-banner";
 import { IndustryGuide } from "@/components/industry-guide";
+import { IndustryFaq } from "@/components/industry-faq";
 import { industries, getIndustry, industryFacts } from "@/content/industries";
 import { listPublicJobsByIndustry } from "@/lib/db/repo";
 import { jobsEnabled } from "@/lib/site";
@@ -197,6 +198,12 @@ export default async function IndustryPage({
           words the shared template supplies, carries the Service entity, and links to one
           related guide. Renders nothing for a slug without a guide. */}
       <IndustryGuide industry={industry} />
+
+      {/* Sector Q&A — three real questions per sector with the answer in the HTML and a
+          FAQPage entity, so these pages answer the long-tail "do I need X / how do I Y"
+          variants that the sector guides do not cover. Additive: a slug with no entry
+          renders nothing. */}
+      <IndustryFaq industry={industry} />
 
       <CtaBanner
         title={`Ready for your next ${industry.name.toLowerCase()} role?`}
