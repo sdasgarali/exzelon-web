@@ -2894,4 +2894,80 @@ Most accounting hires who fail do not fail on technical ability; they fail becau
 
 If a seat is open now, [tell us which close the person has to own and which system they have to run](/contact). That brief takes one call, and the shortlist is built against it rather than against a job title.`,
   },
+  {
+    slug: "finance-staffing-chicago",
+    title: "Finance Staffing in Chicago: How to Hire Finance Talent",
+    excerpt:
+      "Hiring FP&A, controllers, treasury and credit analysts in Chicago: naming the artefact the seat must produce, and the test that screens for it.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-11-29",
+    body: `A finance staffing agency in Chicago fills roles that look forward — FP&A, treasury, pricing, credit, corporate development — plus the finance managers and controllers who own the reporting layer between the ledger and the business. What decides whether that search works is rarely the recruiter's database. It is whether the seat was defined before the advert went out, because "financial analyst" covers a budgeting partner, a covenant reporter and a pricing modeller who are not interchangeable. This guide is the hiring-side version: how to define the seat, how to screen for it in one conversation, and what actually slows a finance search in this market.
+
+## Finance and accounting are not the same hire
+
+Accounting owns the record: the close, the controls, the reconciliations, the audit trail. Finance owns the decision that the record informs: the forecast, the budget, the pricing, the capital plan, the covenant pack. The two functions sit next to each other, share a system, and hire from overlapping pools — which is exactly why the distinction gets lost in a job description.
+
+The practical consequence is that a candidate who can close the books in four days and a candidate who can build a driver-based forecast are screened on different evidence. If the advert asks for "strong Excel and month-end experience", you will get a shortlist of accountants, and the FP&A manager you needed will not appear in it. The accounting side of that divide is covered in our [accounting staffing guide](/resources/blog/accounting-staffing-chicago); this one is about the forward-looking half.
+
+## Name the artefact the hire has to produce
+
+The most useful exercise before briefing a search is to name one thing the hire must be able to hand you, in your format, within their first quarter. Four artefacts cover most finance seats:
+
+- **A board or investor pack** — the narrative and the numbers that explain a variance to people who do not read ledgers.
+- **A thirteen-week cash flow** — receipts, payments, timing, and the assumptions behind each line.
+- **A pricing or deal model** — cost build-up, margin, scenario toggles, and a defensible recommendation.
+- **A covenant or lender report** — the ratios, the definitions in the credit agreement, and the headroom.
+
+Once you have named it, the brief writes itself: which system the artefact is built in, how often it is produced, who consumes it, and what "good" looks like the first time. It also tells a recruiter which pool to search — a treasury analyst, a commercial finance manager and an FP&A senior are three different markets, and the right one is decided by the artefact, not the title.
+
+## The modelling test that actually screens
+
+Finance interviews fail in both directions: a conversation about "commercial acumen" tells you almost nothing, and a thirty-question Excel quiz screens for trivia rather than judgment. The middle path is a short work sample — 45 to 60 minutes, done live or sent with a deadline, built on a simplified version of your own model.
+
+What separates a strong candidate is not speed. It is:
+
+- **Whether assumptions are visible and separated from calculations.** A model where hard-coded numbers hide inside formulas is a model nobody can audit.
+- **Whether the structure survives a question.** Ask them to change the growth rate and re-show the output. A well-built model answers in seconds; a pasted one has to be rebuilt.
+- **Whether the error handling is honest.** Every model has a check cell, a balance test or a reconciliation. Ask to see theirs.
+- **Whether they can explain a number they did not compute** — a prior-year figure, a competitor's margin, a rate the lender set.
+
+### What to look at besides the output
+
+Two things predict how a finance hire performs after the interview. The first is how they talk about being wrong: an analyst who can describe a forecast that missed, why, and what they changed in their process has run a real cycle. The second is system fluency — which ERP, which planning tool, whether they have built in a system or only exported from one. Naming the stack in the brief screens out a surprising share of candidates before the first call.
+
+## Temp, temp-to-hire or direct hire
+
+Finance is one of the few functions where an interim hire is usually a rational first move rather than a compromise:
+
+- **Interim** suits a defined burst of work — an audit cycle, a system migration, a carve-out, a remediation, cover for a parental leave. The work has an end date and the deliverable is known, which makes a contract easy to scope and easy to end.
+- **Temp-to-hire** suits a seat where system fluency is the open question. Six weeks inside your close and your planning tool tells you more than three interviews, and a placement fee is only paid when the conversion happens.
+- **Direct hire** suits a seat that owns a process and a relationship — a finance manager who runs the budget cycle with department heads, or a controller who owns the audit relationship. These take longer to fill because the pool is smaller and the risk of a bad fit is carried for years.
+
+Deciding this before the search starts matters more than it sounds: the same person will accept a contract at a different rate than a permanent offer, and candidates who want permanence usually decline interim work outright.
+
+## Where finance roles sit in metro Chicago
+
+The geography of the search changes the pool more than the title does:
+
+- **The Loop and West Loop** hold corporate finance teams, banks and the professional-services firms that train a large share of the metro's analysts. Transit access is the draw; the hybrid pattern is the deciding detail.
+- **The suburban corporate campuses** — Schaumburg, Oak Brook, Naperville, Deerfield, and the I-88 and I-294 corridors — hold divisional headquarters and shared-service centres. Pay is competitive, but the commute decides who says yes, so the office pattern belongs in the advert.
+- **Private-equity-backed and mid-market companies across the city** often hire a single finance lead who builds the function rather than joining one. That hire needs to be comfortable without a team, and the interview should test for it.
+
+Our guide to Chicago's talent clusters maps the same ground sector by sector, and the [Chicago salary guide](/resources/blog/chicago-salary-guide-2026-what-skilled-roles-pay) is the place to start on pay bands rather than anchoring the search on a number you remember from two years ago.
+
+## What slows a finance search down
+
+- **The comp band is set after the first interview.** Every candidate asks in the first call. A band that moves at offer stage loses the candidate who was already at the top of it.
+- **The role is two roles.** A seat described as "FP&A plus treasury plus some M&A" attracts generalists and satisfies nobody. Pick the primary function.
+- **A panel of seven.** Three conversations are enough for most finance hires: the hiring manager, the person they will produce work for, and one peer who will challenge the numbers.
+- **A work sample nobody grades.** If the exercise is not scored against stated criteria, it becomes a formality and the decision falls back to rapport.
+- **Slow offers.** Finance candidates at the analyst and manager level are usually in more than one process. A fortnight between final interview and offer is enough to lose the first choice.
+
+## Onboarding the first forecast cycle
+
+Most finance hires who struggle do not lack ability; they lack the assumptions register. Before day one, hand over the current model with its logic intact, the calendar of cycles with owners, the definitions the lender or board uses, and a named reviewer for the first two outputs. A new analyst who spends the first month reverse-engineering someone else's spreadsheet is a month you paid for and did not get.
+
+If a finance seat is open now, [tell us which artefact the hire has to produce and which system they have to build it in](/for-clients). That brief takes one call, and the shortlist is built against it rather than against a job title — or browse the [finance roles we place](/opportunities/finance) to see the shape of the market.`,
+  },
 ];
