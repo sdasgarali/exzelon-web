@@ -7,6 +7,7 @@ import { JobCard } from "@/components/cards/job-card";
 import { CtaBanner } from "@/components/cta-banner";
 import { getUserById, listPublicJobsByOwner } from "@/lib/db/repo";
 import { industryCountWord } from "@/content/industries";
+import { jobsEnabled } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 import type { CompanyProfile } from "@/lib/company";
 
@@ -37,7 +38,10 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
     <>
       <PageHeader
         eyebrow="Company"
-        crumbs={[{ label: "Jobs", href: "/jobs" }, { label: name }]}
+        crumbs={[
+          { label: jobsEnabled ? "Jobs" : "Opportunities", href: jobsEnabled ? "/jobs" : "/opportunities" },
+          { label: name },
+        ]}
         title={name}
         description={p.tagline || `Explore open roles at ${name}.`}
       >
@@ -94,7 +98,11 @@ export default async function CompanyPage({ params }: { params: Promise<{ id: st
         title="Hiring like this?"
         subtitle={`Post your roles on Exzelon and reach qualified candidates across ${industryCountWord} industries.`}
         primary={{ label: "For Employers", href: "/for-clients" }}
-        secondary={{ label: "Browse all jobs", href: "/jobs" }}
+        secondary={
+          jobsEnabled
+            ? { label: "Browse all jobs", href: "/jobs" }
+            : { label: "Browse opportunities", href: "/opportunities" }
+        }
       />
     </>
   );
