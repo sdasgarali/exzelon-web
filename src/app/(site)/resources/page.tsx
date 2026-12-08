@@ -42,6 +42,11 @@ const externalCards = [
  */
 const guides = [
   {
+    slug: "staffing-for-customer-experience",
+    title: "Staffing for better customer experience",
+    desc: "The four front-line seats that decide how customers rate you, and how to brief, screen and roster them.",
+  },
+  {
     slug: "best-staffing-agencies-in-chicago-how-to-choose",
     title: "Best staffing agencies in Chicago",
     desc: "How to compare agencies on fee model, fill rate and terms — and what the pitch decks leave out.",
@@ -71,6 +76,25 @@ const guides = [
     title: "Distribution staffing in Chicago",
     desc: "Pricing, screening and shift structure for warehouse roles in the metro's freight corridors.",
   },
+];
+
+/**
+ * Every sector hiring guide the site has published, in the order the /opportunities hub lists
+ * the sectors. The six above are the general-interest pillars; these are the sector-specific
+ * ones, and most of them are still only reachable from the blog archive and (where a merged
+ * branch has added one) from their own sector page. Slugs must stay in sync with the
+ * published posts — a missing guide here is a missing inbound link, a stale one is a 404.
+ */
+const sectorGuides = [
+  { slug: "healthcare-staffing-chicago-how-to-hire", sector: "Healthcare" },
+  { slug: "construction-staffing-chicago", sector: "Construction" },
+  { slug: "electrical-staffing-how-electrician-hiring-works", sector: "Electrical" },
+  { slug: "engineering-recruiters-chicago-how-to-hire", sector: "Engineering" },
+  { slug: "manufacturing-staffing-chicago", sector: "Manufacturing" },
+  { slug: "it-staffing-chicago-how-to-hire", sector: "IT" },
+  { slug: "administrative-staffing-chicago", sector: "Administrative" },
+  { slug: "distribution-staffing-chicago-how-to-hire", sector: "Distribution" },
+  { slug: "accounting-staffing-chicago", sector: "Accounting" },
 ];
 
 export default function ResourcesPage() {
@@ -127,6 +151,36 @@ export default function ResourcesPage() {
                   />
                 </span>
                 <span className="flex-1 text-sm leading-relaxed text-slate-600 sm:text-right">{g.desc}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+      <Section className="pt-0">
+        <h2 className="text-2xl font-bold text-ink-900">Hiring guides by sector</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
+          Every sector we staff has its own guide — the roles, the credentials that matter, how the
+          search actually runs and what stalls it. Start with your field, or see{" "}
+          <Link href="/opportunities" className="font-medium text-brand-700 underline decoration-brand-300 underline-offset-2 hover:text-brand-800">
+            all the sectors we cover
+          </Link>
+          .
+        </p>
+        <ul className="mt-8 grid gap-x-10 gap-y-4 sm:grid-cols-2">
+          {sectorGuides.map((g) => (
+            <li key={g.slug}>
+              <Link
+                href={`/resources/blog/${g.slug}`}
+                className="group flex items-baseline gap-3 border-b border-sand-200 py-2 text-base text-slate-600 transition-colors hover:text-brand-700"
+              >
+                <span className="w-32 shrink-0 text-xs font-semibold uppercase tracking-wide text-slate-500">{g.sector}</span>
+                <span className="flex-1 font-medium text-ink-900 transition-colors group-hover:text-brand-700">
+                  {g.sector} hiring guide
+                  <Icon
+                    name="arrow-right"
+                    className="ml-2 inline h-4 w-4 -translate-y-px text-brand-400 transition-transform group-hover:translate-x-1"
+                  />
+                </span>
               </Link>
             </li>
           ))}
