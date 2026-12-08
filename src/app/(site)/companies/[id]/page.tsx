@@ -18,9 +18,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const user = await getUserById(id);
   if (!user || user.role !== "employer") return pageMetadata({ title: "Company" });
   const p = (user.companyProfile ?? {}) as CompanyProfile;
+  // `company` is optional on an employer account, so the old fallbacks emitted the title
+  // "Company" and the description "Open roles at undefined." for a profile with neither a
+  // company name nor a tagline. The account name is always set — use it instead.
+  const name = user.company || user.name;
   return pageMetadata({
-    title: user.company || "Company",
-    description: p.tagline || p.about?.slice(0, 150) || `Open roles at ${user.company}.`,
+    title: name,
+    description: p.tagline || p.about?.slice(0, 150) || `Open roles at ${name}.`,
     path: `/companies/${id}`,
   });
 }
