@@ -17,6 +17,11 @@ import { pageMetadata } from "@/lib/seo";
 
 export const revalidate = 60;
 
+/** Shared look for the "Roles we place" chips, rendered as a link only when the board is on. */
+const ROLE_CHIP_CLASS =
+  "rounded-full border border-sand-200 bg-sand-50 px-4 py-2 text-sm font-medium text-slate-700" +
+  (jobsEnabled ? " transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700" : "");
+
 export function generateStaticParams() {
   return industries.map((i) => ({ slug: i.slug }));
 }
@@ -83,15 +88,26 @@ export default async function IndustryPage({
             />
             <h3 className="mt-10 text-sm font-semibold uppercase tracking-wide text-slate-500">Roles we place</h3>
             <div className="mt-4 flex flex-wrap gap-2">
-              {industry.roles.map((r) => (
-                <Link
-                  key={r}
-                  href={jobsEnabled ? `/jobs?industry=${industry.slug}&q=${encodeURIComponent(r)}` : "/contact"}
-                  className="rounded-full border border-sand-200 bg-sand-50 px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
-                >
-                  {r}
-                </Link>
-              ))}
+              {industry.roles.map((r) =>
+                // With the public board off there is no destination for a single role, and
+                // `href={jobsEnabled ? … : "/contact"}` turned six chips per hub into anchors
+                // reading "Journeyman Electrician" that landed on a contact form — nine
+                // /contact links per sector page, six of them mislabelled in the anchor text.
+                // A role name is a label on these pages, not a link.
+                jobsEnabled ? (
+                  <Link
+                    key={r}
+                    href={`/jobs?industry=${industry.slug}&q=${encodeURIComponent(r)}`}
+                    className={ROLE_CHIP_CLASS}
+                  >
+                    {r}
+                  </Link>
+                ) : (
+                  <span key={r} className={ROLE_CHIP_CLASS}>
+                    {r}
+                  </span>
+                ),
+              )}
             </div>
           </div>
           <Reveal>
