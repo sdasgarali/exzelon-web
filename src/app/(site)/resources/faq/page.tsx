@@ -8,8 +8,10 @@ import { jobsEnabled } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "FAQ",
-  description: "Answers to what candidates and employers ask most: cost, placement timelines, industries covered, travel assignments, licensing and compliance.",
+  // Was a bare "FAQ" (29 characters with the brand) — no query term on the page that
+  // answers the questions people actually search: cost, timelines, licensing.
+  title: "Staffing Agency FAQ: Cost, Timelines & Licensing",
+  description: "What candidates and employers ask most about working with a staffing agency — cost, placement timelines, licensing and compliance, travel assignments.",
   path: "/resources/faq",
 });
 
