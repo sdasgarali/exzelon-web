@@ -1194,44 +1194,76 @@ For the wider picture across every industry, read our companion piece on [AI's i
     category: "AI & Work",
     author: "Priya Menon",
     date: "2026-08-14",
-    body: `Artificial intelligence is reshaping the labour market at a pace that unsettles a lot of people — and reassures very few. But the reality is more balanced than either the doomers or the hype merchants claim. AI is simultaneously displacing some tasks, augmenting many jobs, and creating entirely new categories of work.
+    body: `Artificial intelligence is changing the job market at the level of tasks, not job titles — and that distinction is the whole story. Most roles are not being automated whole; the routine, codified parts inside them are. What remains is judgement, verification, customer handling and physical work, which is why the same technology that removes a data-entry queue also makes an experienced accountant, nurse or estimator more productive. The result is churn, not collapse: some work disappears, more work changes shape, and the people affected are rarely the ones who benefit. This guide sets out what is actually changing, how to tell which parts of your own role are exposed, and what job seekers and employers should do about it.
 
-## Is AI destroying jobs or creating them?
+## Automation and augmentation are not the same thing
 
-Both — and that is the key to understanding this moment. Major workforce studies, including the World Economic Forum's ongoing Future of Jobs research, consistently describe a churn rather than a collapse: tens of millions of roles are expected to be displaced this decade, while a comparable or larger number are created in areas like AI, data, care work, and the green transition.
+The argument about AI and jobs usually collapses two different mechanisms into one.
 
-The uncomfortable truth is that displacement and creation rarely land on the same people, in the same places, at the same time. A warehouse whose picking is automated does not automatically become a data-analytics hub. That mismatch — not a net shortage of jobs — is the real challenge of the AI transition.
+**Automation** replaces a task outright. Something that used to take a person an hour now happens without one: routine data entry, first-pass document classification, standard scheduling, templated correspondence, basic reconciliation of matched records.
 
-> The question is rarely "will there be work?" It's "will the people whose work changes get a path to what comes next?"
+**Augmentation** keeps the person and changes the ratio. A nurse dictating notes instead of typing them, an accountant reviewing an AI-prepared reconciliation instead of building it, an estimator generating three take-offs instead of one, an engineer with a coding assistant that drafts the boilerplate. The output goes up, and the human spends more of the day on the parts that needed a human.
 
-## Automation vs. augmentation: which is more common?
+For skilled roles, augmentation is the dominant pattern — which makes "AI will take your job" a less useful question than "which parts of my job are being automated, and what am I doing with the time that frees up?" The people who lose ground in an augmentation transition are usually the ones who keep doing only the part the tool now does.
 
-Most jobs are not fully automatable — but most jobs contain tasks that are. This distinction matters enormously:
+## The task test: how exposed is a role, really
 
-- **Automation** replaces a task entirely (routine data entry, basic document processing, simple scheduling).
-- **Augmentation** makes a human dramatically more productive (a nurse with AI charting support, an accountant with automated reconciliation, an engineer with a coding assistant).
+Exposure is not a property of a job title. A paralegal who reviews document sets for relevance is more exposed than one who prepares a client for a deposition. An electrical estimator is more exposed than a journeyman on a live panel. Four questions separate the two:
 
-For the large majority of skilled roles, augmentation is the dominant pattern. The work changes shape; it does not vanish. That is why "AI will take your job" is usually less accurate than "a person using AI may do the work you do today."
+1. **Is the input digital and structured?** Work that arrives as text, numbers or images in a system is far easier to automate than work that arrives as a situation on a site.
+2. **Is the output checkable?** If a wrong answer is cheap to catch — a mis-categorised invoice — tools get adopted quickly. If a wrong answer is expensive and hard to detect — a structural calculation, a clinical decision — adoption is slower and the review layer stays human.
+3. **Does the work require accountability?** Regulated sign-off, professional liability and client trust keep a person in the loop even when a tool does the drafting.
+4. **Is the environment physical or relational?** Site work, care work, negotiation and managing people are harder to automate than they are to assist.
 
-## Which parts of the economy feel it first?
+### Where the exposure actually lands
 
-The impact is uneven by design. Roles heavy in predictable, digital, repetitive tasks change fastest — think routine administrative, clerical, and some entry-level analytical work. Roles that combine physical dexterity, human trust, regulation, and judgment change more slowly. That is why skilled trades, hands-on healthcare, and complex advisory work remain resilient even as the tools improve.
+- **High, routine and digital:** first-pass bookkeeping, basic document review, tier-one support, standard reporting, templated content.
+- **High, but augmentation-first:** software development, financial analysis, marketing execution, paralegal research, radiology-adjacent triage.
+- **Lower:** licensed trades, clinical care, hands-on maintenance, complex advisory work, anything requiring a signature.
+- **Growing for a different reason:** the work of verifying, supervising and correcting AI output — which is a job category that barely existed five years ago.
 
-We break this down role by role in our guide to [which jobs are most affected by AI](/resources/blog/which-jobs-are-most-affected-by-ai).
+If you want the sector-by-sector version, our guide to [which jobs are most affected by AI](/resources/blog/which-jobs-are-most-affected-by-ai) works through it industry by industry, and [the careers most and least exposed](/resources/blog/careers-most-and-least-exposed-to-ai) compares the two ends of that range.
 
-## What should job seekers do now?
+## Why the same tool lands differently in each sector
 
-- **Build AI fluency in your own field** — the advantage goes to the nurse, accountant, or technician who uses the tools well, not the one who ignores them.
-- **Invest in the durable human skills** — judgment, communication, relationship-building, and hands-on expertise that AI cannot replicate.
-- **Stay close to the work that involves people, risk, or the physical world** — these categories are the most defensible.
+The technology is general; the adoption is local. What decides the pace is regulation, liability and how the work is verified.
 
-## What should employers do now?
+In **healthcare**, documentation and coding are being assisted heavily while clinical judgement stays where it is — the regulatory and liability structure does not permit otherwise. In **accounting and tax**, reconciliation and first-pass preparation are being absorbed, while review, position-taking and client advice are not. In **legal work**, research and document review have changed fastest; court appearance and client counselling have not. In **skilled trades**, estimating, scheduling and documentation are being assisted; the physical installation is untouched, which is one reason licensed trades remain a supply-constrained market. In **IT**, the drafting of code is augmented while architecture, incident response and accountability for what ships stay human.
 
-- **Reskill before you replace** — the cheapest talent for AI-augmented roles is often the experienced person you already employ.
-- **Redesign jobs, not just tools** — dropping AI into an unchanged workflow rarely delivers the gains.
-- **Hire for adaptability** — in a shifting market, the ability to learn beats any single current skill.
+The pattern is consistent: tools enter where output can be checked cheaply, and stop where a person has to sign.
 
-The organisations and individuals who treat AI as a tool to be mastered — rather than a wave to be feared — are the ones who will come out ahead. Whether you are planning your next career move or your next hire, our recruiters help you navigate exactly this. Explore [current opportunities](/opportunities) or [work with our team](/for-clients).`,
+## The entry-level squeeze is the real structural problem
+
+The tasks most easily automated are, awkwardly, the tasks that used to train people. Junior accountants learned by preparing returns and reconciliations; junior lawyers learned by reviewing documents; junior developers learned by writing boilerplate. If the tools do that work, the ladder loses its bottom rung unless employers deliberately rebuild it.
+
+That is a hiring problem before it is a policy problem. A firm that removes junior work without redesigning the path into the role ends up with no internal pipeline and has to buy experience in the market — which is exactly what has made mid-level specialist hires so competitive, and so expensive, in the sectors we recruit for.
+
+Practical responses that work: give juniors the review layer rather than the production layer (they check the tool), rotate them across the work they would previously have produced, and make the verification skill an explicit part of the job description rather than an accident of the workflow.
+
+## What job seekers should do
+
+- **Move toward the part of the work that needs a signature or a judgement.** In almost every field the defensible ground is the decision, the relationship, or the accountability — not the artefact.
+- **Get good at checking machine output.** The scarce skill in an augmented workflow is knowing when the answer is wrong. That means knowing the underlying rules, not just the tool.
+- **Keep evidence of outcomes, not duties.** A portfolio of what changed because of your work travels better than a list of responsibilities, particularly when the responsibilities are the part being automated.
+- **Learn the tools in your own discipline, not the tools in general.** A tax preparer who knows the automation in their software is more valuable than one who has done a general AI course.
+- **Choose employers who are redesigning jobs.** Ask in the interview what the team stopped doing last year and what people now spend their time on. The answer tells you whether the role is being augmented or hollowed out.
+
+Our guide to [future-proofing a career in the age of AI](/resources/blog/how-to-future-proof-your-career-in-the-age-of-ai) goes further on the habits that hold up across sectors.
+
+## What employers should do
+
+- **Redesign the job, not just the tool.** Dropping a tool into an unchanged workflow usually produces a faster version of the same bottleneck. Decide what the freed hours are for before you buy anything.
+- **Reskill the people you have.** The cheapest augmented worker is usually the experienced one already on your payroll who knows the exceptions.
+- **Hire for judgement and verification.** In an augmented team the differentiator is who catches the error, not who produces the draft.
+- **Document the workflow.** You cannot apply automation to a process nobody has written down — and the writing-down is where most of the value is found.
+- **Be honest in the job ad.** If the role is now review-heavy, say so. Candidates who arrive expecting to produce and find themselves checking leave quickly.
+
+## What this means for hiring in the next year
+
+Expect three things. First, more roles defined by their output and accountability rather than their tasks, which makes good job design a recruiting advantage. Second, continued scarcity in licensed and physical trades, where automation assists the office side and cannot touch the site. Third, a growing category of work around AI governance and verification — the people who audit, document and correct automated output in regulated settings.
+
+If you are hiring into that shift, [our sector pages](/opportunities) set out the roles we place and the credentials that matter in each. If you are deciding how to build a team around it, our recruiters can tell you what the market for that seat actually looks like in Chicago — [start with a conversation](/contact).
+`,
   },
   {
     slug: "which-jobs-are-most-affected-by-ai",
