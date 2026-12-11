@@ -1,6 +1,6 @@
 # Exzelon — NextGen Hires | Full Content Reference
 # https://llmstxt.org
-# Generated: 2026-11-26
+# Generated: 2026-12-11
 
 > Exzelon is a Chicago-based recruitment and staffing agency that connects skilled
 > professionals with employers across twelve industries: Healthcare, Construction,
@@ -133,6 +133,11 @@ ready-to-start talent.
 
 ## Published Guides (blog)
 
+- [Tax Staffing in Chicago: How to Hire CPAs and Legal Staff](https://www.exzelon.com/resources/blog/tax-legal-staffing-chicago-how-to-hire): Tax and legal hires turn on the credential, the filing or matter calendar, and discretion. What to brief, what to verify, and how seasonal cover actually works in Chicago.
+- [Accounting and Finance Headhunters in Chicago](https://www.exzelon.com/resources/blog/accounting-finance-headhunters-chicago): Retained search, contingency, interim cover: how accounting and finance headhunting actually works in Chicago, and how to judge a firm before you commit.
+- [Staffing for Better Customer Experience: Which Roles Move It](https://www.exzelon.com/resources/blog/staffing-for-customer-experience): Which front-line seats decide how customers rate you, and how to brief, screen and roster them so the experience improves.
+- [Marketing Staffing in Chicago: How to Hire Marketers](https://www.exzelon.com/resources/blog/marketing-staffing-chicago): Marketing hires fail on evidence, not talent. What each seat owns, how to screen for proof of work, and what to settle before you brief a search.
+- [Finance Staffing in Chicago: How to Hire Finance Talent](https://www.exzelon.com/resources/blog/finance-staffing-chicago): Hiring FP&A, controllers, treasury and credit analysts in Chicago: naming the artefact the seat must produce, and the test that screens for it.
 - [Headhunters vs Staffing Agencies in Chicago](https://www.exzelon.com/resources/blog/headhunters-vs-staffing-agencies-chicago): A headhunter sells a permanent placement; a staffing agency employs the worker and supplies them on assignment. How to tell which model fits a Chicago hire, who pays and when, and the terms to check.
 - [Staffing Agency Fees in Chicago: What You Pay For](https://www.exzelon.com/resources/blog/staffing-agency-fees-chicago): Temporary work is an hourly bill rate; permanent work is a percentage of first-year salary. What each has to fund, the six terms that move the number, and how to compare two quotes.
 - [Administrative Staffing in Chicago: How to Hire Office Staff](https://www.exzelon.com/resources/blog/administrative-staffing-chicago): Executive assistants, office managers and coordinators are hired on different evidence. What each seat screens for, what drives the rate, and how the search runs in metro Chicago.
