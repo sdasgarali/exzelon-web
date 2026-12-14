@@ -92,9 +92,11 @@ const sectorGuides = [
   { slug: "engineering-recruiters-chicago-how-to-hire", sector: "Engineering" },
   { slug: "manufacturing-staffing-chicago", sector: "Manufacturing" },
   { slug: "it-staffing-chicago-how-to-hire", sector: "IT" },
-  { slug: "administrative-staffing-chicago", sector: "Administrative" },
-  { slug: "distribution-staffing-chicago-how-to-hire", sector: "Distribution" },
+  { slug: "finance-staffing-chicago", sector: "Finance" },
   { slug: "accounting-staffing-chicago", sector: "Accounting" },
+  { slug: "administrative-staffing-chicago", sector: "Administrative" },
+  { slug: "marketing-staffing-chicago", sector: "Marketing" },
+  { slug: "distribution-staffing-chicago-how-to-hire", sector: "Distribution" },
 ];
 
 export default function ResourcesPage() {
