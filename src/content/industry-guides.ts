@@ -93,6 +93,7 @@ export const industryGuides: Record<string, IndustryGuide> = {
       { slug: "industrial-electrician-staffing-chicago", label: "Industrial Electrician Staffing in Chicago" },
       { slug: "master-electrician-staffing-licensing-and-hiring-guide", label: "Master Electrician Licensing and Hiring" },
       { slug: "electrical-staffing-how-electrician-hiring-works", label: "How Electrician Hiring Really Works" },
+      { slug: "electrical-staffing-agency-temp-vs-temp-to-hire-vs-direct-hire", label: "Temp vs. Temp-to-Hire vs. Direct Hire" },
     ],
   },
 
