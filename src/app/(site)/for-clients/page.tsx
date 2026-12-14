@@ -96,11 +96,21 @@ const employerFaqs = [
 /**
  * Employer-side reading. Every published guide links to /for-clients, but this page — the one
  * employers land on, and the one every sector page and article points at — linked no article at
- * all. The five below are the employer-intent guides (fees, choosing an agency, contract terms,
- * alternatives, cost of a bad placement); they get a stable inbound link from the commercial page
- * instead of only from the blog index. Slugs must stay in sync with the published posts.
+ * all. The guides below are the employer-intent ones (engagement models, fees, choosing an agency,
+ * contract terms, alternatives, cost of a bad placement); they get a stable inbound link from the
+ * commercial page instead of only from the blog index. Slugs must stay in sync with the published posts.
  */
 const employerGuides = [
+  {
+    slug: "temp-to-hire-how-it-works",
+    title: "Temp-to-hire: how it works",
+    desc: "Who employs the worker, what the bill rate and conversion fee cover, and the terms to settle before day one.",
+  },
+  {
+    slug: "headhunters-vs-staffing-agencies-chicago",
+    title: "Headhunters vs staffing agencies",
+    desc: "Which model fits a permanent seat, a contract seat or a confidential search — and the questions that tell them apart.",
+  },
   {
     slug: "staffing-agency-fees-chicago",
     title: "Staffing agency fees in Chicago",
