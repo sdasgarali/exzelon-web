@@ -6,7 +6,8 @@ import { testimonials } from "@/content/site-content";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Feedback",
+  // Bare "Feedback" spent 34 characters on a title with no topic in it.
+  title: "Client & Candidate Feedback",
   description: "Share your experience with Exzelon. Feedback from candidates and employers shapes how we run placements, screening and communication.",
   path: "/resources/feedback",
 });
