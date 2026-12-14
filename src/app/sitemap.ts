@@ -15,9 +15,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Freshness signal for the static marketing pages. A fixed date (bumped on content
   // changes) is honest — unlike `new Date()`, which would claim edits on every hourly
   // regeneration. Update when static page copy meaningfully changes.
-  // 2026-11-26: /for-clients gained the employer-guide block, /resources/blog a heading, and the
-  // home page a query-bearing H1 — all after the previous 2026-11-11 stamp.
-  const SITE_UPDATED = new Date("2026-11-26");
+  // 2026-12-08: the twelve sector pages gained their FAQ blocks and /resources listed every sector
+  // guide — the last copy edits to these routes — after the previous 2026-11-26 stamp.
+  const SITE_UPDATED = new Date("2026-12-08");
 
   const staticRoutes = [
     "", "/about", "/for-clients", "/opportunities", ...(jobsEnabled ? ["/jobs"] : []), "/contact",
