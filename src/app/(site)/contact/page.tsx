@@ -21,8 +21,29 @@ const channels = [
 ];
 
 export default function ContactPage() {
+  // The contact page is the site's NAP surface (address, phone, email in the markup) but it
+  // declared only the org node and a breadcrumb — no page entity at all. A `ContactPage`
+  // naming the org as `mainEntity` ties the phone number, the address and the page together
+  // for entity extraction, which is what local and answer-engine surfaces read.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${site.url}/contact#webpage`,
+    url: `${site.url}/contact`,
+    name: "Contact Exzelon — Chicago Staffing and Recruiting Agency",
+    description:
+      "Reach Exzelon's Chicago recruiting team by phone, email or the contact form — for hiring briefs, applications, and questions about open roles.",
+    isPartOf: { "@id": `${site.url}/#website` },
+    about: { "@id": `${site.url}/#organization` },
+    mainEntity: { "@id": `${site.url}/#organization` },
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <PageHeader
         eyebrow="Contact Us"
         crumbs={[{ label: "Contact Us" }]}
