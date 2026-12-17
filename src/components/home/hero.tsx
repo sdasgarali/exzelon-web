@@ -155,7 +155,7 @@ export function Hero({ jobs }: { jobs: Job[] }) {
       <div className="relative border-t border-white/10 bg-brand-800/40 py-6">
         <div className="container-x">
           <p className="mb-4 text-center text-xs font-medium uppercase tracking-[0.14em] text-white/45">
-            Opportunities with leading employers
+            Roles we place across Chicago and nationwide
           </p>
           <LogoMarquee invert />
         </div>
