@@ -17,6 +17,85 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "administrative-recruiters-chicago",
+    title: "Administrative Recruiters in Chicago: How to Choose One",
+    excerpt:
+      "What an administrative recruiter in Chicago does, how hiring through one works, and the four questions that separate a specialist from a generalist.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-17",
+    body: `An administrative recruiter fills the support seats a company cannot leave empty: the executive assistant who keeps a principal's calendar honest, the office manager who runs a building, the coordinator holding eight deadlines at once. In Chicago the useful distinction is not the job title — every agency uses the same ones — but whether the recruiter works administrative roles all day. A specialist knows which systems a Loop investment team expects to see on a résumé, what an office manager in Elk Grove is competing against, and why a candidate who is excellent in one seat is wrong for the other. This guide covers what an administrative recruiter does, when hiring through one beats hiring directly, how the money works, and the questions that separate a specialist from a generalist.
+
+## What an administrative recruiter actually does
+
+A recruiter working administrative seats owns four things.
+
+**The intake.** A good recruiter will not take a job title and start sending résumés. They will ask who the person supports, what the calendar looks like week by week, which systems the team runs, what the seat can decide without asking, and what the last person in the role struggled with. That conversation is the brief, and it is the difference between five relevant candidates and fifteen maybes.
+
+**The search.** Administrative hiring is not only posting. Experienced assistants and office managers are usually employed and not reading job boards. They move when a recruiter describes a specific role — a named principal, a real range, a schedule that works — rather than a generic opening.
+
+**The screen.** Systems, the seniority of the people supported, the reason for leaving the last two roles, and a practical exercise. A specialist will test rather than guess: a calendar-conflict scenario, a short inbox triage, a proofreading task, a timed data-entry sample.
+
+**The close.** Offer, references and — for contract and temp-to-hire seats — onboarding, payroll and compliance handled by the agency rather than by your office manager.
+
+What a recruiter does not do is decide what the role is for, run your interview loop, or replace your judgement on the person. If a firm offers to make the hiring decision for you, you are talking to a body shop rather than a specialist.
+
+## The seats and what each one screens for
+
+"Administrative" covers several jobs. Our [administrative roles page](/opportunities/administrative) lists the profiles we place most often, and the [Chicago administrative hiring guide](/resources/blog/administrative-staffing-chicago) goes role by role. The short version:
+
+- **Executive assistant.** Judgement, discretion, and the ability to write in someone else's voice. Ask what they owned without being told, and how they handled two executives' conflicting priorities.
+- **Office manager.** An operations job with an administrative title: vendors, facilities, onboarding logistics, a budget. Ask them to describe a system they built, not one they inherited.
+- **Administrative or project coordinator.** Follow-through under competing pressure. Ask how they tracked a project with ten open threads and what happened when someone did not answer.
+- **Receptionist and front desk.** Composure. Someone who has juggled a lobby, a multi-line phone and a security desk at once has a skill that never appears on a résumé.
+- **Data entry and back-office support.** Speed and accuracy, which you test rather than interview for.
+
+## Specialist or generalist: four questions that tell them apart
+
+Every agency claims to be an administrative specialist. These questions produce answers you can check.
+
+1. **What share of your placements are administrative seats?** A specialist answers with a range and a list of roles. A generalist changes the subject to industries.
+2. **Who runs the first screen, and what do they ask?** You want a recruiter who describes the systems they probe and the exercise they set. A coordinator reading a checklist will say "we check culture fit".
+3. **How do you test for accuracy?** If the answer is an interview, the firm is hiring on impression, which is how many administrative placements fail inside the first quarter.
+4. **Which administrative roles did you fill last year, and what did they screen poorly?** A firm that works the market can describe a seat's failure mode without naming a client. A firm that does not will talk about process instead.
+
+## How the money works
+
+Three engagement models carry three different risks:
+
+- **Temporary.** An hourly bill rate that funds the worker's wage, employer costs, screening and the agency margin. Right for coverage: a leave, a busy quarter, a reception desk that cannot be empty.
+- **Temp-to-hire.** The same, with a conversion formula written down before the first shift. Right when you know the seat is permanent but want to see how a person handles your executives and your busy season.
+- **Direct hire.** A one-time placement fee on first-year salary, usually with a replacement guarantee. Right for the senior, confidential seats.
+
+Ask for the pay rate and the bill rate separately, so you can see what the candidate actually receives. What each line item has to fund — and the contract terms that move the number — is set out in [staffing agency fees in Chicago](/resources/blog/staffing-agency-fees-chicago). If you are still choosing between models, [headhunters vs staffing agencies](/resources/blog/headhunters-vs-staffing-agencies-chicago) compares a permanent-search firm with an agency that employs the worker.
+
+## Briefing an administrative recruiter
+
+The intake is where a search is won or lost. Bring:
+
+- **The principal, not just the title.** Who the person supports, how many people, and how senior they are. Supporting a founder prices differently from supporting a team of five.
+- **The calendar.** The weekly, monthly, quarterly and annual rituals nobody has written down. New administrators spend their first month discovering them.
+- **The systems.** Outlook or Google, Concur, NetSuite, DocuSign, a specific ticketing tool. Be exact; "proficient in MS Office" tells a recruiter nothing.
+- **The decision boundaries.** What this person can commit to without asking, and what must be escalated.
+- **The schedule and the commute.** A Downtown-only five-day role narrows the pool to candidates willing to trade on the commute. Hybrid and transit-adjacent roles draw deeper.
+- **What good looks like in ninety days.** If you cannot describe it, you are not ready for a direct hire — take the temp-to-hire route instead.
+
+## Where administrative hiring goes wrong
+
+- **Hiring on impression.** A likable interview predicts much less than whether someone can hold a calendar under pressure. That is what the practical exercise is for.
+- **Asking for a Swiss army knife.** A description that wants an assistant who also runs payroll, facilities and social media is filled by someone mediocre at all three.
+- **A slow feedback loop.** The strongest assistants are choosing between two or three offers. Three days of silence after the final interview loses them.
+- **Treating support work as junior.** An executive assistant who reads a room and guards a principal's time is not a junior hire at a junior price.
+
+## If you are the candidate
+
+The same logic runs in reverse. Tell the recruiter which principal you thrive with, which systems you genuinely know, and the schedule you can commit to for a year. Bring the specifics that prove judgement: one decision you made without being asked, one conflict you resolved. The [resume guide](/resources/blog/5-steps-to-a-standout-resume) covers how to present that as evidence rather than as a list of duties.
+
+## Next step
+
+Exzelon recruits administrative seats across the Chicago metro — executive assistants, office managers, coordinators, front-desk and back-office support — on a temporary, temp-to-hire or direct-hire basis. If you are weighing a search, [tell us what you are hiring for](/for-clients) and a recruiter will bring back a shortlist built against the brief rather than the title. If you would rather compare providers first, start with [how to choose a staffing agency](/resources/blog/best-staffing-agencies-in-chicago-how-to-choose).`,
+  },
+  {
     slug: "headhunters-vs-staffing-agencies-chicago",
     title: "Headhunters vs Staffing Agencies in Chicago",
     excerpt:

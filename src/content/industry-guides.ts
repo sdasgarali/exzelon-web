@@ -236,6 +236,7 @@ export const industryGuides: Record<string, IndustryGuide> = {
     ],
     relatedGuides: [
       { slug: "administrative-staffing-chicago", label: "Administrative Staffing in Chicago" },
+      { slug: "administrative-recruiters-chicago", label: "Administrative Recruiters in Chicago" },
       { slug: "5-steps-to-a-standout-resume", label: "5 Resume Tips That Actually Get You Noticed" },
       { slug: "how-staffing-agencies-work-a-guide-for-job-seekers", label: "How Staffing Agencies Work" },
     ],
