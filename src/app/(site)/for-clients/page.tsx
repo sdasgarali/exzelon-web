@@ -13,6 +13,38 @@ import { industryCountWord } from "@/content/industries";
 import { site } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
+/**
+ * The commercial page sells six employer services and emitted no service entity at all — only
+ * the org node and a breadcrumb — while each of the twelve /opportunities/<sector> pages carries
+ * a `Service`. A crawler reading this page had the catalogue in the markup but nothing tying
+ * "recruitment", "staffing" and "direct hire" to Exzelon as the provider, in the market served.
+ * Mirrors the sector Service entity: provider → org node, Chicago/Illinois/US coverage, and an
+ * OfferCatalog built from the same `services` array the page renders.
+ */
+const servicesJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": `${site.url}/for-clients#service`,
+  name: "Recruitment and staffing services",
+  serviceType: "Recruitment, staffing and workforce administration",
+  description: `Employer-facing recruitment, staffing, travel, direct-hire, onboarding and administration services across ${industryCountWord} industries, delivered from Chicago, Illinois and nationwide.`,
+  url: `${site.url}/for-clients`,
+  provider: { "@id": `${site.url}/#organization` },
+  areaServed: [
+    { "@type": "City", name: "Chicago" },
+    { "@type": "State", name: "Illinois" },
+    { "@type": "Country", name: "United States" },
+  ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Employer services",
+    itemListElement: services.map((s) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: s.title, description: s.description },
+    })),
+  },
+};
+
 export const metadata: Metadata = pageMetadata({
   // With the layout's brand template this title rendered at 59 characters — past the ~60-character SERP
   // width — and the description was assembled from the full twelve-sector list.
@@ -131,6 +163,10 @@ const employerGuides = [
 export default function ForClientsPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd).replace(/</g, "\\u003c") }}
+      />
       <PageHeader
         eyebrow="For Clients"
         crumbs={[{ label: "For Clients" }]}
