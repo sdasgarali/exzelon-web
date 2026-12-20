@@ -2256,7 +2256,7 @@ If you are staffing a warehouse, a fulfilment centre, or a transport operation a
     category: "Hiring",
     author: "Marcus Bell",
     date: "2026-10-09",
-    body: `Electrical staffing is the work of sourcing, verifying, and placing electricians and electrical technicians into jobs — permanent, contract, or per-project — through recruiters who understand licensing, specialisation, and safety certification. Its purpose is narrow and specific: to find the right electrician for one particular job, rather than any electrician who happens to be available.
+    body: `Electrical staffing is the work of sourcing, verifying, and placing electricians and electrical technicians into jobs — permanent, contract, or per-project — through electrical recruiters who understand licensing, specialisation, and safety certification. Its purpose is narrow and specific: to find the right electrician for one particular job, rather than any electrician who happens to be available.
 
 That distinction matters because most stalled electrical hires are not caused by a shortage of electricians. They are caused by mismatches. A maintenance electrician with fifteen years in a plant and a commercial journeyman running conduit in occupied buildings share a licence class and almost nothing else. Screen one against the other's job description and you will reject a strong candidate for the wrong reason.
 
@@ -2321,7 +2321,7 @@ We list the roles and specialisations we place on our [electrical opportunities 
 
 ## If you are an employer, brief the search properly
 
-The brief is where an electrical search is won or lost. A recruiter who knows the worksite, the licence the role requires, the shift, and the failures the previous person had can go straight to the right people. A recruiter working from a job title alone has to guess.
+The brief is where an electrical search is won or lost. An electrical recruiter who knows the worksite, the licence the role requires, the shift, and the failures the previous person had can go straight to the right people. A recruiter working from a job title alone has to guess.
 
 Bring three things to the intake conversation: the licence the job legally requires, the specific systems and voltage classes the person will work on, and the honest constraints — schedule, travel, and pay band. If the role has been open for months, say what has already been tried. Failing searches carry useful information.
 
@@ -2609,7 +2609,7 @@ If you would rather not run that evaluation cold, [tell us about the role](/for-
 
 ## The two labels describe different work, not different seniority
 
-Neither title is a promotion from the other. A journeyman commercial electrician who has spent a decade running conduit through occupied office fit-outs is genuinely senior — and genuinely unprepared for a plant where a wrong move takes a production line down or puts them in front of 480-volt switchgear they have never operated.
+The difference between industrial and commercial electrician roles is not seniority: neither title is a promotion from the other. A journeyman commercial electrician who has spent a decade running conduit through occupied office fit-outs is genuinely senior — and genuinely unprepared for a plant where a wrong move takes a production line down or puts them in front of 480-volt switchgear they have never operated.
 
 The commercial side of the trade is about installation quality and inspection. Work is planned around the general contractor's schedule, inspected by the local authority having jurisdiction, and handed over building by building. The electrician's value is in layout, code compliance, finish, and the ability to coordinate with other trades in a space that has to keep functioning around them.
 
@@ -2998,6 +2998,8 @@ If you are hiring engineers now, [tell us what the role involves](/for-clients) 
     author: "Marcus Bell",
     date: "2026-11-14",
     body: `Accounting staffing in Chicago comes down to three decisions made before the search starts: which seat you are actually filling, whether it is permanent or seasonal capacity, and what software the person has to be fluent in on day one. Get those wrong and you will interview pleasant, qualified accountants who cannot run your close. Get them right and the search is usually short — accounting is one of the few functions in this market where the work is genuinely comparable from one employer to the next, which means a specific advert and a specific screen produce a shortlist you can trust.
+
+That is also the test to apply when you compare accounting staffing agencies in Chicago. The useful question is not which firm quotes the lowest percentage; it is whether the firm can tell you, before it sends a shortlist, which seat you are filling, whether the work is permanent or seasonal, and which ledger system the person has to know on day one. A recruiter who asks those three questions is screening against your close; one who sends resumes first is not.
 
 This is written for the controller, CFO, finance manager or office manager filling the seat: what each accounting role screens for, how the calendar shapes the hiring, and how to run the process so the first close after the start date is not the one where something gets missed.
 
