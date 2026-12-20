@@ -1,6 +1,21 @@
+import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ui/button";
 import { Icon } from "@/components/ui/icon";
 import { jobsEnabled } from "@/lib/site";
+
+// Next injects `<meta name="robots" content="noindex">` for a 404, but the root layout's
+// robots metadata is rendered as well — the live 404 page emitted BOTH `noindex` and
+// `index, follow, max-image-preview:large …` (measured 2026-12-20) and inherited the home
+// page's title and description. A conflicting pair like that is a signal no crawler should
+// have to resolve. Next 16 resolves `not-found` metadata as the last item in the tree
+// (errorConvention), so declaring robots/title here replaces the inherited values and leaves
+// one consistent noindex page.
+export const metadata: Metadata = {
+  title: "Page not found",
+  description:
+    "The page you requested doesn't exist. Browse the sectors we staff, read the hiring guides, or contact the Exzelon team.",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (
