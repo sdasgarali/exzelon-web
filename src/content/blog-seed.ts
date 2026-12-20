@@ -2987,7 +2987,7 @@ If the role is unusual — a rare discipline, a senior seat, a specific plant �
 
 For a single, well-defined engineering role with a strong internal pipeline, a generalist agency can work. For scarce disciplines, senior seats, or several hires at once, depth wins — the same conclusion we reach in our comparison of [local and national staffing agencies in Chicago](/resources/blog/local-vs-national-staffing-agency-chicago). The test is simple: ask the agency to name the last three engineering roles they filled in your discipline. A specialist answers immediately; a generalist changes the subject.
 
-If you are hiring engineers now, [tell us what the role involves](/for-clients) and we will tell you which pool the candidate is likely to come from, what the licence requirement means for the search, and how the process should run. You can also [browse the engineering roles we place](/opportunities/engineering) or [talk to a specialist recruiter](/contact) about the market for your seat.`,
+If you are hiring engineers now, [tell us what the role involves](/for-clients) and we will tell you which pool the candidate is likely to come from, what the licence requirement means for the search, and how the process should run. If the brief is still crossing two disciplines, our guide to [mechanical vs electrical vs civil engineering hires](/resources/blog/mechanical-vs-electrical-vs-civil-engineer-hiring) sets out what each is hired to produce and what to screen on. You can also [browse the engineering roles we place](/opportunities/engineering) or [talk to a specialist recruiter](/contact) about the market for your seat.`,
   },
   {
     slug: "accounting-staffing-chicago",
@@ -3259,5 +3259,94 @@ If a seat is open now, [send us the brief](/contact) — channel, funnel stage, 
 ## The short version
 
 Marketing staffing works when the brief names the channel, the stack, the measure and the management shape; when the shortlist comes from the right pool rather than the same pool; and when screening is a work sample instead of a portfolio tour. The candidates are in the market — most of them are employed, doing the work now, and not reading job boards. A brief specific enough to fail is specific enough to fill.`,
+  },
+  {
+    slug: "mechanical-vs-electrical-vs-civil-engineer-hiring",
+    title: "Mechanical vs Electrical vs Civil Engineer: A Hiring Guide",
+    excerpt:
+      "Mechanical, electrical, civil and process engineers do different work and are hired on different evidence. What each discipline owns, and how to brief it.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-20",
+    body: `Mechanical, electrical, civil and process engineers share a job family and almost nothing else. A mechanical engineer is hired on equipment, machines and thermal design; an electrical engineer on power distribution, controls and electronics; a civil or structural engineer on site work, drawings and sealed calculations; a process engineer on the plant that turns raw material into product. The discipline decides the candidate pool, the licence that matters and the evidence worth screening. Settle the discipline before you write the advert, and the rest of the search gets considerably shorter.
+
+## The four disciplines, and what each is hired to produce
+
+**Mechanical engineering** is about equipment and energy: HVAC and building systems, machine design, manufacturing equipment, plant utilities, product design, and the analysis that supports them. The evidence is a machine, a system or an equipment schedule the person personally designed — the loads they calculated, the unit they selected, the drawings they issued and the commissioning they stood through.
+
+**Electrical engineering** is design, not installation. Electrical engineers produce single-line diagrams, panel and equipment schedules, motor-control and controls drawings, power distribution and lighting design, and the studies that safety programmes depend on. Electricians build what these engineers design; the two roles draw from different pools and should never be advertised as one.
+
+**Civil and structural engineering** owns the site and the structure: site layout, grading and drainage, utilities, roads and water, and the frame that carries the building. The work is usually governed by a permitting authority, which means the calculations and drawings carry a professional seal and are read by a reviewer who is paid to find what is missing.
+
+**Process (chemical) engineering** owns the plant that transforms material: mass and energy balances, piping and instrumentation diagrams, equipment sizing, scale-up, and the troubleshooting when a line will not hold spec. It is the discipline behind food, pharmaceutical, chemical, refining and utility plants, and it is the one most often confused with project engineering — a delivery role rather than a technical one.
+
+Two hybrids are worth naming because they are common in the metro: **controls and automation engineers**, usually electrical or mechanical by degree and hired for PLC, SCADA and instrumentation work; and **project engineers**, who coordinate an engineering scope and are hired for delivery experience rather than for a design specialism.
+
+## The licence question changes with the discipline
+
+Professional licensure is the single biggest filter in an engineering search, but it does not apply the same way in all four disciplines. A PE is issued by the state board — in Illinois, the Department of Financial and Professional Regulation — after an accredited degree, the Fundamentals of Engineering exam, a documented period of progressive experience and the Principles and Practice exam. Three consequences follow for a brief:
+
+- **Civil and structural roles usually need the licence.** If the deliverable is a stamped drawing set or report for a permitting authority, the PE is the point of the hire rather than a nice-to-have. Illinois licenses structural engineers separately for building work, so confirm which seal the work actually requires before the advert goes out.
+- **Mechanical, electrical and process roles may or may not.** Design work for external clients — consulting, MEP and design firms, utilities — habitually carries a seal. Plant and manufacturing roles often do not, because the deliverable is equipment and uptime rather than a permitted document. Ask what gets sealed before deciding the licence is required.
+- **A licence is state-specific.** An engineer licensed in Indiana or Wisconsin is not licensed in Illinois until the comity application clears, and that takes time. If the role seals work from month one, say so in the advert and plan for the transfer.
+
+When the licence is required, verify it: take the licence number, check the state's public register, and confirm the discipline and the status rather than trusting a line on a CV.
+
+## What each discipline is screened on
+
+Every engineering CV lists software and claims cross-functional collaboration. The screen that works is to ask for one thing the candidate personally produced and then follow it down to the detail.
+
+**Mechanical:** the equipment or system they designed, how they calculated the load, how they selected the unit, what they did when the vendor's data did not match the spec, and how they handled commissioning. Ask which drawings they issued and who reviewed them.
+
+**Electrical:** the drawing set they produced — single-line, panel schedules, controls — and the safety basis behind it. A strong candidate can explain how they sized a feeder, why a protective device was chosen, and how they coordinated with the electricians who installed their design.
+
+**Civil and structural:** the site or structure they designed, the authority that permitted it, and the calculation package behind it. Then the stamp question: what did they seal themselves, and what was sealed by someone else on that project? The answer separates the engineer who owned the work from the one who sat near it.
+
+**Process:** the process they balanced, commissioned or fixed, and the moment it did not hold spec. Ask for a mass and energy balance they built, a P&ID they marked up, and a time they had to work out why a line was producing off-spec material at two in the morning.
+
+**Controls:** the line they programmed and started up, the platform — which PLC, which HMI, which network — and how they handled alarms, version control and change requests from production.
+
+### One question that works for all five
+
+Walk one project end to end in this order: the constraint they were given, the part they personally produced, one decision they made and why, something that went wrong, and what they would do differently. Engineers who did the work answer in the first person and with specifics: the number they changed, the vendor they rejected, the calculation they redid. Engineers who were only in the room stay in the plural.
+
+Ask to see the artefact. A drawing, a model, a calculation sheet or a commissioning report — redacted if necessary — tells you more in five minutes than a skills list does in an hour.
+
+## Write the brief by discipline
+
+The brief is where an engineering search is won or lost, and the discipline changes what it has to contain. Every brief should settle:
+
+- **The deliverable.** A drawing set, a calculation package, a model, a commissioning report, or uptime for a line. This one line decides the pool.
+- **The systems, and the code set the work is inspected under.** Electrical design and electrical-safety practice, building mechanical systems, the permitting authority for a site, the process standards for a plant. Name them; engineers will ask.
+- **The software stack**, and whether migrating off it is part of the job.
+- **Who seals the work.** "This role stamps its own drawings" and "this role works under a licensed engineer" attract different candidates and different pay expectations.
+- **Where the work happens** — office, plant floor, client sites — and the travel percentage.
+- **Design, maintenance or delivery.** Plant engineers keep equipment running, design engineers produce documents, project engineers drive schedules. They are three different hires.
+
+## Where these engineers sit in metro Chicago
+
+The metro has four broad employer types, and they hire the same discipline on different evidence: consulting and design firms, where mechanical and electrical engineers work toward a seal; design-build and EPC contractors, where project and controls engineers move between office and site; manufacturers and plants, where mechanical, electrical and process engineers own equipment and uptime; and utilities, infrastructure and public agencies, where civil and structural engineers work under a permitting regime. Our guide to [Chicago's talent clusters](/resources/blog/where-to-hire-in-chicago-talent-clusters) maps the corridors sector by sector.
+
+## Contract, contract-to-hire or direct hire
+
+- **Contract** suits commissioning, shutdowns, project peaks and cover while a permanent search runs. The work has an end date, which makes the engagement easy to scope.
+- **Contract-to-hire** suits a role where plant-specific process or equipment knowledge is the open question — the kind of fit three interviews cannot settle. Say that conversion is intended, or strong engineers read the role as temporary.
+- **Direct hire** suits the seat that owns a system, a stamp or a client relationship for years.
+
+Decide the shape before the search starts, because the same engineer will accept a contract at a different rate than a permanent offer.
+
+## What stalls an engineering search
+
+- **One advert for two disciplines.** Mechanical plus controls plus project management attracts generalists and satisfies nobody. Pick the core discipline and list the rest as nice-to-haves.
+- **A licence nothing needs.** "PE preferred" on a plant role that never seals a document narrows the pool for no benefit; leaving it off a consulting role that does seal attracts candidates who cannot do the work.
+- **Ambiguity about the stamp.** Candidates with a PE ask early whether they will seal their own work. A vague answer ends the conversation.
+- **A process slower than the market.** The engineers you want are employed, and usually in more than one conversation. A fortnight between interview stages loses them.
+- **Benchmarking on the wrong title.** "Engineer" covers a pay range wide enough to be meaningless. Price the discipline, the licence and the level together — the [Chicago salary guide](/resources/blog/chicago-salary-guide-2026-what-skilled-roles-pay) is the place to start.
+
+## If you are the engineer
+
+The candidates who move fastest are the ones a recruiter can represent without guessing. Put five things in the first message: your discipline and the systems you have designed; your licence — state, type and number — and whether you seal your own work; the software you actually use; where you have worked (plant, consulting, contractor) and the environments you know; and what you want the next role to be. That is enough to put you in front of the right employer rather than the nearest one.
+
+If an engineering seat is open now, [tell us the discipline, the deliverable and whether the role seals its own work](/for-clients). For how an engineering search runs from intake to offer, read [how to hire engineers in Chicago](/resources/blog/engineering-recruiters-chicago-how-to-hire), and to see the disciplines we place, browse [engineering opportunities](/opportunities/engineering).`,
   },
 ];
