@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { Reveal, StaggerGroup, staggerItem } from "@/components/motion/reveal";
@@ -68,7 +69,7 @@ export default function AboutPage() {
           <Reveal>
             <div className="grid grid-cols-2 gap-4">
               {[
-                { icon: "users", value: "All", label: "Sectors served" },
+                { icon: "users", value: "12", label: "Sectors served" },
                 { icon: "award", value: "9 days", label: "Avg. time to offer" },
                 { icon: "badge-check", value: "99%", label: "Compliance pass rate" },
                 { icon: "map-pin", value: "US-wide", label: "Talent network" },
@@ -84,6 +85,67 @@ export default function AboutPage() {
             </div>
           </Reveal>
         </div>
+      </Section>
+
+      {/* How we work — the page is the site's trust surface and was 333 words of values copy:
+          it described what Exzelon believes but never what actually happens to a vacancy. This
+          section states the process (all of it already claimed on /resources/compliance and in
+          the FAQ) and links the two pages a reader would check next. No figures are asserted. */}
+      <Section id="how-we-work">
+        <SectionHeading
+          align="center"
+          eyebrow="The process"
+          title="How a search runs with us"
+          description="The same four steps cover every sector we staff — whether the seat is one nurse, one electrician or a full crew."
+        />
+        <ol className="mx-auto mt-14 grid max-w-5xl gap-6 sm:grid-cols-2">
+          {[
+            {
+              n: "01",
+              title: "The brief",
+              body: "One call on the role itself: the licence or credential the job legally requires, the shift, the site, the systems, and the pay band. If any of those is wrong, this is where it gets corrected — before a single candidate is approached.",
+            },
+            {
+              n: "02",
+              title: "Market map and sourcing",
+              body: "We go to the people already doing the work, not only the ones reading a job board — the employers and corridors in that sector, the people who are employed and not looking, and the candidates who have spoken to us before.",
+            },
+            {
+              n: "03",
+              title: "Verification before the shortlist",
+              body: "Licences checked at the primary source, background and reference checks, I-9 and right-to-work confirmation, and safety certifications tracked for the trades. Nothing is presented to an employer as verified until it has been.",
+            },
+            {
+              n: "04",
+              title: "Shortlist, offer, day one",
+              body: "You get a shortlist you can compare against the brief, we manage the offer and the onboarding paperwork, and the terms you signed govern the placement after the start date.",
+            },
+          ].map((s) => (
+            <li key={s.n} className="rounded-2xl border border-sand-200 bg-white p-8 shadow-[var(--shadow-card)]">
+              <span className="text-sm font-bold tracking-widest text-brand-600">{s.n}</span>
+              <h3 className="mt-3 text-lg font-bold text-ink-900">{s.title}</h3>
+              <p className="mt-2 leading-relaxed text-slate-600">{s.body}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="mx-auto mt-10 max-w-3xl text-center leading-relaxed text-slate-600">
+          Our office is at 6422 N Maplewood Ave, Chicago, IL 60645, and we place candidates across the
+          Chicago metro and nationwide. What each verification step involves is set out on our{" "}
+          <Link
+            href="/resources/compliance"
+            className="font-medium text-brand-700 underline decoration-brand-300 underline-offset-2 hover:text-brand-800"
+          >
+            compliance page
+          </Link>
+          ; the engagement itself — how fees, contracts and guarantees work — is covered in{" "}
+          <Link
+            href="/for-clients"
+            className="font-medium text-brand-700 underline decoration-brand-300 underline-offset-2 hover:text-brand-800"
+          >
+            For Clients
+          </Link>
+          .
+        </p>
       </Section>
 
       {/* Mission & Vision */}
