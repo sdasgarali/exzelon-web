@@ -1392,42 +1392,61 @@ Future-proofing is not a one-time decision; it is a direction. Choose roles and 
     category: "Hiring",
     author: "Marcus Bell",
     date: "2026-08-04",
-    body: `AI has moved from novelty to normal in hiring. Used well, it removes friction and helps you reach the right people faster. Used carelessly, it introduces bias, compliance exposure, and a worse candidate experience. For employers, the opportunity is real — and so is the responsibility.
+    body: `AI in recruitment works in two directions at once: it speeds up the parts of hiring that are really logistics — finding people, parsing applications, booking interviews, summarising notes — and it adds risk wherever a model is allowed to score a person. The employers getting value from it keep the machine on the logistics and a named human on the decision, and they can say what the tool is configured to do, what data it sees, and what happens to the people it filters out. This guide covers where the tools actually sit in a funnel, what Illinois law now expects, and the checks worth running before a screening tool is switched on.
 
-## How is AI changing recruitment?
+## Where AI actually sits in a hiring funnel
 
-AI is now embedded across the hiring funnel:
+Most "AI recruiting" products are one of four things, and they do not carry the same risk.
 
-- **Sourcing** — surfacing candidates who match a role's real requirements, including people who would never appear in a keyword search
-- **Screening** — parsing resumes and applications at scale to shortlist faster
-- **Scheduling and communication** — automating the logistics that cause most drop-off
-- **Insight** — flagging patterns in your pipeline, from bottlenecks to pay-range mismatches
+- **Sourcing** — searching a database, a network or the open web for people who match a role. Low risk when it only surfaces names for a recruiter to look at; higher when it decides who never gets looked at.
+- **Parsing and ranking** — reading applications and ordering them. This is where most tools live. It is genuinely useful for administration, and it is also where an unexamined rule about years of experience or a school name quietly sorts out candidates it should not.
+- **Communication** — drafting outreach, scheduling interviews, chasing confirmations, sending rejection notes. Close to pure upside, provided a person reads anything that goes to a finalist.
+- **Assessment and scoring** — online tests, games, video analysis, generative scoring of a written answer. This is the category with the most legal exposure, because a score is a decision about a person even when it is framed as advice.
 
-The result, done right, is speed: less time lost to administration, more time spent on the human decisions that actually determine a good hire.
+## What the tool does with an applicant's data
+
+Before anything else, get in writing from the vendor: what applicant data leaves your systems; whether the model learns from your candidates and whether that can be switched off; how long records are kept and how they are deleted; where the ranking criteria come from and whether you can see them; and what the tool does with a candidate whose résumé is not in the expected format. A tool that cannot explain how it ranked someone is not ready to filter real applicants, whatever its dashboard looks like.
 
 ## Where does AI in hiring go wrong?
 
 The failure modes are well understood, and every one of them is avoidable:
 
-- **Bias at scale** — a model trained on biased history can automate discrimination faster than any human. This is both an ethical and a legal problem.
-- **Compliance blind spots** — hiring is heavily regulated, and "the algorithm did it" is not a defence. Several jurisdictions now require transparency and auditing of automated hiring tools.
-- **A cold candidate experience** — over-automate and your best candidates feel processed rather than pursued, and walk.
-- **False confidence** — AI screening can reject strong non-traditional candidates who don't fit the pattern.
+- **Bias at scale** — a model trained on historical hiring can automate a preference that used to be inconsistent and personal. That is both a fairness problem and, in a growing set of jurisdictions, a legal one.
+- **Compliance blind spots** — hiring is heavily regulated, and "the algorithm decided" is not a defence. An employer that cannot describe its process to a regulator or a rejected candidate is exposed.
+- **False negatives you never see** — a filter tuned for speed removes the unconventional candidate before a recruiter reads the file, and nobody notices, because nobody logs what was filtered out.
+- **A cold candidate experience** — the strongest applicants are being pursued by several employers at once. Over-automate the conversation and they stop answering.
 
-> AI should widen your funnel and sharpen your judgment — never replace your accountability for who you hire and how.
+> AI should widen your funnel and sharpen your judgement — never replace your accountability for who you hire and how.
 
-## How should employers use AI in hiring responsibly?
+## The Illinois rules you are hiring under in 2026
 
-- **Keep a human in the loop for every real decision** — use AI to inform shortlists, not to auto-reject people.
-- **Audit your tools for bias and compliance** — know what your vendors' systems do, and document it.
-- **Be transparent with candidates** — tell people when automated tools are used; it builds trust and increasingly meets legal requirements.
-- **Protect the human moments** — the conversations, the feedback, the sense that a real person is invested. This is still what wins offers, as we covered in [how employers win top talent faster](/resources/blog/how-employers-win-the-talent-race).
+Two Illinois statutes matter if you hire in this state, and both are about transparency rather than banning tools. What follows is a summary of the public text, not legal advice — have counsel check your process against the current rules.
+
+**The Human Rights Act now covers AI.** HB 3773, signed in August 2024 as Public Act 103-0804, took effect on 1 January 2026. It makes it a civil rights violation under the Illinois Human Rights Act for an employer to use artificial intelligence in a way that discriminates against a member of a protected class, and it requires employers that use AI for employment decisions to give notice to employees. Its scope is wider than the hiring decision: it reaches the use of AI in employment terms, privileges and conditions as well.
+
+**The notice mechanics are still settling.** The Illinois Department of Human Rights published proposed rules implementing the notice requirement and then temporarily withdrew them. The conservative position for an employer is therefore a plain-language notice that says where AI is used in the process, what it is used to do, and how a candidate can ask for a person to look at their application. Publish it where candidates actually look — the job posting, the application form, or a short page on your own site.
+
+**Recorded video interviews have their own statute.** The Illinois Artificial Intelligence Video Interview Act has been in force since 2020. Before an AI system analyses a recorded video interview, the employer must tell the applicant that it will be used, explain how it works and what characteristics it analyses, and obtain the applicant's consent. The applicant can ask for a human to review the interview, and sharing and retention of the video are restricted. If your vendor's "structured interview" feature records and scores video, this is the clause to check.
+
+## A review to run before you switch screening on
+
+1. **Write down what the adverse decision is.** A ranking that a recruiter always overrides is not really a decision. If the tool's output can end an application, say so in writing and own it.
+2. **Ask the vendor for the evidence behind the score.** How the score was built, which characteristics it uses, and whether protected characteristics or proxies can be inputs.
+3. **Test it against people you already know.** Run a sample of recent applications through the tool — including people you hired and people you rejected for good reason — and look at what it would have filtered out. The false negatives tell you more than the accuracy claim does.
+4. **Check that you can see the criteria.** If the reason for a ranking is hidden behind a vendor dashboard, you cannot answer a candidate, a regulator or an auditor.
+5. **Name the human step, and log it.** Decide which calls a person makes with the tool's output in front of them, and keep a record that they did.
+6. **Set the notice and the data terms.** Candidate notice, data-processing terms, retention period, and who can open the video or the test results.
+7. **Give candidates a route to a human.** Not only for video interviews. A two-line "ask for a person to review this" path on the rejection message costs nothing and is the difference between a process that can be defended and an argument.
+
+## What still needs a person
+
+Keep people on the decisions that turn on judgement or on a document: licence and credential verification at the primary source, reference and background checks, pay-range advice, the offer conversation, and the final call on a marginal candidate. The plain test is whether a mistake is reversible and explainable. "The model scored them low" is neither. AI can draft the summary of a phone screen — someone should have listened to the call.
 
 ## Where a specialist partner still wins
 
-The best hiring blends AI's reach with human judgment — and that is exactly what a specialist staffing partner provides. We combine modern sourcing tools with recruiters who understand your industry's credentials, compliance, and culture, so you get pre-vetted candidates and a process that treats people well. That balance is hard to build in-house and easy to get from the right partner.
+The best hiring blends a machine's reach with a human's judgement — and that is what a specialist staffing partner is for. We use sourcing tools and structured screening, and every shortlist still goes through a recruiter who works your sector and knows which credentials, licences and site conditions actually matter in it. That balance is hard to build in-house and easy to get wrong, which is the argument in [how employers win top talent faster](/resources/blog/how-employers-win-the-talent-race).
 
-If you want hiring that is fast, fair, and genuinely human, [talk to our team](/for-clients) about your next role — or learn more about [how we work with employers](/for-clients).`,
+If you are reviewing how AI is used in your hiring, [tell us what you are hiring for](/for-clients) and we will walk through the process with you — or [send us a message](/contact) if you would rather talk it through first.`,
   },
   {
     slug: "how-staffing-agencies-work-a-guide-for-job-seekers",
