@@ -146,7 +146,7 @@ export default function CompliancePage() {
         </div>
       </Section>
 
-      <Section className="bg-sand-50">
+      <Section id="data-protection" className="bg-sand-50 scroll-mt-24">
         <div className="mx-auto max-w-3xl rounded-4xl border border-sand-200 bg-white p-8 shadow-[var(--shadow-card)] sm:p-10">
           <h2 className="text-2xl font-bold text-ink-900">Our commitment</h2>
           <div className="mt-6 space-y-4 leading-relaxed text-slate-600">

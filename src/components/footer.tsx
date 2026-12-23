@@ -111,8 +111,11 @@ export function Footer() {
         <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-xs sm:flex-row">
           <p>© {year} {site.brand}. All rights reserved.</p>
           <div className="flex gap-5">
-            <Link href="/resources/compliance" className="hover:text-white">Privacy</Link>
-            <Link href="/resources/compliance" className="hover:text-white">Terms</Link>
+            {/* Both links used to read "Privacy" and "Terms" and both opened /resources/compliance,
+                which carries neither a privacy policy nor terms of service — three anchors to the
+                same page, two of them promising a document that does not exist. Label the data
+                commitment for what it is and point it at the section that makes it. */}
+            <Link href="/resources/compliance#data-protection" className="hover:text-white">Data &amp; privacy</Link>
             <Link href="/resources/compliance" className="hover:text-white">Compliance</Link>
             <CookieNoticeLink />
           </div>
