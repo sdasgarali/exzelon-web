@@ -29,9 +29,12 @@ export function Hero({ jobs }: { jobs: Job[] }) {
     hidden: {},
     show: { transition: { staggerChildren: 0.09, delayChildren: 0.05 } },
   };
+  // Animate position only, never opacity: this state is server-rendered as an inline
+  // style, so hiding it would leave the hero blank whenever scripts fail or stall.
+  // It must not depend on `reduce` either, which the server cannot know.
   const item: Variants = {
-    hidden: reduce ? { opacity: 0 } : { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
+    hidden: { y: 20 },
+    show: { y: 0, transition: { duration: reduce ? 0 : 0.7, ease: EASE } },
   };
 
   const trust = [
@@ -192,9 +195,9 @@ function HeroJobStack({ jobs, reduce }: { jobs: Job[]; reduce: boolean }) {
   return (
     <div className="relative hidden lg:block" aria-hidden>
       <motion.div
-        initial={reduce ? { opacity: 0 } : { opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.25, ease: EASE }}
+        initial={{ y: 30 }}
+        animate={{ y: 0 }}
+        transition={reduce ? { duration: 0 } : { duration: 0.8, delay: 0.25, ease: EASE }}
         className="relative mx-auto max-w-md"
       >
         <div ref={stackRef} className="space-y-4">
@@ -202,9 +205,9 @@ function HeroJobStack({ jobs, reduce }: { jobs: Job[]; reduce: boolean }) {
             <motion.a
               key={job.id}
               href={jobsEnabled ? `/jobs/${job.id}` : "/contact"}
-              initial={reduce ? { opacity: 0 } : { opacity: 0, x: 40, rotate: i === 1 ? -1.5 : 1 }}
-              animate={{ opacity: 1, x: 0, rotate: i === 1 ? -1.2 : i === 2 ? 1 : 0 }}
-              transition={{ duration: 0.7, delay: 0.35 + i * 0.12, ease: EASE }}
+              initial={{ x: 40, rotate: i === 1 ? -1.5 : 1 }}
+              animate={{ x: 0, rotate: i === 1 ? -1.2 : i === 2 ? 1 : 0 }}
+              transition={reduce ? { duration: 0 } : { duration: 0.7, delay: 0.35 + i * 0.12, ease: EASE }}
               whileHover={reduce ? undefined : { y: -10, rotate: 0, transition: { duration: 0.28, ease: EASE } }}
               className="relative block rounded-2xl border border-white/60 bg-white p-5 shadow-[0_20px_50px_-24px_rgba(6,12,34,0.65)] transition-shadow duration-300 hover:z-10 hover:shadow-[0_36px_72px_-22px_rgba(6,12,34,0.9)]"
               style={{ marginLeft: i === 1 ? "2rem" : i === 2 ? "1rem" : 0 }}
