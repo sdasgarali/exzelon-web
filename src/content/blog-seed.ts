@@ -1670,7 +1670,7 @@ Good agencies are upfront about the role, the pay range, the client where they c
 
 ### 3. A real screening process
 
-This one is counterintuitive: an agency that vets *you* carefully is a good sign. It means employers trust their recommendations, which makes their endorsement worth more. An agency that submits anyone with a pulse is not doing you any favours.
+This one is counterintuitive: an agency that vets **you** carefully is a good sign. It means employers trust their recommendations, which makes their endorsement worth more. An agency that submits anyone with a pulse is not doing you any favours.
 
 ### 4. Local market knowledge
 
