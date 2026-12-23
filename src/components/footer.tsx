@@ -16,8 +16,12 @@ const columns = [
     ],
   },
   {
+    // "Staffing" is in the anchor, not just the hub page: the footer sits on every route, so
+    // this is the single biggest set of sitewide internal links to the twelve sector hubs,
+    // and those hubs target "<industry> staffing" queries. A bare "Electrical" tells a
+    // crawler nothing about what waits behind the link.
     title: "Opportunities",
-    links: industries.map((i) => ({ label: i.name, href: `/opportunities/${i.slug}` })),
+    links: industries.map((i) => ({ label: `${i.name} staffing`, href: `/opportunities/${i.slug}` })),
   },
   {
     title: "Resources",
