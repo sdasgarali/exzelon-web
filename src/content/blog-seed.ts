@@ -17,6 +17,80 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "hire-silex-elgg-engineers-legacy-php",
+    title: "How to Hire a Silex or Elgg Engineer: Legacy PHP Guide",
+    excerpt:
+      "Silex hit end of life in 2018 and Elgg upgrades stall on plugins. How to scope the work, brief the search and screen PHP engineers who can fix or migrate it.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-23",
+    body: `Silex reached end of life in June 2018, and an Elgg installation tends to sit one or two major versions behind the release it started on. So when you hire for either, you are rarely hiring a framework specialist. You are hiring a PHP engineer who can read unfamiliar, ageing code, judge what is worth keeping, and move it forward without breaking the business that runs on it. This guide covers what each stack actually is, the three jobs people call "Silex work", and how to brief, screen and contract for them.
+
+## What Silex and Elgg actually are
+
+### Silex: a micro-framework that became Symfony
+
+Silex was a PHP micro-framework from the Symfony project, built out of individual Symfony components — HttpKernel, Routing, EventDispatcher, and Twig for templates. A Silex application is one front controller: you create the application, register the routes you need, wire services in through service providers, and run it. It was popular for small APIs, admin tools and prototypes because you could stand up an application in a handful of files instead of adopting a full framework.
+
+The project is closed. Silex went into maintenance mode and reached end of life in June 2018, and the Symfony team pointed users at Symfony 4 with Flex, which is deliberately as lightweight as Silex was. That history is useful when you are hiring: a Silex codebase is a Symfony codebase with the framework layer half assembled, so the concepts transfer in both directions.
+
+### Elgg: a social networking engine, not a framework
+
+Elgg is an open-source social networking platform written in PHP on MySQL or MariaDB — member profiles, activity streams, groups, discussions, notifications, file uploads — aimed at community sites and internal networks. It is a platform rather than a framework: most of what makes an Elgg site yours lives in plugins that hook into its event system, and the theme layer.
+
+Elgg is still actively maintained, and the current major line runs on PHP 8.3 with a modern database server. The catch is the upgrade path. Major versions arrive infrequently, and plugin APIs change between them, so a site that has not been upgraded for years cannot usually jump straight to the current release — it has to go through the majors in order, with its plugins audited at each step.
+
+## The three jobs people call "Silex work"
+
+The brief changes completely depending on which of these you actually need. Decide before you hire, because they want different people.
+
+- **Keep it running.** Patch PHP, clear security advisories in dependencies, fix a broken integration, add a small feature. This is maintenance on a codebase nobody knows well. You want a senior PHP contractor, part-time, comfortable working without a test suite.
+- **Upgrade the framework.** Move Silex onto Symfony, or take Elgg from an old major to the current one. This is a project with a start and an end, a risk register, and a rollback plan. You want someone with a completed migration on their record, not just framework familiarity.
+- **Replace it.** Rewrite the application on a modern stack. The most expensive option, and frequently chosen for the wrong reason — an upgrade is usually a fraction of the cost and keeps the business rules that took years to get right. Treat a rewrite as a business decision, not a technical preference.
+
+## Why "Silex developer" is the wrong job title
+
+There is no new supply of Silex engineers. The people who built Silex applications in the 2010s are the same people who moved to Symfony, Laravel or another stack when the project ended. Advertise for a "Silex developer" and you will get a thin response and a lot of people who used it once, years ago.
+
+Advertise for the work instead: a senior PHP engineer with Symfony component experience and a track record on legacy codebases. Then screen for the specific things a Silex or an ageing Elgg site demands — reading code they did not write, upgrading dependencies without breaking behaviour, and knowing when to stop refactoring. The good candidates will recognise the framework by its components in the first conversation.
+
+## How to write the brief
+
+Before you write the advert, open composer.json and composer.lock. The lock file tells you what is actually installed; the readme usually does not. From there the brief needs seven facts:
+
+1. **The stack and versions** — PHP version, framework version (Silex 1 or 2, Elgg major), database engine and version.
+2. **How big and how tested** — rough codebase size, whether there are tests, and what "working" means today.
+3. **The constraint that decides the approach** — a hard deadline, a compliance requirement, a customer contract, or a PHP version that is about to go unsupported.
+4. **Whether you can give access to a runnable environment** — a staging copy is worth more than any interview question.
+5. **How the site is deployed** — the current deploy process constrains what a contractor can safely change.
+6. **Who knows the code today** — and what happens when that person is on holiday.
+7. **What done looks like** — "running on a supported PHP version with no high-severity advisories" is a brief. "Modernise it" is not.
+
+## Screening: five questions and what each answer tells you
+
+1. **"Which Symfony components have you used directly, and how did you wire them?"** A Silex engineer has used Routing, HttpKernel and the DI container by hand. Someone who has only worked inside a full-stack framework will talk about folders and commands instead of components.
+2. **"Tell me about a PHP version upgrade you finished."** What broke, how they found it, what they did about the tests. This separates people who have migrated code from people who have read about migrating code.
+3. **"How would you get tests around an endpoint that has none?"** Legacy maintenance is a testing problem first. Listen for an answer about characterising current behaviour, not for a lecture on test frameworks.
+4. **"What would you check before upgrading an Elgg site by two major versions?"** The right answer starts with a plugin inventory and the upgrade path, then database migrations, deprecations and theme changes. A candidate who starts with "take a backup" has not done one.
+5. **"Have you ever advised a client not to rewrite?"** A judgement question. Anyone who has maintained a profitable legacy application for a few years has an opinion about this, and usually a story.
+
+Ask for a short walkthrough of a service provider or a plugin they wrote, in their own words. Legacy work is reading comprehension as much as writing code, and a fifteen-minute walkthrough tells you more than a take-home task.
+
+## When to hire a Silex engineer rather than a Symfony one
+
+For a short maintenance engagement on an application that is not going anywhere, a contractor who has actually maintained Silex is worth the search: they know the older component versions, the idioms, and which corners of the framework cause trouble. The same holds if you need to hire an Elgg engineer to bump a site through a major version: the person who has done one before beats the person who has only worked on fresh installs. For a migration to Symfony, the stronger hire is usually a Symfony engineer with a completed migration behind them — they will build the target correctly and read the Silex source as they go. For anything touching more than a handful of files, insist on a staging environment and a rollback plan before work starts.
+
+## How to contract it
+
+Legacy work is usually bought one of two ways. **Fixed-scope project** suits an upgrade or migration where "done" can be written down: an audit, a migration plan, the migration, a period of post-launch support. **Hourly maintenance** suits keeping an application running, with a monthly cap and a named person on call. Whatever the shape, settle four things in writing: who owns the new code, how knowledge gets handed over, what happens if the contractor leaves mid-project, and whether a contractor can convert to permanent employment and on what terms. The contract terms that move the price are the same ones that apply to any technical engagement, and we set them out in [what a staffing agency fee actually funds](/resources/blog/staffing-agency-fees-chicago).
+
+## When a recruiter earns their fee on this search
+
+A Silex or old-Elgg search is small, specific and slow to run in-house: the candidate pool is senior, mostly employed, and not reading job boards. What a specialist search adds is a screen for the actual requirement — PHP depth, a migration or two, and the temperament for legacy code — rather than a stack of CVs that list the framework somewhere in a skills section. Our [IT staffing guide](/resources/blog/it-staffing-chicago-how-to-hire) covers how that screen runs for engineering roles generally, and the [technology practice](/opportunities/it) lists the roles we place.
+
+If you are holding a Silex or Elgg application together and deciding whether to maintain, upgrade or move it, [tell us what you are working with](/for-clients) and we will help you scope the brief before you hire for it.`,
+  },
+  {
     slug: "headhunters-vs-staffing-agencies-chicago",
     title: "Headhunters vs Staffing Agencies in Chicago",
     excerpt:
@@ -541,6 +615,8 @@ A requisition that produces a usable shortlist answers five things:
 - **The constraints that shape the engineering.** Data volume, latency targets, uptime expectations, regulatory scope, on-call rotation. A candidate who has only worked on greenfield systems should know before the interview that this one is twelve years old and audited.
 - **The team and the reporting line.** Size, seniority mix, whether there is a lead in place, whether the role is the first engineer in a function. These details change who applies more than any perk.
 - **The process and its timeline**, in the advert. Two conversations and a decision within a week is a selling point; four rounds over six weeks loses candidates who have options.
+
+Legacy stacks are the clearest case of that last point. When the application runs on a framework that reached end of life — Silex, or an old major of Elgg — the requisition has to say so, and the screen has to test the migration rather than the framework name. We set out the brief and the screening questions in [how to hire a Silex or Elgg engineer](/resources/blog/hire-silex-elgg-engineers-legacy-php).
 
 ## Screen in two conversations, not five
 
