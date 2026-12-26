@@ -17,6 +17,96 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "w2-vs-1099-vs-corp-to-corp-staffing",
+    title: "W-2 vs 1099 vs Corp-to-Corp: How Staffing Pay Works",
+    excerpt:
+      "Who employs the worker, who withholds tax, and who carries the insurance — how the three pay models differ when you hire through a staffing agency.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-26",
+    body: `When you hire through a staffing agency, the pay model decides who the employer actually is. On a **W-2** engagement the agency employs the worker: it runs payroll, withholds tax and carries workers' compensation, and invoices you an hourly bill rate. On a **1099** engagement the worker is self-employed and bills you directly. On a **corp-to-corp** engagement you contract with a company the worker owns rather than with the person. The model decides what appears on the invoice, who carries the employment obligations, and how much day-to-day control you can exercise over the work.
+
+## The three models, and what each one puts on the invoice
+
+### W-2 — the agency is the employer of record
+
+This is the default for temporary, contract and temp-to-hire work. The worker is on the agency's payroll, so the agency withholds federal and state income tax, Social Security and Medicare, pays its share of payroll taxes, carries workers' compensation and unemployment cover, and issues the worker a Form W-2 at the end of the tax year. You approve the bill rate, approve timesheets or invoices, and direct the work while the assignment lasts.
+
+Two practical consequences follow. You do not add the person to your headcount, benefits plan or payroll — the agency does. And because the agency is the employer, a workers' compensation claim on an assignment sits with the agency's policy, not yours, which is the main reason employers use W-2 supply for short-term or higher-risk cover.
+
+What the worker receives is only part of that hourly bill rate. The rest funds the employer's statutory costs, the insurance, screening and the agency's margin — the breakdown is worth understanding before you compare two quotes, and it is set out in [what a staffing agency's fee has to cover](/resources/blog/staffing-agency-fees-chicago).
+
+### 1099 — the worker is self-employed
+
+An independent contractor is not an employee of anyone in the engagement. The worker is responsible for their own tax, their own insurance and their own equipment, and you pay an invoice rather than a wage. Nothing is withheld, no Form W-2 is issued, and the agency may be acting only as the introducer and the contracting party rather than as an employer.
+
+This model is a poor fit for shift-based cover. It works where the engagement is a scoped piece of work with a deliverable and a finish date, where the person decides how and when to produce it, and where the relationship ends with the deliverable rather than continuing week to week under supervision.
+
+### Corp-to-corp — you buy from a company, not a person
+
+In a corp-to-corp arrangement the worker supplies services through their own registered business — a single-member LLC, an S-corporation, sometimes a consultancy with several people. You contract with that entity, it invoices you, and it is responsible for paying whoever does the work, with the tax treatment that follows from its own structure.
+
+Corp-to-corp is common for longer technical engagements and for specialists who deliberately operate as a business: they want the contract in the company's name, they carry their own insurance, and they may supply more than one person over the life of the engagement. It suits the buyer who needs a named deliverable and a supplier that can stand behind it — and it adds a layer of due diligence, because you are now contracting with a business whose insurance, registration and personnel you have to check.
+
+## Where each model fits
+
+- **Cover for a leave, a peak or a project with an end date.** W-2 through the agency, billed hourly.
+- **A seat you want to try before committing.** Temp-to-hire: W-2 for the trial period, conversion to your payroll with terms agreed in writing before the first shift.
+- **A defined piece of work produced to a brief.** 1099 or corp-to-corp, depending on whether the person or their company contracts.
+- **A long technical engagement with a specialist who operates as a business.** Corp-to-corp, with the supplier's insurance and registration checked first.
+- **Shift work, supervised work, work that must be done at your site on your schedule.** W-2. This is where the other models get employers into trouble.
+
+## The label on the contract is not what decides the classification
+
+A contract that calls someone an independent contractor does not make them one. What decides the classification is how the relationship actually works: who controls when, where and how the work is done; who supervises it; whether the person is integrated into your team and your routine; who supplies the equipment and the tools; whether the relationship is continuous or job by job; and who carries the financial risk if the work has to be redone.
+
+An electrician on your site, on your shift, working under your foreman, holding your permit to work — that is an employment relationship whatever the paperwork says. A consultant who is engaged for a defined outcome, works to their own method, and delivers against a milestone is not automatically an employee simply because they also have a desk in your building.
+
+This is the boundary that matters most, and it is not a boundary a website should be advising you on. Classification rules differ by statute and by state agency, and they are enforced separately by tax, labour and unemployment authorities. If the seat is genuinely borderline, get advice on the specific engagement — the cost of a half-hour call is trivial next to what a reclassification claim costs.
+
+## What getting the model wrong costs the buyer
+
+- **Unpaid withholding and employer taxes.** If a worker treated as 1099 is later found to have been an employee, the buyer can be pursued for the payroll taxes that were never withheld and the employer's share, with interest and penalties.
+- **A gap in workers' compensation cover.** A self-employed contractor is generally not covered by the buyer's policy. If an injury on your site is later treated as an employment injury, the claim can land on your carrier.
+- **Insurance confusion.** The agency's policy covers its W-2 employees. It does not automatically cover a 1099 contractor's work or a corp-to-corp supplier's. Ask for a certificate of insurance naming your company.
+- **Misrepresentation in the job description.** If you describe the role internally as a contractor while managing it as an employee, your own documents become the evidence against you.
+
+None of this means 1099 or corp-to-corp supply is illegitimate — plenty of specialist engagements genuinely fit those models. It means the model has to match the engagement, not the other way round.
+
+## Eight terms to settle before the first invoice
+
+1. **Which entity employs the worker on day one.** Written down, not assumed.
+2. **Who carries workers' compensation and the limit on it.** Ask for the certificate before the start date.
+3. **Which model the work is billed on.** Hourly bill rate for W-2 supply; an invoice or milestone for a contractor.
+4. **Who withholds tax and issues the tax document.** The agency for W-2, the contractor's business for 1099 and corp-to-corp.
+5. **Who pays the worker and on what schedule.** An agency paying weekly is carrying weeks of payroll before it collects from you.
+6. **What happens on conversion.** If a temp-to-hire worker moves onto your payroll, the fee, the credit for hours already billed, and the point at which the fee falls away.
+7. **The ownership window.** How long after the agency introduces a candidate you remain liable for a fee if you engage that person by another route.
+8. **What screening and insurance are included.** Background checks, licence and credential verification, and a certificate of insurance should be line items in the agreement, not assumptions.
+
+## Questions to ask the agency about how the worker is paid
+
+- Is this person on your payroll, or is the engagement being offered as self-employed or company supply?
+- Is the bill rate fully burdened — does it cover payroll taxes, workers' compensation, benefits and screening — or is anything invoiced separately?
+- If this engagement is being offered as a 1099 or corp-to-corp arrangement, who decided that, and how does the role fit that model?
+- For corp-to-corp: is the supplier incorporated, does it carry its own insurance, and who receives the payment?
+- Who issues the tax document to the worker at year end?
+- What does the contract say about conversion, ownership and the replacement guarantee?
+
+A supplier that can answer those six in writing is a supplier whose invoices you can audit. One that cannot is a classification risk you are carrying without being told.
+
+## A short decision guide
+
+- Need someone on your site next week, on your shift pattern, under your supervisor? **W-2 through an agency.**
+- Hiring short-term to cover a leave, a peak or a project with an end date? **W-2, temp or temp-to-hire.**
+- Buying a defined piece of work from someone who controls how it is produced? **1099 or corp-to-corp — checked first.**
+- Engaging a specialist's company for a long engagement, and you can evidence their insurance? **Corp-to-corp.**
+- Need a permanent employee, not a contract? **Direct hire** — the agency is paid a placement fee, and the person joins your payroll on their start date.
+
+If you are still deciding which of those you need, the practical difference between them — who employs the worker, who pays, who is exclusive — is set out in [how staffing agencies work](/resources/blog/how-staffing-agencies-work-a-guide-for-job-seekers), and our [compliance page](/resources/compliance) describes the verification steps we run before anyone starts. To talk through a specific role and how we would engage it, [tell us what you are hiring for](/for-clients).
+`,
+  },
+  {
     slug: "headhunters-vs-staffing-agencies-chicago",
     title: "Headhunters vs Staffing Agencies in Chicago",
     excerpt:
@@ -377,7 +467,7 @@ A permanent placement fee funds a search rather than an hour: market mapping and
 
 ## What should not be negotiable
 
-- **Statutory coverage.** Workers' compensation, payroll taxes and I-9 verification sit with whichever entity employs the worker. Confirm in writing which entity that is.
+- **Statutory coverage.** Workers' compensation, payroll taxes and I-9 verification sit with whichever entity employs the worker — the [difference between a W-2, 1099 and corp-to-corp engagement](/resources/blog/w2-vs-1099-vs-corp-to-corp-staffing) is worth settling before the first invoice. Confirm in writing which entity that is.
 - **Licence and credential verification in regulated roles.** For trades and clinical work, the credential is the qualification.
 - **A certificate of insurance** naming your company, on request, before the first placement.
 - **Written terms** on ownership, conversion and the guarantee.
