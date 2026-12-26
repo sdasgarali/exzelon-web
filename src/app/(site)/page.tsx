@@ -145,7 +145,7 @@ export default async function HomePage() {
                   </span>
                   <div>
                     <div className="text-sm font-bold text-ink-900">Fully compliant</div>
-                    <div className="text-xs text-slate-500">Credentialed in 9 days avg.</div>
+                    <div className="text-xs text-slate-500">Credentials verified before day one</div>
                   </div>
                 </div>
               </div>
