@@ -1,17 +1,24 @@
 /** Misc marketing content: values, testimonials, FAQs, employer logos, blog. */
 
-import { industryCountWord } from "@/content/industries";
+import { industryCount, industryCountWord } from "@/content/industries";
 
 export const employerLogos = [
   "Google", "Microsoft", "Amazon", "Northwestern Medicine", "AbbVie",
   "Turner Construction", "Deloitte", "Accenture", "Rush Health", "Motorola",
 ];
 
-/** Home page proof strip. Numeric `value` drives the count-up; `suffix` is appended. */
-export const homeStats = [
-  { value: 98, suffix: "%", label: "Retention rate" },
-  { value: 500, suffix: "+", label: "Placements" },
-  { value: 48, suffix: "h", label: "Avg. time to shortlist" },
+/**
+ * Home page proof strip. Every value is one the site can evidence: the sector count is
+ * derived from `industries`, "Free for job seekers" is stated in the hero and the FAQ, and
+ * US-wide coverage is the org's `areaServed`. The band previously read "98% Retention rate",
+ * "500+ Placements" and "48h Avg. time to shortlist" — volume, retention and turnaround
+ * figures no page, case study or source documents, in the same class as the "800+ placed /
+ * 97% satisfaction" tiles removed from the industry cards. Non-numeric values render as text.
+ */
+export const homeStats: { value: number | string; suffix?: string; label: string }[] = [
+  { value: industryCount, label: "Sectors staffed" },
+  { value: "Free", label: "For job seekers" },
+  { value: "US-wide", label: "Placement coverage" },
 ];
 
 export const values = [
