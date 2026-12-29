@@ -17,6 +17,104 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "electrical-engineering-recruiters",
+    title: "Electrical Engineering Recruiters: How to Hire Engineers",
+    excerpt:
+      "What electrical engineering recruiters screen for — licence, jurisdiction, and the drawings an engineer personally sealed — and how to brief the search.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-29",
+    body: `Electrical engineering recruiters are the specialist recruiters who fill electrical engineering seats: power and distribution design, controls and automation, plant electrical and instrumentation, and hardware or product design. The search is narrower than a general engineering hire because three things gate it — the licence the work requires, the state the drawings have to be sealed in, and the systems the engineer has actually owned. Put those three in the brief and you get a shortlist you can interview.
+
+## Four seats that all get advertised as "electrical engineer"
+
+### Power and distribution engineering
+
+Utility and industrial power work: switchgear, transformers, protection and coordination studies, arc-flash and load studies, feeder and substation design. This is the seat where a PE stamp usually matters, because the drawings get sealed and the study is issued to a client, a utility or an authority having jurisdiction. Say in the brief whether the role stamps its own work, reviews someone else's stamp, or works under a PE.
+
+### Controls and automation engineering
+
+PLCs, HMIs, SCADA, instrument loops and the commissioning of a line or a skid. Employers routinely blur a controls engineer with a controls technician: the engineer sets the control philosophy, owns the sequence of operation and signs off the logic standard, while the technician wires, terminates, tunes and troubleshoots it. Those are two different briefs, and the technician side of the same market is covered under [electrical staffing and technician roles](/opportunities/electrical).
+
+### Plant electrical and E&I engineering
+
+The engineer who owns electrical reliability inside a running plant: motor controls, drives, power quality, preventive maintenance standards, and the root-cause work after a line goes down. The screening question here is downtime — what did the engineer diagnose, and what changed on the floor afterwards.
+
+### Hardware and product electrical engineering
+
+Design and test inside an OEM: schematic capture, layout review, EMC and safety certification, design for manufacture. No stamp, but a test evidence trail and a certification file the candidate should be able to talk through.
+
+### Process and manufacturing engineering — the adjacent briefs
+
+Two neighbouring disciplines come up in the same conversations and they are not the same job. A **process engineer** owns the process definition: P&IDs, mass and energy balance, throughput and yield, and the change control that follows any process change. A **manufacturing engineer** owns how the line is built and run: layout, tooling, standard work, and the ramp of a new line. Employers sometimes advertise one as the other, and an engineer who has spent years writing P&IDs is not a manufacturing engineer, however similar the titles look.
+
+## Electrical engineer, electrician or electrical technician
+
+The most expensive mistake in this market is hiring across the boundary. An electrician is licensed for the trade — journeyman or master — and works to the electrical code installing, maintaining and troubleshooting electrical systems. Licensing is local: the City of Chicago licenses electricians in its own right, and many surrounding jurisdictions license or register separately again, which is why [the master electrician guide](/resources/blog/master-electrician-staffing-licensing-and-hiring-guide) starts with the jurisdiction rather than the years.
+
+An electrical engineer holds an engineering degree, does the design and analysis, and in many firms seals or reviews the drawings an electrician then installs. A technician or controls specialist sits between the two. The [industrial vs commercial electrician guide](/resources/blog/industrial-vs-commercial-electricians-hiring) covers the trade-side split; the brief has to say which of the three you are hiring, because the pools barely overlap and the pay bands do not.
+
+## What the brief has to settle before sourcing starts
+
+- **The seat's deliverable.** Drawings, studies, a commissioned line, a certified product, or a plant that stays running? "Electrical engineer" can mean any of those.
+- **The licence, and the state it must be sealed in.** A PE licence is granted by a state board rather than nationally, and one that is active in one state is not automatically valid in another. Name the state the work is in, and whether the role needs an existing PE or an engineer who can be licensed.
+- **The systems and tools.** Power-system study software, CAD, the PLC platform, the drive families in the plant. Name only what the team actually runs — a list of ten tools filters for keywords, not capability.
+- **The environment.** Consulting (billable hours, client sites, travel), plant (shifts, call rotation, PPE), or OEM (design cycles, certification). Engineers who move between them need a year to learn the new world.
+- **Accountability and review.** Is this seat the reviewer of a junior team's work, or the sole designer? That decides seniority far more than years do.
+- **Travel and field time.** Commissioning, outages and site surveys are scheduled in advance. Say the share of the role.
+- **The employment model.** Direct, contract, or temp-to-hire. When a commissioning window or a capital project sets the date, [temp-to-hire vs direct hire](/resources/blog/electrical-staffing-agency-temp-vs-temp-to-hire-vs-direct-hire) sets out what changes on day one and at conversion.
+
+## The technical screen
+
+### What the engineer personally produced
+
+Ask for one project they owned from brief to issue, and walk it with them. Who wrote the calculation, who picked the breaker, who answered the RFI, who signed the drawing? The answers separate an engineer who produced the work from one who sat near it. "We" is what a bystander says.
+
+### Licence and jurisdiction
+
+Get the state, the licence number and the issue year, then confirm it against the state board rather than the CV — in Illinois that is IDFPR. Also ask whether the candidate is an EIT or FE holder working toward a PE: a different, usually earlier-career search, and a useful one when the seat is built to grow someone into the stamp.
+
+### Code and safety literacy
+
+The NEC (NFPA 70) edition the team works to, arc-flash boundaries and the workplace safety standard that governs them (NFPA 70E), lockout/tagout practice, and hazardous-location classification where the plant has classified areas. In a plant role, ask what happened the last time a panel they were responsible for failed an inspection.
+
+### Five questions that screen electrical engineers
+
+1. Walk me through the last drawing package or study you issued — what did you calculate, and what did you sign?
+2. Which design did you own alone, and who reviewed it?
+3. Tell me about a design you owned that failed in the field. What happened, and what did you change?
+4. Where is the line between what you specify and what the vendor specifies, and how do you hold that line?
+5. What do you need to know about a site before you accept a role there — shift, travel, call rotation?
+
+## Where the candidates come from
+
+Utilities and transmission operators; design and construction firms; system integrators and controls houses; OEMs; and the plants themselves, in maintenance, reliability and capital projects. Senior engineers in these seats are rarely applying anywhere — they are approached about a project they have already done. Capital projects and commissioning schedules also bring engineers onto the market at known times of the year, so the timing of the search is worth planning rather than hoping.
+
+Early-career engineers are a separate market again: they are available, they cost less, and the seat has to be built to bring them up with a reviewer above them. A brief that expects a junior to be the only PE in the building fails at interview stage.
+
+## Interim cover while the permanent search runs
+
+When a stamped study, a substation outage or a commissioning date cannot move, contract cover keeps the schedule: the agency employs the engineer, you direct the work, and the permanent search carries on without being rushed into a bad hire. Settle three things before the first invoice: who holds the licence that stamps the work, who carries the professional liability cover, and whether the contractor can convert to a permanent hire and on what terms.
+
+## What stalls an electrical engineering search
+
+- **A licence mismatch.** The candidate holds a PE in another state and the work has to be sealed here.
+- **A band built from the trade market.** Engineering and electrician pay are priced differently; a salary band taken from the wrong market removes every serious candidate.
+- **Vague travel.** "Occasional travel" reads as "most weeks" to an engineer who has done commissioning before.
+- **A slow interview loop.** A strong electrical engineer usually has a second conversation running elsewhere. A four-week process loses them when the pool is thin.
+- **Nobody names who stamps.** If the brief does not say which drawings are sealed and by whom, candidates assume the liability lands on them.
+
+## Questions to ask a recruiter before you brief them
+
+- Which of these seats do you personally recruit for, and which do you work often enough to know the code edition and the platforms?
+- How do you verify a PE licence, and what do you confirm at the state board?
+- Do you ask candidates for the drawings they personally produced, or only for a CV?
+- Who is the engineer's employer on day one, and what happens at conversion?
+- What would you expect to be the hard part of this search?
+
+If you are weighing an electrical engineering search — or a seat that turned out to be process or manufacturing engineering once the brief was written — [our engineering practice](/opportunities/engineering) covers the discipline in more depth, our [for-clients page](/for-clients) explains how an engagement runs, and you can [send us the brief](/contact) for a first read.`,
+  },
+  {
     slug: "headhunters-vs-staffing-agencies-chicago",
     title: "Headhunters vs Staffing Agencies in Chicago",
     excerpt:
@@ -3029,7 +3127,7 @@ If the role is unusual — a rare discipline, a senior seat, a specific plant �
 
 For a single, well-defined engineering role with a strong internal pipeline, a generalist agency can work. For scarce disciplines, senior seats, or several hires at once, depth wins — the same conclusion we reach in our comparison of [local and national staffing agencies in Chicago](/resources/blog/local-vs-national-staffing-agency-chicago). The test is simple: ask the agency to name the last three engineering roles they filled in your discipline. A specialist answers immediately; a generalist changes the subject.
 
-If you are hiring engineers now, [tell us what the role involves](/for-clients) and we will tell you which pool the candidate is likely to come from, what the licence requirement means for the search, and how the process should run. You can also [browse the engineering roles we place](/opportunities/engineering) or [talk to a specialist recruiter](/contact) about the market for your seat.`,
+If you are hiring engineers now, [tell us what the role involves](/for-clients) and we will tell you which pool the candidate is likely to come from, what the licence requirement means for the search, and how the process should run. You can also [browse the engineering roles we place](/opportunities/engineering) or [talk to a specialist recruiter](/contact) about the market for your seat. If the seat is electrical — power, controls, plant E&I or hardware — [electrical engineering recruiters](/resources/blog/electrical-engineering-recruiters) covers that brief, its licence questions and the technical screen in detail.`,
   },
   {
     slug: "accounting-staffing-chicago",
