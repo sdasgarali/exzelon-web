@@ -1,4 +1,12 @@
-/** Employer services — copy recovered verbatim from the original /for-clients page. */
+/**
+ * Employer services — rendered on /for-clients (the commercial page) as six cards.
+ *
+ * The descriptions were recovered verbatim from the original site and read as generic
+ * boilerplate ("a team of experienced recruiters who are experts in their fields"), which
+ * added no substance to the page employers land on. Each one now says what the service
+ * actually involves and what the client has to settle, in the same no-invented-claims
+ * register as the sector guides and the compliance page. The `points` lists are unchanged.
+ */
 
 import { industryCountWord } from "@/content/industries";
 import { jobsEnabled } from "@/lib/site";
@@ -16,7 +24,7 @@ export const services: Service[] = [
     slug: "recruitment",
     title: "Recruitment",
     description:
-      "We have a team of experienced recruiters who are experts in their fields. We can help you find the right talent quickly and efficiently.",
+      "One specialist recruiter per discipline, working the search end to end: writing the brief with you, sourcing active and passive candidates, screening against the licence and systems the seat actually uses, and arranging the interviews.",
     icon: "users-round",
     points: ["Sector-specialist recruiters", "Pre-vetted talent pool", "Fast, efficient matching"],
   },
@@ -24,7 +32,7 @@ export const services: Service[] = [
     slug: "staffing",
     title: "Staffing",
     description:
-      "We offer a variety of staffing options to help you meet your short-term and long-term workforce requirements with ease.",
+      "Temporary and contract cover on our payroll: we employ the worker, carry the payroll, workers' compensation and employment paperwork, and invoice you for hours worked while you direct the work. Runs from a single shift to a multi-month project, with conversion terms agreed in writing first.",
     icon: "briefcase",
     points: ["Temp & temp-to-hire", "Seasonal surge cover", "Long-term contracts"],
   },
@@ -32,7 +40,7 @@ export const services: Service[] = [
     slug: "travelers",
     title: "Travelers",
     description:
-      "We have a network of professionals who are willing to travel for work, making it easy for you to find flexible staffing solutions.",
+      "For assignments that need people on site away from home — travel nurses, field engineers, commissioning and electrical crews. The assignment length, housing and per-diem arrangement and travel schedule are agreed before the start date, along with the licence the destination state requires.",
     icon: "plane",
     points: ["Nationwide mobility", "Housing & logistics support", "Flexible assignments"],
   },
@@ -40,7 +48,7 @@ export const services: Service[] = [
     slug: "direct-hire",
     title: "Direct Hire",
     description:
-      "We can help you find qualified candidates for permanent positions. We work with you to understand your needs and then we search our database of candidates to find the best fit for your company.",
+      "Permanent placements for a fee: we write the brief with you, source both applicants and people who are not looking, verify licences and credentials at the primary source, and manage the offer through to a start date. A replacement period is agreed as part of the engagement terms.",
     icon: "user-check",
     points: ["Permanent placements", "Culture-fit screening", "Guarantee period"],
   },
@@ -48,7 +56,7 @@ export const services: Service[] = [
     slug: "onboarding",
     title: "Onboarding",
     description:
-      "We can help you onboard new employees quickly and efficiently. We can provide training, orientation, and other resources to help your new employees get up to speed quickly.",
+      "What happens between an accepted offer and a productive first month: the paperwork pack before day one — I-9 documentation, licence and credential verification — and the site requirements such as badging, safety orientation and PPE, with a check-in through the first weeks.",
     icon: "clipboard-check",
     points: ["Structured orientation", "Training resources", "Day-one readiness"],
   },
@@ -56,7 +64,7 @@ export const services: Service[] = [
     slug: "administration",
     title: "Administration",
     description:
-      "We can help you administer your employee benefits program. This can save you time and money, and it can help you ensure that your employees have access to the benefits they need.",
+      "The back office behind a flexible workforce: payroll coordination across pay cycles, benefits administration for the people we employ, and the records an audit or a client's compliance team asks to see.",
     icon: "settings-2",
     points: ["Benefits administration", "Payroll coordination", "Compliance handling"],
   },
