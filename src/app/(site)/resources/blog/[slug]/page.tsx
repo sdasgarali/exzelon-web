@@ -48,6 +48,41 @@ function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 }
 
+type PostCard = Awaited<ReturnType<typeof listPublishedPosts>>[number];
+
+/** `count` items from `list` starting at `start`, wrapping around the end. */
+function ring<T>(list: T[], start: number, count: number): T[] {
+  if (list.length === 0) return [];
+  const from = ((start % list.length) + list.length) % list.length;
+  return Array.from({ length: Math.min(count, list.length) }, (_, i) => list[(from + i) % list.length]);
+}
+
+/**
+ * Three related posts. Two same-category neighbours, walked around that category's own ring
+ * from the current post rather than always taking the newest three: the newest-three rule
+ * sent every article's three "Keep reading" links to the same handful of recent posts
+ * (measured on the live graph: 27 of 38 guides had no related-post inbound link at all and
+ * one post collected 31). Walking the ring spreads them evenly and stays deterministic — a
+ * post always gets the same three.
+ *
+ * Any remaining slots are filled by walking the full list from this post's own position, so
+ * a guide in a one-post category (healthcare) still gets a full set of links.
+ */
+function relatedPosts(all: PostCard[], slug: string, category: string): PostCard[] {
+  const sameCategory = all.filter((p) => p.category === category);
+  const selfIndex = sameCategory.findIndex((p) => p.slug === slug);
+  const samePicks = ring(
+    sameCategory.filter((p) => p.slug !== slug),
+    selfIndex < 0 ? 0 : selfIndex,
+    2,
+  );
+  const globalStart = all.findIndex((p) => p.slug === slug);
+  const rest = ring(all, globalStart + 1, all.length).filter(
+    (p) => p.slug !== slug && !samePicks.some((s) => s.slug === p.slug),
+  );
+  return [...samePicks, ...rest].slice(0, 3);
+}
+
 export default async function BlogPostPage({
   params,
 }: {
@@ -58,14 +93,9 @@ export default async function BlogPostPage({
   if (!post) notFound();
 
   const all = await listPublishedPosts();
-  // Prefer topical neighbours (same category) before falling back to the newest posts:
-  // "newest three" gave the same three posts every inbound link and left 19 of 24 posts
-  // reachable only from the blog index.
-  const others = all.filter((p) => p.slug !== post.slug);
-  const related = [
-    ...others.filter((p) => p.category === post.category),
-    ...others.filter((p) => p.category !== post.category),
-  ].slice(0, 3);
+  // Topical neighbours (same category) first, rotated around the category ring — see
+  // relatedPosts. "Newest three" left most of the archive with no contextual inbound link.
+  const related = relatedPosts(all, post.slug, post.category);
   const dateStr = (post.publishedAt as string | null) ?? (post.createdAt as string);
   // The seed only stamps `updatedAt` when a post's content actually changed (see
   // scripts/seed-blog.ts), so it is a real revision date rather than a restamp. Show it
