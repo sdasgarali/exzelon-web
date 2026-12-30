@@ -4,7 +4,7 @@ import { Section } from "@/components/ui/section";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { CtaBanner } from "@/components/cta-banner";
 import { faqs } from "@/content/site-content";
-import { jobsEnabled } from "@/lib/site";
+import { jobsEnabled, site } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -19,6 +19,10 @@ export default function FaqPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    // Every sector Q&A block already identifies its entity (`<page>#faq`); this page's
+    // FAQPage was the only one without an @id, so the site's largest Q&A set had no stable
+    // identifier for an answer engine to cite or for a crawler to de-duplicate.
+    "@id": `${site.url}/resources/faq#faq`,
     mainEntity: faqs.map((f) => ({
       "@type": "Question",
       name: f.q,
@@ -28,7 +32,10 @@ export default function FaqPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <PageHeader
         eyebrow="FAQ"
         crumbs={[{ label: "Resources", href: "/resources" }, { label: "FAQ" }]}
