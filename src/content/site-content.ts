@@ -28,7 +28,7 @@ export const values = [
   { title: "Integrity", description: "We say what we mean, honor our commitments, and stay transparent about pay, roles, and expectations.", icon: "shield-check" },
   { title: "Speed with Substance", description: "We move fast — but never at the cost of the right fit, full compliance, or quality of hire.", icon: "gauge" },
   { title: "Specialization", description: "Sector-specialist recruiters who understand the credentials, culture, and cadence of each industry.", icon: "target" },
-  { title: "Partnership", description: "We build long-term relationships, not transactions — 85% of our clients hire with us again.", icon: "handshake" },
+  { title: "Partnership", description: "We build long-term relationships, not transactions — the next search starts from what we already know about your team.", icon: "handshake" },
   { title: "Compliance", description: "Credentialing, licensing, and standards are non-negotiable. We get it right, every time.", icon: "badge-check" },
 ];
 
@@ -53,7 +53,7 @@ export const faqs = [
   },
   {
     q: "How quickly can I be placed?",
-    a: "Our average time-to-offer is around nine days, and travel or contract roles often move faster because we work from pools of candidates who are already vetted and ready to start. The honest caveat is that timelines vary by role: senior and specialist positions, or any role carrying licensing and credentialing requirements, take longer than the average because verification has to run its course. What compresses the timeline most is your own readiness. A complete profile, an up-to-date resume, references you have already alerted, and current licences or certifications mean we can put you in front of an employer the moment the right role appears instead of chasing documents afterwards. Tell your recruiter your earliest realistic start date and any notice period — that single detail prevents most last-minute surprises at offer stage.",
+    a: "There is no single timeline: contract and travel assignments usually move fastest because we work from pools of candidates who are already vetted and ready to start, while senior and specialist positions — or any role carrying licensing and credentialing requirements — take longer, because verification has to run its course. What compresses the timeline most is your own readiness. A complete profile, an up-to-date resume, references you have already alerted, and current licences or certifications mean we can put you in front of an employer the moment the right role appears instead of chasing documents afterwards. Tell your recruiter your earliest realistic start date and any notice period — that single detail prevents most last-minute surprises at offer stage.",
   },
   {
     q: "Do you offer travel and contract assignments?",
