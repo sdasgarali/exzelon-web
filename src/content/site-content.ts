@@ -1,11 +1,13 @@
-/** Misc marketing content: values, testimonials, FAQs, employer logos, blog. */
+/** Misc marketing content: values, testimonials, FAQs, blog. */
 
 import { industryCountWord } from "@/content/industries";
 
-export const employerLogos = [
-  "Google", "Microsoft", "Amazon", "Northwestern Medicine", "AbbVie",
-  "Turner Construction", "Deloitte", "Accenture", "Rush Health", "Motorola",
-];
+/**
+ * Removed: `employerLogos` (Google, Microsoft, Amazon, Northwestern Medicine, AbbVie, Turner
+ * Construction, Deloitte, Accenture, Rush Health, Motorola) fed the home hero marquee as
+ * "Opportunities with leading employers". Nothing in the site or its data evidenced any of
+ * those relationships, so the marquee now shows the roles we place (see LogoMarquee).
+ */
 
 /** Home page proof strip. Numeric `value` drives the count-up; `suffix` is appended. */
 export const homeStats = [
