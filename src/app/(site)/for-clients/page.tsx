@@ -108,7 +108,7 @@ const employerFaqs = [
   },
   {
     q: "How quickly can you fill a role?",
-    a: "Our average time-to-offer is around 9 days, and travel or contract roles can move faster because we work from pre-vetted talent pools. Timelines depend on the role's seniority and credentialing requirements — we'll set a realistic expectation on the intake call.",
+    a: "Timelines depend on the role: contract and travel assignments can move faster because we work from pre-vetted talent pools, while senior and specialist seats, or any role carrying credentialing requirements, take longer for verification to run its course. We set a realistic date on the intake call rather than quoting an average.",
   },
   {
     q: "How does pricing work?",
