@@ -1493,7 +1493,7 @@ If you are hiring in Chicago and want a shortlist against a bar you set, [tell u
     slug: "will-ai-take-over-software-developer-jobs",
     title: "Will AI Take Over Software Developer Jobs?",
     excerpt:
-      "AI writes code, but that does not mean fewer developers. What is actually changing in software hiring, which tasks shift first, and what to learn next.",
+      "AI writes code, but that does not mean fewer developers. Which tasks shift first, what interviews now test, and what to learn next.",
     category: "AI & Work",
     author: "Marcus Bell",
     date: "2026-08-16",
@@ -1520,7 +1520,7 @@ Entry-level work is where the pressure is most real. Tasks that used to be hande
 
 ## Which software roles are growing because of AI?
 
-AI is a job creator as well as a disruptor. Demand is rising fastest for:
+AI is a job creator as well as a disruptor. The roles that show up most often alongside AI work in the requisitions we see are:
 
 - **Machine-learning and AI engineers** who build and fine-tune models
 - **Data engineers** who supply the clean, well-governed data models depend on
@@ -1528,7 +1528,46 @@ AI is a job creator as well as a disruptor. Demand is rising fastest for:
 - **Security engineers** securing a larger, more automated attack surface
 - **Product-minded full-stack developers** who ship AI features users actually trust
 
-The World Economic Forum's Future of Jobs research has consistently pointed to technology and data roles among the fastest-growing categories of this decade, even as some routine roles shrink. The net picture for skilled software talent remains one of strong demand.
+That is not a headcount forecast. It is where the work is moving: teams that adopt these tools still need people to build the models, feed them, run them, secure them, and turn them into something a customer will pay for.
+
+## How to tell whether a task is actually exposed
+
+The useful question is not "will AI take my job" but "which tasks in my week could be done without me". Four tests sort a task quickly.
+
+1. **Is the specification unambiguous?** If the work can be written down as a clear input and an obvious output, a tool can attempt it. If half the job is working out what the requirement means, the tool has nothing to act on.
+2. **Is the feedback cheap?** A compiler, a test suite or a linter tells you in seconds whether the output is wrong. Tasks with cheap, automatic feedback improve fastest.
+3. **Does someone with judgement check the output?** Every generated change still needs a reader who can tell correct from plausible. That reader is a person, and being that person is now part of the job.
+4. **What does a wrong answer cost?** A wrong helper function costs a minute. A wrong migration, a leaked secret or a subtly broken payment path costs a week — which is why those changes still get written and reviewed by someone accountable.
+
+Work that passes all four tests is already moving to tools. Work that fails any one of them still needs a person — and needs that person to be better at the four questions than at typing.
+
+## What the interview now tests
+
+Job descriptions still list frameworks, and the frameworks still matter. But the interview has moved. Hiring managers increasingly ask questions that a tool cannot answer for the candidate:
+
+- Walk me through a change you shipped that an AI assistant drafted. How did you check it?
+- Tell me about a time the tool was confidently wrong. How did you catch it?
+- How do you decide what you will never let a tool touch?
+- What have you built that you could not have built without one?
+
+Those are hard to bluff. They screen for exactly what the tool does not supply — judgement about correctness, and a working process for verification. A candidate who can describe how they read a generated diff line by line, or how they reproduced a bug before trusting a fix, is describing the skill the role now pays for.
+
+## What this means for junior developers
+
+The old apprenticeship ladder ran through the tasks AI does best: small tickets, simple scripts, test scaffolding. That is where judgement used to be trained, and it is the part of the ladder that has moved.
+
+The entry-level job has not disappeared, but the bar for a first role has changed shape. Three things move a junior candidate up the list:
+
+- **Demonstrable review skill.** Being able to read code critically, write tests that fail for the right reason, and explain a trade-off out loud.
+- **Something shipped end to end.** A small real project — deployed, used, maintained — teaches more than a portfolio of tutorials, and it gives an interviewer something concrete to dig into.
+- **The parts tools are weakest at.** Debugging with logs, traces and a profiler; performance work; security basics; and the ambiguous conversations where the requirement is still being discovered.
+
+## What employers should change in the brief
+
+- **Say what the seat is accountable for.** "Ships features with AI assistance and reviews generated code" describes a job; "knows React" describes a keyword.
+- **Interview with a real diff.** Give the candidate a small bug and a coding assistant, and watch how they verify what comes back. The ones you want will reach for a test.
+- **Write the tool policy down.** What may be pasted into a prompt, which repositories are off limits, and how generated code is attributed are questions candidates ask now — and a policy nobody wrote down becomes an incident later.
+- **Keep the ladder.** Pair juniors with a reviewer and give them work they can own, or you will not have the senior engineers you are hiring for in a few years.
 
 ## How can developers stay in demand?
 
