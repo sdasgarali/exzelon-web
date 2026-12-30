@@ -340,7 +340,10 @@ export function blogPostingJsonLd(post: {
     ...(wordCount ? { wordCount } : {}),
     ...(published ? { datePublished: published } : {}),
     ...(post.updatedAt || published ? { dateModified: post.updatedAt ?? published } : {}),
-    author: { "@type": "Person", name: post.author },
+    // The byline names a real person but left the entity unlinked: no URL, no employer. Point it
+    // at the about page and the org node so the author has an entity behind the name. (A full
+    // author bio is still an owner task — do not invent credentials here.)
+    author: { "@type": "Person", name: post.author, url: `${site.url}/about`, worksFor: { "@id": ORG_ID } },
     publisher: {
       "@type": "Organization",
       "@id": ORG_ID,
