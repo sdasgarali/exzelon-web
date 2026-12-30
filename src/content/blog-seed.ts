@@ -3258,4 +3258,107 @@ If a seat is open now, [send us the brief](/contact) — channel, funnel stage, 
 
 Marketing staffing works when the brief names the channel, the stack, the measure and the management shape; when the shortlist comes from the right pool rather than the same pool; and when screening is a work sample instead of a portfolio tour. The candidates are in the market — most of them are employed, doing the work now, and not reading job boards. A brief specific enough to fail is specific enough to fill.`,
   },
+  {
+    slug: "tax-legal-staffing-chicago-how-to-hire",
+    title: "Tax Staffing in Chicago: How to Hire CPAs and Legal Staff",
+    excerpt:
+      "Tax and legal hires turn on three things: the credential, the filing or matter calendar, and discretion. What to brief, verify and ask before the offer.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-11",
+    body: `Tax and legal hiring in Chicago turns on three things: the credential the seat actually requires, the filing or matter calendar it has to meet, and how much confidential information the person will hold. Put those in the brief and the shortlist is short. Leave them out and you interview pleasant generalists for a role that needs a CPA who has owned a corporate return end to end, or a paralegal who has run discovery on a matter shaped like yours. This guide covers what each seat demands, how the calendar shapes the search, and what to verify before you make an offer.
+
+## The four seats behind the label
+
+"Tax and legal" is one heading over four different jobs. They draw on different pools, screen on different evidence, and pay on different structures. Decide which one you are hiring before you write anything.
+
+### Tax compliance and preparation
+
+Preparation and compliance seats produce filings: individual and business returns, sales and use, payroll, information returns, and the workpapers behind them. The screen is volume and type — how many returns, which entities, which states, and whether the person prepared or reviewed them. Someone who has prepared two hundred simple 1040s is not interchangeable with someone who has prepared forty multi-state partnership returns.
+
+### Public accounting
+
+Firm seats add client service, realisation and a review hierarchy on top of the technical work. Ask what the candidate was responsible for signing off on, and at what level of review. In a firm the difference between "prepared", "reviewed" and "signed" is the difference between three pay bands and three levels of liability.
+
+### Paralegal and case support
+
+Paralegal work is defined by practice area, not by title: litigation discovery, transactional closings, immigration filings, estate administration, or corporate maintenance are different jobs with different tools. Illinois does not license paralegals, and certification through the professional bodies is voluntary, so the credential alone tells you little. What matters is the matter type, the systems, and whether the person worked under a supervising attorney who will vouch for them.
+
+### In-house counsel and compliance
+
+Counsel seats are gated by bar admission. An in-house role in Illinois generally requires admission to the Illinois bar, with a limited registration route for lawyers licensed in another state who work exclusively for a single corporate employer. Compliance seats sit alongside counsel but are not the same job: they own monitoring, policy, testing and reporting rather than legal advice.
+
+## The credential decides the brief
+
+Name the requirement rather than the years of experience. Each credential permits something different, and candidates know exactly which one they hold.
+
+- **CPA.** Licensed by the state through IDFPR after the Uniform CPA Examination, an education and experience requirement, and an ethics examination. Attest work and financial statement opinions require it.
+- **Enrolled Agent.** Issued by the IRS, not by a state. An EA can represent taxpayers before the IRS and prepare returns without a degree requirement, which makes EA status a legitimate substitute on some tax seats and no substitute at all on others.
+- **Attorney.** Admission to the bar of the relevant state. Practice before the IRS is separately governed by Circular 230, which covers attorneys, CPAs and enrolled agents alike.
+- **Paralegal certification.** Voluntary in Illinois. Useful as a signal of commitment, not as a licence, and never as evidence of practice-area experience.
+
+A brief that says "CPA required" and a brief that says "CPA preferred" produce different shortlists at different prices. Decide which one is true.
+
+## The filing calendar is the hiring calendar
+
+Tax and legal hiring is seasonal in a way most staffing categories are not, and the calendar drives both urgency and availability.
+
+The core dates are fixed: information returns — W-2s and 1099-NECs — are due to recipients at the end of January; calendar-year partnership and S-corporation returns are due in mid-March; individual returns and calendar-year C-corporation returns are due in mid-April, along with the first quarterly estimated payment of the year; the remaining estimates fall in June, September and the following January. Extensions push individual and corporate filings to mid-October, which is why the trade has a second, smaller peak in the autumn rather than a single cliff in April.
+
+Two practical consequences follow. First, experienced seasonal preparers are re-engaged by the firm they worked for the previous year, usually before the autumn — a firm that starts looking for a senior preparer in January is choosing from the part of the pool nobody else signed. Second, a seat that empties in December has to be filled against a deadline rather than a preference, which changes the conversation about rate, notice period and start date. Brief the calendar, not just the role.
+
+Legal work has its own rhythms — discovery deadlines, closing dates, regulatory filing windows — and the same rule applies: state the deadlines the seat has to survive in its first ninety days.
+
+## Firm or in-house: two different jobs
+
+The same credentials, two different working lives.
+
+A **firm** seat is client-facing and review-structured. Candidates want to know the client mix, the busy-season expectation, the billable target and who reviews their work. Realisation and utilisation are part of the deal, and a candidate who has only worked in-house may never have tracked either.
+
+An **in-house** seat is process-facing. The work is the close calendar, audit support, system ownership, and the cross-functional requests that arrive from operations and sales. A candidate from a firm may never have owned a system, run a month-end, or argued a position with a controller who has to sign the representation letter.
+
+Screen for the environment the seat actually has, not for the pedigree. A strong firm preparer can be the wrong in-house hire, and the interview will not tell you unless you ask what they owned rather than what they worked on.
+
+## What to put in the brief
+
+Seven items, in this order, will save a week of screening:
+
+1. **The credential**, and whether it is required or preferred.
+2. **The artefacts the seat produces** — the return types, the filings, the matter types, the reports.
+3. **The calendar**, including the busy-season expectation and the deadlines in the first quarter.
+4. **The systems**, named specifically: tax preparation and practice management software, the ERP or accounting stack, and for legal work the document management and e-discovery platforms the team actually runs.
+5. **The review structure** — who checks the work, and what "final" means in this team.
+6. **The confidentiality constraints**, including any conflict restrictions and whether the seat can be advertised at all.
+7. **The employment type**, with conversion terms in writing if the role is temp-to-hire.
+
+A brief with those seven items can be worked by any competent recruiter. A brief without them turns into a sequence of CVs you cannot use.
+
+## Screening in two conversations
+
+The first conversation should be about artefacts. Ask the candidate to walk through one return type, one filing or one matter from brief to completion — what they received, what they decided, what they filed, and who reviewed it. Specificity is the signal. Someone who has done the work will name the schedules, the elections and the review comments; someone who has been near the work will describe the team.
+
+The second conversation should be about judgement and discretion. Ask how they handled a position they disagreed with, a client who wanted something aggressive, or a deadline that moved. In legal seats, ask them to describe a matter in the abstract — the shape of the problem, the constraints, the decision — without naming the client. A candidate who can do that is demonstrating the discretion the role requires. One who cannot is a risk regardless of credentials.
+
+Then verify. Licence and credential standing, bar admission where relevant, and references from a supervising partner or controller rather than a peer. [Our compliance standards](/resources/compliance) set out what that verification covers on our side, including credential expiry tracking rather than a one-time check.
+
+## Temp, temp-to-hire and direct hire
+
+The employment type should follow the calendar and the risk, not the habit.
+
+- **Seasonal cover** — a defined busy season, a leave, a filing crunch — is normally temporary or contract, billed hourly, with the end date agreed up front.
+- **A seat you want to see before committing** is temp-to-hire, with the conversion fee and the qualifying period written into the agreement before the first day.
+- **A permanent seat** is direct hire, usually on a placement fee calculated from first-year salary. [What each fee shape has to cover](/resources/blog/staffing-agency-fees-chicago), and the contract terms that move the number, are worth settling before you compare quotes.
+
+One warning that applies to this sector more than most: a first-year associate or a junior preparer is not a seasonal cover solution. Seasonal work needs someone who can be productive in the first week, which means prior-season experience with the same return types and the same software.
+
+## What candidates should have ready
+
+The candidates who move fastest in this market keep a short pack: credential status and licence, PTIN or bar number as applicable, the return or matter types handled with volumes, the systems they know well, availability across the season, and two references from supervising partners or controllers. A candidate who can send that the same day is placed in days; one who has to reconstruct it takes weeks, and in a seasonal market weeks are the whole opportunity.
+
+## Where these roles sit in Chicago
+
+Demand comes from three directions: public accounting firms of every size, corporate tax and legal departments in the metro, and the professional-services firms that support both. Loop and West Loop addresses dominate the firm side; corporate seats cluster along the suburban campuses and in the larger downtown headquarters. [Where Chicago's talent actually sits](/resources/blog/where-to-hire-in-chicago-talent-clusters) maps the corridors and the commute patterns that decide whether a candidate will say yes.
+
+If the seat reports into a broader accounting function, the close calendar and the interview loop upstream of the tax-specific questions here are covered in our accounting hiring guide. For everything else, [our tax and legal practice](/opportunities/tax-legal) lists the roles we place and the questions we ask before a search starts.`,
+  },
 ];
