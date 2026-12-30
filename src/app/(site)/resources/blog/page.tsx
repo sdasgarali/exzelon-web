@@ -48,7 +48,10 @@ export default async function BlogPage() {
     "@context": "https://schema.org",
     "@type": "Blog",
     "@id": `${site.url}/resources/blog#blog`,
-    name: `${site.brand} — Career & Hiring Insights`,
+    // `site.name`, not `site.brand` — the brand carries its own tagline, so the entity
+    // was published as "Exzelon — NextGen Hires — Career & Hiring Insights". Every post's
+    // `isPartOf` and the RSS channel use "Exzelon — Career & Hiring Insights".
+    name: `${site.name} — Career & Hiring Insights`,
     description:
       "Practical hiring and career guides from Exzelon's Chicago recruiters — how staffing works, what roles pay, and how to hire in the metro.",
     url: `${site.url}/resources/blog`,

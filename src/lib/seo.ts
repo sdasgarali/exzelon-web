@@ -355,7 +355,11 @@ export function blogPostingJsonLd(post: {
     isPartOf: {
       "@type": "Blog",
       "@id": `${site.url}/resources/blog#blog`,
-      name: `${site.brand} — Career & Hiring Insights`,
+      // `site.name`, not `site.brand`: the brand already ends in a tagline
+      // ("Exzelon — NextGen Hires"), so appending the blog name produced
+      // "Exzelon — NextGen Hires — Career & Hiring Insights" — and the archive and the
+      // RSS feed both call this collection "Exzelon — Career & Hiring Insights".
+      name: `${site.name} — Career & Hiring Insights`,
       url: `${site.url}/resources/blog`,
       publisher: { "@id": ORG_ID },
     },
