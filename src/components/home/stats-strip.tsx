@@ -16,7 +16,11 @@ export function StatsStrip() {
             <Reveal key={s.label} delay={i * 0.1} className="text-center">
               <dt className="sr-only">{s.label}</dt>
               <dd className="text-5xl font-extrabold tracking-tight text-brand-600 sm:text-6xl">
-                <Counter value={s.value} suffix={s.suffix} />
+                {typeof s.value === "number" ? (
+                  <Counter value={s.value} suffix={s.suffix} />
+                ) : (
+                  s.value
+                )}
               </dd>
               <p className="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
                 {s.label}
