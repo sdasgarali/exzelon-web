@@ -17,6 +17,120 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "temp-to-hire-how-it-works",
+    title: "Temp-to-Hire: How It Works, Costs, and When to Convert",
+    excerpt:
+      "Temp-to-hire puts a worker on your site through an agency before you commit to a permanent offer. How the model works, what it costs, and how to convert.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2026-12-14",
+    body: `Temp-to-hire is an arrangement in which a staffing agency employs a worker and places them on your site for a trial period, with the option to convert them to your own payroll at a point you agree in advance. You pay an hourly bill rate while the agency carries the payroll, and a conversion fee — or a stepped fee that falls the longer the assignment runs — when the worker joins you permanently. The model exists to answer one question with evidence rather than an interview: is this person right for this seat, this team and this shift?
+
+This guide covers how the model works, who employs whom at each stage, what the fee structure actually pays for, when temp-to-hire beats both temp and direct hire, and the conversion terms worth settling in writing before the first day.
+
+## What temp-to-hire actually is
+
+Three different arrangements get called temp-to-hire, and it is worth knowing which one is on the table.
+
+- **A trial period with a conversion option.** The worker is the agency's employee for a set period. At the end — or earlier, if both sides are sure — you convert them to your payroll and pay the agreed conversion fee. This is the classic model.
+- **Temp-to-hire with a stepped fee.** The same structure, but the conversion fee is tied to how long the assignment has run: the fee is highest in the first weeks and falls as the assignment lengthens. The schedule is agreed at the start, not negotiated at conversion.
+- **A temporary assignment with no conversion rights.** Some agencies will market any long contract as temp-to-hire. If the agreement does not name a conversion fee and the point at which it applies, you do not have a temp-to-hire arrangement — you have a temp with a hope.
+
+The important distinction is that temp-to-hire is not a discount on permanent hiring. It is a different sequence: observe the work first, then make the permanent offer, with the cost of that observation built into the engagement.
+
+## Who employs whom, and when
+
+On day one of a temp-to-hire assignment the worker is employed by the staffing agency, not by you. The agency pays their wages, withholds tax, carries workers' compensation and handles the employment paperwork. You direct the work on site, approve timesheets and pay an hourly bill rate.
+
+The day you convert, that relationship ends and a new one starts. The worker becomes your employee on your start date, your payroll picks them up, your benefits apply from the conversion date, and the agency leaves the employment relationship entirely. That handover is the part most often rushed. A badly managed conversion — a gap in pay, a reset on tenure, a benefits start date nobody explained — is how a successful trial sours in the final week.
+
+### Who carries the risk while the trial runs
+
+While the worker is on assignment, employment risk sits with the agency. If the assignment does not work out, the engagement is ended and the agency deals with the employment consequences. That shifts some risk during the trial, but not the business risk: a shift covered badly still costs you output. Make sure the agreement says what notice the agency needs to replace someone, and on what timeline.
+
+## What temp-to-hire costs
+
+There are two numbers to understand: the hourly bill rate you pay during the trial, and the conversion fee you pay when you hire.
+
+### The hourly bill rate
+
+The bill rate covers the worker's wage, the employer costs the agency carries on your behalf, and the agency's margin. It is usually higher than the wage the worker sees, and it is not the same as a permanent salary divided by hours. When you compare two agencies, compare the bill rate against what each includes — payroll taxes, workers' compensation, drug screening, credential verification, any uniform or equipment — rather than against each other as bare numbers.
+
+### The conversion fee
+
+The conversion fee is the price of hiring without a second search. It is commonly a fixed amount or a percentage of the worker's first-year base salary, and many agreements step it down the longer the assignment has run. A fee that falls over time rewards you for taking longer to decide; a flat fee encourages a decision sooner. Neither is wrong, but you should know which one you are signing.
+
+### What changes the number
+
+The fee and rate depend on the role, the market and how hard the seat is to fill. Licensed and credentialed seats cost more to keep ready than unskilled roles, because the agency has to verify and maintain the credential before you ever see the worker. Ask the agency to explain the quote line by line — [what goes into a bill rate and a placement fee](/resources/blog/staffing-agency-fees-chicago) is worth reading before you compare two proposals.
+
+## When temp-to-hire makes sense
+
+Temp-to-hire is a strong fit when the cost of a bad permanent hire is high and the role can be observed in real conditions within a few weeks.
+
+- **The work is observable.** A warehouse lead's shift, a receptionist's front desk, a maintenance technician's call on a line — the performance you need shows up on site, not in an interview.
+- **You have been burned before.** A bad direct hire costs a search fee, a salary, a vacancy cycle and management time. Temp-to-hire caps the exposure: if the fit is wrong, the assignment ends.
+- **The role needs to start now.** A vacant seat with a deadline is often better filled with an agency employee this week than left open for six weeks while a permanent search runs.
+- **The candidate pool is passive.** Workers who will not leave their current job for an interview will often accept a temp-to-hire assignment with a real prospect.
+
+### When it is the wrong tool
+
+- **When you need a decision made quickly on a senior or confidential seat.** Retained search and temp-to-hire are built for different problems. A senior hire who would be resigning from a current role will not accept an assignment-style first period.
+- **When the role is genuinely permanent from day one.** A temp-to-hire trial can look like a delay to a strong candidate who has other offers.
+- **When you want a cheap permanent hire.** If the trial is used to avoid the conversion fee rather than to make a better decision, the agreement will bite at conversion and the worker will feel it.
+
+## Conversion terms to settle in writing first
+
+The conversion clause is where temp-to-hire agreements go wrong. Settle these before the first shift:
+
+- **The conversion fee, and how it changes over time.** Get the exact figure or formula and the date on which any step down takes effect.
+- **The qualification period.** How many hours or weeks the worker must complete before conversion is allowed or before the fee changes. Read this against your own notice periods.
+- **What happens if the worker is converted before the qualification period ends.** Is it permitted? At what fee?
+- **Direct-hire language.** What does the agreement say if you hire a worker directly, without asking the agency first? A relationship built on trust should not have a trapdoor in it, and a reasonable agency will discuss it.
+- **Rate review.** When, and on what basis, can the hourly bill rate change during the assignment?
+- **The end of the assignment.** What notice ends it, and what does the agency need to replace the worker if you want a new candidate instead of ending the engagement?
+
+## How to run the trial so it informs the decision
+
+The point of the trial is evidence. A set-up that ignores it is just a delayed hire.
+
+### Define the conversion criteria before day one
+
+Write down what "works out" means: the tasks the person must be able to do unaided, the quality bar, the attendance and shift reliability, the interactions with the team. Agree with the agency what the first feedback point is, and put it in the intake conversation.
+
+### Give the worker a real start
+
+A temp-to-hire employee who arrives at a desk with no logins, no buddy and no context is being tested on your onboarding as much as their own work. The same first week you would give a permanent hire — tools, access, a named point of contact, an explanation of the 30-day picture — makes the trial a fair test.
+
+### Review at fixed points
+
+Check in at the end of the first week, then at agreed points through the assignment. At each review, ask a single question: is the evidence getting stronger or weaker? To help you brief that review, [how to hire through a staffing agency in Chicago](/resources/blog/how-to-hire-through-a-staffing-agency-chicago) sets out the intake sequence and what to expect from the agency at each stage.
+
+### Convert on evidence, not on the calendar
+
+If the answer is clear at week three, convert at week three if the agreement allows it. If the answer is not clear at week ten, extending the trial does not usually produce new evidence — and it costs the worker patience and you bill rate.
+
+## How the worker experiences it
+
+A temp-to-hire conversation only works if the worker understands it the same way you do. Say so plainly: the assignment is with the agency, the conversion point is real, and the criteria are the ones you would apply to any hire. Do not promise a conversion date the agreement does not support, and do not use the trial as an unusually long interview — the best workers will read it as one and take a permanent offer elsewhere.
+
+## Red flags in a temp-to-hire agreement
+
+- **No conversion fee stated.** Cheap to sign, expensive to leave.
+- **A fee that does not fall, or rises, if you extend the trial.** It converts your indecision into the agency's upside.
+- **A conversion fee expressed as a percentage of a salary you have not agreed.** A percentage feels like a rate; check what it lands on for the salary you intend to offer.
+- **No replacement guarantee during the trial.** Ask what happens on day two if the person is not as described.
+- **A bill rate with a margin nobody can explain.** The agency should be able to break it down.
+
+## In licensed and regulated roles
+
+The model works the same way in trades and clinical roles, with a difference: the agency should complete the verification before the worker starts, not after. In electrical work that means licensing, safety training and experience relevant to the site — [temp, temp-to-hire and direct hire for electricians](/resources/blog/electrical-staffing-agency-temp-vs-temp-to-hire-vs-direct-hire) covers how the sequence works on electrical sites and what to verify before the first shift. In healthcare it means licence checks, certifications and clearances in place before day one.
+
+## The bottom line
+
+Temp-to-hire buys evidence before commitment. It works when the conversion is written down, the trial has criteria, and both sides describe the arrangement the same way. If you are weighing it up against a direct search, [talk to us](/for-clients) about which model fits the seat — the answer usually depends on how observable the work is and how much a miss would cost you.`,
+  },
+  {
     slug: "headhunters-vs-staffing-agencies-chicago",
     title: "Headhunters vs Staffing Agencies in Chicago",
     excerpt:
