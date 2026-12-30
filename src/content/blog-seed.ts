@@ -3048,7 +3048,10 @@ If you would rather not run that evaluation cold, [tell us about the role](/for-
   },
   {
     slug: "industrial-vs-commercial-electricians-hiring",
-    title: "Industrial vs Commercial Electricians: A Hiring Guide",
+    // The page's impressions are almost all "difference between industrial and commercial
+    // electrician" variants (123 impr/28d at pos 10-17, 0 clicks) — the title said "vs" but
+    // never "difference", so the question the searcher types was absent from the SERP line.
+    title: "Industrial vs Commercial Electrician: What's the Difference?",
     excerpt:
       "Industrial and commercial electricians need different licences, code knowledge, and hiring approach. Here's how to tell which one your role really needs.",
     category: "Hiring",
