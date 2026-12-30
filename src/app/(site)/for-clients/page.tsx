@@ -50,25 +50,28 @@ export const metadata: Metadata = pageMetadata({
   // width — and the description was assembled from the full twelve-sector list.
   title: "For Clients — Staffing in Chicago",
   description:
-    "Chicago recruiters hiring pre-vetted, compliant talent — healthcare, IT, construction, engineering and finance. Around nine days average time-to-offer.",
+    "Chicago recruiters hiring pre-vetted, compliant talent — healthcare, IT, construction, engineering and finance. Credentials verified before day one.",
   path: "/for-clients",
 });
 
-// Verifiable proof points — every figure here already appears elsewhere on the site
-// (home stats / compliance page / services). No new or invented metrics.
+// Proof points. These are the claims the site can evidence — the sector count (industries),
+// screening and credentialing (the compliance page), and the candidate-pays-nothing model
+// (the FAQ). The list previously carried "Around 9 days average time-to-offer", "99%
+// compliance pass rate at placement" and "85% of clients hire with us again", none of which
+// any page or record supports; a self-asserted performance figure on the commercial page is
+// an advertising-claim and E-E-A-T liability.
 const proofPoints = [
   { icon: "briefcase", text: `${industryCountWord[0].toUpperCase()}${industryCountWord.slice(1)} specialist sectors — from healthcare and IT to finance, engineering, and the skilled trades` },
-  { icon: "clock", text: "Around 9 days average time-to-offer" },
-  { icon: "badge-check", text: "99% compliance pass rate at placement" },
+  { icon: "badge-check", text: "Licence, credential and background checks completed before day one" },
   { icon: "users-round", text: "Pre-vetted, credentialed candidates — you review only qualified people" },
-  { icon: "handshake", text: "85% of clients hire with us again" },
+  { icon: "users", text: "No fee to candidates: employers fund the search and the placement" },
 ];
 
 const whyUs = [
   { icon: "gauge", title: "Speed", body: "Pre-vetted talent pools mean we fill roles in days, not weeks — without cutting corners." },
   { icon: "badge-check", title: "Compliance", body: "Licensing, credentialing, and background checks handled end-to-end, audit-ready." },
   { icon: "target", title: "Specialization", body: "Sector-expert recruiters who actually understand the roles they're filling." },
-  { icon: "handshake", title: "Partnership", body: "85% of our clients hire with us again. We build relationships, not transactions." },
+  { icon: "handshake", title: "Partnership", body: "We build relationships, not transactions — the aim is a second search, not a single placement." },
 ];
 
 const process = [
