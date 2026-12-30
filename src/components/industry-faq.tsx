@@ -16,6 +16,12 @@ export function IndustryFaq({ industry }: { industry: Industry }) {
   const faqs = getIndustryFaqs(industry.slug);
   if (!faqs?.length) return null;
 
+  // "a electrical search", "a information technology search": the sector name is interpolated
+  // into a sentence that hard-coded "a", so half the hubs shipped a grammar error in the
+  // visible intro above their Q&A.
+  const label = industry.name.toLowerCase();
+  const withArticle = `${/^[aeiou]/.test(label) ? "an" : "a"} ${label}`;
+
   const pageUrl = `${site.url}/opportunities/${industry.slug}`;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -37,7 +43,7 @@ export function IndustryFaq({ industry }: { industry: Industry }) {
       <SectionHeading
         eyebrow={`${industry.name} questions`}
         title={`${industry.name} hiring: the questions we get asked`}
-        description={`What employers and candidates ask before a ${industry.name.toLowerCase()} search starts — and what the answer changes about the brief.`}
+        description={`What employers and candidates ask before ${withArticle} search starts — and what the answer changes about the brief.`}
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-3">
