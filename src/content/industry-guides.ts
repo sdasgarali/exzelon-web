@@ -215,6 +215,7 @@ export const industryGuides: Record<string, IndustryGuide> = {
       "Ask about the calendar during the interview — the roles that fit are the ones whose busy seasons you can actually work.",
     ],
     relatedGuides: [
+      { slug: "tax-legal-staffing-chicago-how-to-hire", label: "Tax Staffing in Chicago: How to Hire" },
       { slug: "evaluating-staffing-agencies-permanent-placements", label: "Evaluating an Agency for Permanent Placement" },
       { slug: "how-to-hire-through-a-staffing-agency-chicago", label: "How to Hire Through a Staffing Agency" },
     ],
