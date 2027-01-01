@@ -89,14 +89,18 @@ const sectorGuides = [
   { slug: "healthcare-staffing-chicago-how-to-hire", sector: "Healthcare" },
   { slug: "construction-staffing-chicago", sector: "Construction" },
   { slug: "electrical-staffing-how-electrician-hiring-works", sector: "Electrical" },
+  // Tax & Legal was the last sector of the twelve still missing from this list — its guide was
+  // published 2026-12-11 and linked from that sector page, but the hub that says "every sector
+  // we staff has its own guide" named 11 of them. Position matches the /opportunities hub.
+  { slug: "tax-legal-staffing-chicago-how-to-hire", sector: "Tax & Legal" },
+  { slug: "it-staffing-chicago-how-to-hire", sector: "IT" },
   { slug: "engineering-recruiters-chicago-how-to-hire", sector: "Engineering" },
   { slug: "manufacturing-staffing-chicago", sector: "Manufacturing" },
-  { slug: "it-staffing-chicago-how-to-hire", sector: "IT" },
   { slug: "finance-staffing-chicago", sector: "Finance" },
-  { slug: "accounting-staffing-chicago", sector: "Accounting" },
   { slug: "administrative-staffing-chicago", sector: "Administrative" },
   { slug: "marketing-staffing-chicago", sector: "Marketing" },
   { slug: "distribution-staffing-chicago-how-to-hire", sector: "Distribution" },
+  { slug: "accounting-staffing-chicago", sector: "Accounting" },
 ];
 
 export default function ResourcesPage() {
