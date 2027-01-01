@@ -213,7 +213,7 @@ Temp-to-hire buys evidence before commitment. It works when the conversion is wr
     slug: "hire-silex-elgg-engineers-legacy-php",
     title: "How to Hire a Silex or Elgg Engineer: Legacy PHP Guide",
     excerpt:
-      "Silex hit end of life in 2018 and Elgg upgrades stall on plugins. How to scope the work, brief the search and screen PHP engineers who can fix or migrate it.",
+      "Silex reached end of life in 2018 and Elgg upgrades stall on plugins. How to scope the work, brief the search, and screen PHP engineers who can fix it.",
     category: "Hiring",
     author: "Marcus Bell",
     date: "2026-12-23",
