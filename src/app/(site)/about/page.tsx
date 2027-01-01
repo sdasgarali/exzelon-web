@@ -69,9 +69,16 @@ export default function AboutPage() {
           <Reveal>
             <div className="grid grid-cols-2 gap-4">
               {[
+                // Same rule as the home stats strip and the /for-clients proof list: every value
+                // here has to be one the site can evidence. This block used to read "9 days /
+                // Avg. time to offer" and "99% / Compliance pass rate" — the last two
+                // unevidenced figures left anywhere on the site after the 2026-12-26 sweep —
+                // so it now states the sector count (derived from industries), free-for-job-
+                // seekers (hero + FAQ), the credential-verification policy (/resources/compliance)
+                // and US-wide coverage (the org's areaServed).
                 { icon: "users", value: "12", label: "Sectors served" },
-                { icon: "award", value: "9 days", label: "Avg. time to offer" },
-                { icon: "badge-check", value: "99%", label: "Compliance pass rate" },
+                { icon: "shield-check", value: "Free", label: "For job seekers" },
+                { icon: "badge-check", value: "Day one", label: "Credentials verified before" },
                 { icon: "map-pin", value: "US-wide", label: "Talent network" },
               ].map((s) => (
                 <div key={s.label} className="rounded-2xl border border-sand-200 bg-white p-6 shadow-[var(--shadow-card)]">
