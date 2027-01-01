@@ -1866,7 +1866,28 @@ If you are hiring into that shift, [our sector pages](/opportunities) set out th
     category: "AI & Work",
     author: "Aisha Rahman",
     date: "2026-08-12",
-    body: `"Which jobs will AI affect?" is really two questions: which roles will be automated, and which will simply be transformed. Exposure to AI is not the same as risk of disappearing. Below is a grounded look across the sectors we recruit for every day.
+    body: `"Which jobs will AI affect?" is really two questions: which roles will be automated, and which will simply be transformed. Exposure to AI is not the same as risk of disappearing. Automating a task removes the task from a job; it rarely removes the job outright — it changes what the person in that seat is paid to do for the rest of the week. That distinction is more useful than any list of "safe" and "unsafe" occupations, because it turns an abstract argument into four questions you can ask about a specific seat. Below is a grounded look across the sectors we recruit for every day.
+
+## What "affected" actually means: tasks, jobs and seats
+
+Most of the argument about AI and work goes wrong at the unit of analysis. A job is a bundle of tasks; a seat is a job in a particular team, at a particular employer, with a particular manager and a particular definition of done. AI lands on tasks first, then reshapes the bundle, then changes who the employer hires for the seat.
+
+Take one administrative role: the executive assistant who keeps a calendar, drafts routine correspondence, prepares the weekly report pack and manages a principal's inbox. A model can draft the correspondence and assemble the pack from data. It cannot sit in the room when two executives' priorities collide and decide which one wins without being told. The tasks that go are the ones with a written definition of done; the seat that remains is the one where the assistant owns judgement, context and trust. The same split shows up in accounting, in software, in marketing and in customer support.
+
+So the honest answer to "which jobs are most affected" is: the jobs whose *middle* is a large volume of checkable, written-down work. What happens to those jobs depends on whether the employer redesigns the seat around the exceptions or uses the tool to cut headcount.
+
+## What shifts first, sector by sector
+
+The work we see moving first, across the sectors Exzelon recruits for:
+
+- **Administrative and back-office support.** Data entry, first-pass document handling, meeting notes and scheduling are the most exposed tasks on the site. What remains is the part that was always the real job: managing upward, holding a calendar under pressure, handling the person in front of the desk.
+- **Marketing and content.** Drafting, variant copy, basic reporting and scheduling go to tools quickly; judgement about what is worth saying, to whom, and whether it worked does not. The hiring bar moves from "can write" to "can brief, edit and defend a decision".
+- **Accounting and finance.** Reconciliation, categorisation, first-pass analysis and report assembly are already tool-assisted. The seats that grow are the ones that own the close, the exception, the forecast narrative and the sign-off.
+- **Tax and legal.** Research and document drafting are compressed; accountability, advice and the signature stay human. The work shifts toward review, judgement about ambiguity, and client communication.
+- **Information technology.** Code generation changes how quickly a change can be drafted, and therefore how much of the job is specification, review and operation. Junior seats that were mostly boilerplate are the ones under pressure; platform, data, security and integration work is not.
+- **Healthcare.** Documentation and scheduling are being absorbed by tools; clinical judgement, hands-on care and regulatory accountability are not. Documentation burden is the pain point most clinicians would say they want removed.
+- **Skilled trades — construction, electrical, manufacturing, distribution.** The physical environment is unstructured, the code and safety regimes demand a named human, and the work has to be done on site. AI changes the tools around the trade (diagnostics, drawings, scheduling, parts) far more than it changes the trade.
+- **Engineering.** Design and analysis software is being accelerated, not replaced: the seal, the site visit, the judgement about what the calculation means are still the engineer's.
 
 ## Which jobs are most exposed to AI?
 
@@ -1900,6 +1921,18 @@ As covered in our piece on [software developer jobs and AI](/resources/blog/will
 
 > The safest work isn't the work AI can't touch — it's the work where a human still has to be accountable for the outcome.
 
+## What changes on the employer side
+
+If the middle of a job is what moves, the hiring bar moves with it. Three things change in a requisition.
+
+**The screen stops asking whether someone can produce the artefact and starts asking whether they can judge it.** A writing test that asks for a page of copy tells you less than one that puts a draft in front of the candidate and asks what is wrong with it and what they would change. The same move applies in accounting (here is a reconciliation with one error — find it), in support (here is a thread — what do you reply and why) and in code (review this change rather than write it from scratch).
+
+**The entry-level ladder gets thinner unless an employer deliberately keeps it.** Junior roles were always part training, part doing the routine work. If the routine work is done by a tool, the training has to be built differently — a structured first year, a mentor with time to review, explicit ownership of a real problem — or the employer discovers in three years that nobody internal can step into the senior seat. This is a hiring decision, not a technology one.
+
+**Accountability has to be assigned, not assumed.** Regulated work in healthcare, tax, legal, electrical and construction needs a named person responsible for the outcome. Tools do not carry a licence or sign a filing. Employers who write down who is accountable find the transition straightforward; those who leave it vague find out at the first audit or the first incident.
+
+For how the compliance side of that works — credentialing, supervision, verification — see our [compliance standards](/resources/compliance) and the [FAQ](/resources/faq).
+
 ## How to read your own exposure
 
 Ask three questions about your role:
@@ -1908,7 +1941,15 @@ Ask three questions about your role:
 - **How much does my work depend on the physical world, human trust, or regulated judgment?** More of these means more resilient.
 - **Am I using AI to do more, or am I competing against it?** The people who direct the tools are far safer than those who ignore them.
 
-If your role is exposed, that is a signal to add AI fluency and lean into the human-judgment parts of your work — not a reason to panic. For a forward look at where hiring is heading, read [the careers most and least exposed to AI](/resources/blog/careers-most-and-least-exposed-to-ai), or [talk to a recruiter](/contact) about a more resilient next step.`,
+If your role is exposed, that is a signal to add AI fluency and lean into the human-judgment parts of your work — not a reason to panic. For a forward look at where hiring is heading, read [the careers most and least exposed to AI](/resources/blog/careers-most-and-least-exposed-to-ai), or [talk to a recruiter](/contact) about a more resilient next step.
+
+## What to do about it
+
+If you are the candidate: pick the two or three tasks in your role that are most checkable and finishable by a tool, and decide what you will be paid for instead. In an administrative seat that means owning the principal's time and the exceptions; in accounting it means owning the close and explaining the variance; in marketing it means owning the brief and the result; in code it means owning the design, the review and the operation. Then say that in your résumé and your first message to a recruiter — the candidates who can describe what they own, rather than which tools they use, are the ones whose CVs move.
+
+If you are the employer: write the requisition around the judgement the seat has to carry, test for that, and decide deliberately how you are building the level below it. Our [employer hiring guides](/resources/blog/how-to-hire-through-a-staffing-agency-chicago) cover how to brief a search, and [how employers win top talent faster](/resources/blog/how-employers-win-the-talent-race) sets out a process that does not lose good candidates while it decides.
+
+For the wider picture on how AI is changing workplace rules and screening, read [AI in recruitment](/resources/blog/ai-in-recruitment-what-employers-should-know) and [AI's impact on the job market](/resources/blog/ai-impact-on-the-job-market).`,
   },
   {
     slug: "careers-most-and-least-exposed-to-ai",
