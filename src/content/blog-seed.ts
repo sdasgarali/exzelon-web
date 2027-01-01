@@ -571,13 +571,13 @@ Exzelon is a staffing agency: we employ the people we place on contract and temp
   },
   {
     slug: "staffing-for-customer-experience",
-    title: "Staffing for Better Customer Experience: Which Roles Move It",
+    title: "Customer Experience Staffing: Which Roles Actually Move It",
     excerpt:
-      "Which front-line seats decide how customers rate you, and how to brief, screen and roster them so the experience improves.",
+      "Customer experience staffing turns on four front-line seats. Which roles decide how customers rate you, and how to brief, screen and roster them.",
     category: "Hiring",
     author: "Marcus Bell",
     date: "2026-12-05",
-    body: `Customer experience is decided by the people a customer actually deals with — the person who answers the phone, the one at the front desk, the technician who turns up on site, the account manager who owns the relationship after the sale. So most CX problems are staffing problems before they are training problems: the seat was never scoped for the interaction it has to carry, the shift does not match when customers call, or the person was hired on availability rather than on the behaviour the role rewards. Fix the seat and the experience improves; buy software first and you have bought a dashboard.
+    body: `Customer experience is decided by the people a customer actually deals with — the person who answers the phone, the one at the front desk, the technician who turns up on site, the account manager who owns the relationship after the sale. Customer experience staffing, in practice, is a seat-by-seat decision: scope each of those roles around the interaction it carries, then roster it against the hours customers actually call. So most CX problems are staffing problems before they are training problems: the seat was never scoped for the interaction it has to carry, the shift does not match when customers call, or the person was hired on availability rather than on the behaviour the role rewards. Fix the seat and the experience improves; buy software first and you have bought a dashboard.
 
 ## Why the experience usually breaks at the seat, not the script
 
