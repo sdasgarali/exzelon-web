@@ -41,6 +41,7 @@
 
 ## Recent Guides
 
+- [How to Hire a Yesod Engineer: A Haskell Web Hiring Guide](https://www.exzelon.com/resources/blog/hire-yesod-engineer-haskell): Yesod is a Haskell web framework with type-safe routes and compile-time templates. What the work involves, how to brief it, and how to screen for it.
 - [Electrical Engineering Recruiters: How to Hire Engineers](https://www.exzelon.com/resources/blog/electrical-engineering-recruiters): What electrical engineering recruiters screen for — licence, jurisdiction, and the drawings an engineer personally sealed — and how to brief the search.
 - [W-2 vs 1099 vs Corp-to-Corp: How Staffing Pay Works](https://www.exzelon.com/resources/blog/w2-vs-1099-vs-corp-to-corp-staffing): Who employs the worker, who withholds tax, and who carries the insurance — how the three pay models differ when you hire through a staffing agency.
 - [How to Hire a Silex or Elgg Engineer: Legacy PHP Guide](https://www.exzelon.com/resources/blog/hire-silex-elgg-engineers-legacy-php): Silex reached end of life in 2018 and Elgg upgrades stall on plugins. How to scope the work, brief the search, and screen PHP engineers who can fix it.

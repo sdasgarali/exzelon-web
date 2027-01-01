@@ -17,6 +17,103 @@ export type BlogSeed = {
 
 export const blogSeed: BlogSeed[] = [
   {
+    slug: "hire-yesod-engineer-haskell",
+    title: "How to Hire a Yesod Engineer: A Haskell Web Hiring Guide",
+    excerpt:
+      "Yesod is a Haskell web framework with type-safe routes and compile-time templates. What the work involves, how to brief it, and how to screen for it.",
+    category: "Hiring",
+    author: "Marcus Bell",
+    date: "2027-01-01",
+    body: `Hiring a Yesod engineer means hiring a Haskell backend engineer who can work inside a specific framework — not hunting for a CV that says Yesod and nothing else. Yesod is a Haskell web framework built on the WAI interface and the Warp server: routes are declared in code and checked by the compiler, the HTML, CSS and JavaScript templates are compiled at build time alongside the application, and the usual data layer is Persistent. What decides a shortlist is whether the person has shipped Haskell services that run in production, which of the four Yesod jobs you actually need done, and whether the brief names the GHC version and build tool they will be working with. This guide covers what the work is, how to brief it, where these engineers are, and the five questions that separate a Yesod engineer from a keyword match.
+
+## What Yesod is, and why the codebase looks the way it does
+
+Yesod is a web framework for Haskell, built on WAI (the Web Application Interface) and Warp, its production HTTP server. Three design choices shape every Yesod codebase, and each one changes what you are hiring for.
+
+**Routes are values, not strings.** An application declares its routes in a quasiquoter — parseRoutes — at the top of a file, and the framework generates a route data type from that declaration. Every link in the application is written as a value of that type; in a Hamlet template the syntax is @{SomeRoute}. A link to a route that does not exist, or a route whose parameters do not match, does not compile. You cannot ship a broken internal link. What you can still do is link to a record that has since been deleted, which is why the type system does not remove the need for tests.
+
+**Templates are compiled, not interpreted.** Yesod uses the Shakespeare family of template languages: Hamlet for HTML, Julius for JavaScript, and Cassius or Lucius for CSS. They are checked at build time, and interpolated values are typed — an HTML template accepts Html, which is how Yesod avoids double-escaping and unescaped user input. There is no template file to edit on the server to change what a page prints; a template change means recompiling the application.
+
+**The model layer is Persistent, and Yesod is the controller.** In the Model-View-Controller split, Persistent is the model and Shakespeare is the view; Yesod routes requests and wires the two together. That matters when you write the requisition, because a codebase can be deep in Persistent — entities, migrations, SQL backends — and shallow in Yesod, or the other way around. Yesod also supplies forms, sessions, authentication through Yesod.Auth, static file serving, streaming responses and internationalisation, so "Yesod work" often touches those libraries too.
+
+## The four jobs people call "Yesod work"
+
+Most searches start with a phrase like "we need a Yesod developer", and when you ask what the person will do first, one of four answers comes back. They hire differently.
+
+- **Feature work in an existing application.** A new route and handler, a Hamlet template, a Persistent entity and its migration, a test in yesod-test. This is the most common need and the easiest to brief.
+- **A toolchain upgrade.** The GHC version, the Stackage snapshot or Cabal dependency bounds, Template Haskell changes, packages on Hackage that stopped being maintained. Haskell's ecosystem pins versions tightly; an upgrade that would be routine in another stack can be a project in its own right, and the people who have done one know the shape of the job.
+- **Performance and operations.** Warp in production behind a reverse proxy, database connection pooling, logging and metrics, deployment and rollback. This is backend engineering that happens to be written in Haskell, and it needs someone who has operated a service rather than only written one.
+- **Moving off Yesod.** Rewrites and extractions: replace the application, or take one service out of it. A migration brief differs from a feature brief — the engineer has to read the existing code and decide what is worth carrying over.
+
+Say which of the four you need in the first paragraph of the advert. The pool is small enough that a candidate reads a vague advert as a sign nobody has scoped the job.
+
+## Why "Yesod developer" is the wrong requisition
+
+There is no large population of engineers who work only in Yesod, and an advert that demands years of Yesod experience filters out most of the people who could do the work. What predicts success is production Haskell experience plus the specific job from the list above.
+
+A Haskell engineer who has shipped services in Servant, Scotty, Snap or plain WAI has already used the ideas Yesod is built on: typed routes, the Handler monad, Persistent or a comparable data layer, aeson for JSON, the same compiler and the same build tooling. In our experience they become productive in Yesod quickly, because the unfamiliar part is the framework's idioms rather than the language or the way the code is compiled. The reverse is not true — someone with years of Yesod who has never debugged a production Haskell process is a different risk.
+
+Name the framework in the advert, by all means; it is what candidates search for. But make the requirement the work. "Haskell services in production, Yesod or a comparable framework, and you will own the GHC upgrade" produces a shortlist. "Five years of Yesod" produces silence.
+
+## The seven-fact brief
+
+The brief is where the search is won or lost. Bring these:
+
+- **The GHC version and the build tool.** Stack with a resolver, or Cabal with a package set, and the version of each. Candidates calibrate against it immediately, and a mismatch surfaces in the first conversation instead of the last.
+- **The database and the Persistent backend.** PostgreSQL, MySQL or SQLite, and whether migrations run from Persistent or from hand-written SQL. Say whether the data is read-heavy, write-heavy or both.
+- **What the application does and what "done" means in ninety days.** One paragraph on the outcome, not a list of duties.
+- **Which of the four jobs this is** — feature, upgrade, operations or exit — and whether the codebase is on Yesod's current major release.
+- **The tests and the build times.** Whether there is a yesod-test suite, what CI runs, and how long a clean build takes. Haskell compiles slowly; candidates will ask about build caching and the machine they will be given.
+- **How it is deployed.** The Warp process behind a reverse proxy, a container, or a platform — plus releases, logging, and who is on call.
+- **Why you are hiring.** A new feature, a departure, a stalled rewrite, or an upgrade nobody internally wants to own. The answer predicts what the first three months look like, and strong candidates ask it first.
+
+## Where the candidates are
+
+These engineers are employed, and most are not reading job boards. There are also fewer of them than in the mainstream stacks, so the search is a matter of going where they already are rather than waiting for applications.
+
+- **The Haskell community's own channels** — Haskell Discourse and the r/haskell community among them. A clear, specific advert is welcome in most of these; a recruiter asking for résumés is not, so read a channel's rules before posting.
+- **The maintainers of the packages your build depends on.** If the application leans on aeson, persistent, a yesod-* package or Warp, the people who have contributed to those packages have done the work you are hiring for. A contributor history on Hackage is a public record of exactly the experience you want.
+- **Open-source Haskell services.** A history of pull requests on a production Haskell web application is better evidence than any skills list.
+- **Engineers from adjacent typed-functional stacks** — Scala, F#, OCaml, Clojure, Elixir or Rust — with Haskell side projects or a contributor history. They are not Yesod engineers today; the ones who have shipped a Haskell service are.
+- **Your own network of former candidates.** Small pools reward the team that kept in touch with the people it spoke to last year.
+
+What we would not rely on is a job-board posting alone. A Yesod advert on a general board is seen by many people and understood by few, and the applications it produces mostly cost you screening time.
+
+## The screen: five questions
+
+A Yesod interview should test whether the person can work in this codebase, not whether they can recite the framework. These five questions do most of the work.
+
+1. **How do you add a route, and what does the compiler catch when a link is wrong?** The answer should cover declaring the route in parseRoutes, the generated route data type, and links written as values in Hamlet — not "we use the router". Someone who has worked in Yesod will also mention what the compiler does not catch: a route whose record has been deleted.
+2. **You need to add a column to a live table. What happens on deploy?** This is Persistent's migration runner, the default for a NOT NULL column on existing rows, the order of the migration and the deploy, and the lock a large table takes. A vague answer here is expensive in production.
+3. **Have you done a GHC or snapshot upgrade? What broke?** Listen for specifics: dependency bounds that would not solve, a package that stopped being maintained, Template Haskell code that needed updating, and how the build is set up so it is not rebuilt from scratch every time.
+4. **A handler is slow in production. How do you find out why?** The route through logging, database query plans, and runtime statistics or profiling on the compiled program. This separates engineers who have operated a service from those who have only written one.
+5. **What is a design decision in Yesod you would argue with?** The interesting answers are about compile times, the size of an all-in-one framework, or how much work the type-level machinery pushes onto the developer. A candidate with no opinion has not built anything substantial in it.
+
+Add a work sample if you can: a short paid exercise on a representative piece of your own code — add a field, a route, a template and a test. An algorithm puzzle tests nothing about this job.
+
+## Contract and engagement
+
+The small pool argues for a shorter process, not a longer one. Two conversations and a decision inside a week is realistic here, and a four-stage process over a month loses the candidate to the first employer who moves.
+
+On the engagement model: a contract or contract-to-hire arrangement suits a codebase whose state is the unknown — an upgrade whose size is only visible once someone has opened it, or a service you are not yet sure you want to keep. A direct hire suits the seat that will own the application for years. [Temp-to-hire: how it works and when to convert](/resources/blog/temp-to-hire-how-it-works) sets out who employs the worker and what conversion involves, and [what a staffing agency fee covers](/resources/blog/staffing-agency-fees-chicago) explains the bill rate and the placement fee for each model.
+
+## What stalls a Yesod search
+
+- **Requiring production Yesod experience specifically.** It narrows an already small pool to the people whose CV happens to use the word.
+- **Leaving out the GHC version and build tool.** Candidates calibrate against it, and vagueness reads as a legacy codebase with no owner.
+- **Not saying whether the job is an upgrade or a rewrite.** They attract different people; a rewrite without a clear scope attracts almost nobody.
+- **A process slower than the market.** These engineers are in more than one conversation at a time.
+- **Selling it as a general software engineering role.** The people who want Haskell want to write Haskell; say so.
+
+## If you are the engineer
+
+Put five things in the first message: the GHC versions and build tools you have shipped with; the framework and the packages you have worked in; one production problem you owned and what changed because of it; whether you have done an upgrade or a migration; and what you want the next role to be. For how technology searches run generally, read our [IT staffing guide](/resources/blog/it-staffing-chicago-how-to-hire); if your experience is in another legacy stack, [hiring a Silex or Elgg engineer](/resources/blog/hire-silex-elgg-engineers-legacy-php) covers the same shape of search in PHP.
+
+## Next step
+
+Exzelon recruits software and infrastructure engineers across the Chicago metro and nationally. Our [technology practice](/opportunities/it) lists the roles we place, and [briefing us on a Haskell search](/for-clients) starts with the seven facts above — the GHC version, the data layer, the job, and what has to be true in ninety days.`,
+  },
+  {
     slug: "administrative-recruiters-chicago",
     title: "Administrative Recruiters in Chicago: How to Choose One",
     excerpt:
@@ -279,7 +376,7 @@ Legacy work is usually bought one of two ways. **Fixed-scope project** suits an 
 
 ## When a recruiter earns their fee on this search
 
-A Silex or old-Elgg search is small, specific and slow to run in-house: the candidate pool is senior, mostly employed, and not reading job boards. What a specialist search adds is a screen for the actual requirement — PHP depth, a migration or two, and the temperament for legacy code — rather than a stack of CVs that list the framework somewhere in a skills section. Our [IT staffing guide](/resources/blog/it-staffing-chicago-how-to-hire) covers how that screen runs for engineering roles generally, and the [technology practice](/opportunities/it) lists the roles we place.
+A Silex or old-Elgg search is small, specific and slow to run in-house: the candidate pool is senior, mostly employed, and not reading job boards. What a specialist search adds is a screen for the actual requirement — PHP depth, a migration or two, and the temperament for legacy code — rather than a stack of CVs that list the framework somewhere in a skills section. Our [IT staffing guide](/resources/blog/it-staffing-chicago-how-to-hire) covers how that screen runs for engineering roles generally, [how to hire a Yesod engineer](/resources/blog/hire-yesod-engineer-haskell) applies the same brief to a Haskell framework that is rare rather than retired, and the [technology practice](/opportunities/it) lists the roles we place.
 
 If you are holding a Silex or Elgg application together and deciding whether to maintain, upgrade or move it, [tell us what you are working with](/for-clients) and we will help you scope the brief before you hire for it.`,
   },
@@ -997,7 +1094,7 @@ A requisition that produces a usable shortlist answers five things:
 - **The team and the reporting line.** Size, seniority mix, whether there is a lead in place, whether the role is the first engineer in a function. These details change who applies more than any perk.
 - **The process and its timeline**, in the advert. Two conversations and a decision within a week is a selling point; four rounds over six weeks loses candidates who have options.
 
-Legacy stacks are the clearest case of that last point. When the application runs on a framework that reached end of life — Silex, or an old major of Elgg — the requisition has to say so, and the screen has to test the migration rather than the framework name. We set out the brief and the screening questions in [how to hire a Silex or Elgg engineer](/resources/blog/hire-silex-elgg-engineers-legacy-php).
+Legacy stacks are the clearest case of that last point. When the application runs on a framework that reached end of life — Silex, or an old major of Elgg — the requisition has to say so, and the screen has to test the migration rather than the framework name. We set out the brief and the screening questions in [how to hire a Silex or Elgg engineer](/resources/blog/hire-silex-elgg-engineers-legacy-php). The same applies to a framework that is alive but rare: a Yesod codebase is a Haskell codebase, so the brief is the GHC version and the data layer rather than the framework name — [how to hire a Yesod engineer](/resources/blog/hire-yesod-engineer-haskell) sets that out.
 
 ## Screen in two conversations, not five
 
