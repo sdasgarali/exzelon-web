@@ -72,7 +72,7 @@ The brief is where the search is won or lost. Bring these:
 These engineers are employed, and most are not reading job boards. There are also fewer of them than in the mainstream stacks, so the search is a matter of going where they already are rather than waiting for applications.
 
 - **The Haskell community's own channels** — Haskell Discourse and the r/haskell community among them. A clear, specific advert is welcome in most of these; a recruiter asking for résumés is not, so read a channel's rules before posting.
-- **The maintainers of the packages your build depends on.** If the application leans on aeson, persistent, a yesod-* package or Warp, the people who have contributed to those packages have done the work you are hiring for. A contributor history on Hackage is a public record of exactly the experience you want.
+- **The maintainers of the packages your build depends on.** If the application leans on aeson, persistent, a yesod package or Warp, the people who have contributed to those packages have done the work you are hiring for. A contributor history on Hackage is a public record of exactly the experience you want.
 - **Open-source Haskell services.** A history of pull requests on a production Haskell web application is better evidence than any skills list.
 - **Engineers from adjacent typed-functional stacks** — Scala, F#, OCaml, Clojure, Elixir or Rust — with Haskell side projects or a contributor history. They are not Yesod engineers today; the ones who have shipped a Haskell service are.
 - **Your own network of former candidates.** Small pools reward the team that kept in touch with the people it spoke to last year.
@@ -1874,7 +1874,7 @@ Most of the argument about AI and work goes wrong at the unit of analysis. A job
 
 Take one administrative role: the executive assistant who keeps a calendar, drafts routine correspondence, prepares the weekly report pack and manages a principal's inbox. A model can draft the correspondence and assemble the pack from data. It cannot sit in the room when two executives' priorities collide and decide which one wins without being told. The tasks that go are the ones with a written definition of done; the seat that remains is the one where the assistant owns judgement, context and trust. The same split shows up in accounting, in software, in marketing and in customer support.
 
-So the honest answer to "which jobs are most affected" is: the jobs whose *middle* is a large volume of checkable, written-down work. What happens to those jobs depends on whether the employer redesigns the seat around the exceptions or uses the tool to cut headcount.
+So the honest answer to "which jobs are most affected" is: the jobs whose middle is a large volume of checkable, written-down work. What happens to those jobs depends on whether the employer redesigns the seat around the exceptions or uses the tool to cut headcount.
 
 ## What shifts first, sector by sector
 
