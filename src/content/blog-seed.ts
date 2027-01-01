@@ -1959,16 +1959,35 @@ For the wider picture on how AI is changing workplace rules and screening, read 
     category: "Career",
     author: "Daniel Okafor",
     date: "2026-08-10",
-    body: `If you are choosing a career, retraining, or planning your next move, one question is worth sitting with: where is the work heading as AI matures? No one can predict the future precisely, but the direction of travel is already clear enough to plan around.
+    body: `If you are choosing a career, retraining, or planning your next move, one question is worth sitting with: where is the work heading as AI matures? No one can predict the future precisely, and any answer that comes with a percentage attached should be treated with suspicion. But the direction of travel is clear enough to plan around, because exposure to AI is not a property of a job title — it is a property of the mix of tasks inside the role. That distinction is what lets you read a career path for yourself instead of relying on a list someone else wrote.
+
+## Exposure is a property of the task mix, not the job title
+
+Two people can both be called "analyst" and sit at opposite ends of this. One spends the day assembling the same weekly pack from three systems; the other spends it arguing with a department head about why the numbers moved. The first role's core is checkable output with a written definition of done, which is exactly what tools do well. The second role's core is judgment with a person on the other side of it, which is not.
+
+So when you look at a career, look at how the day is actually spent rather than at the label. A useful question is: if a tool could do the most repetitive third of my week, what would be left, and would anyone pay for it? If the answer is "the reporting, the filing and the data entry", the seat is exposed. If the answer is "the client relationship, the exception and the sign-off", it is not.
+
+## How to read a career path's exposure
+
+Five questions, applied to any role or career stream, tell you more than any ranking:
+
+1. **What share of the day is checkable work — producing an artefact someone can verify against a description?** The higher the share, the more of the role is in the path of the tools.
+2. **Does the work happen in the physical world?** Sites, plants, clinics, kitchens, vehicles and machines are unstructured, and physical work with equipment remains stubbornly resistant to automation.
+3. **Is a named human accountable by law, licence or regulation?** Nurses, electricians, engineers who seal drawings, tax preparers, lawyers and clinicians carry accountability that a tool cannot hold.
+4. **Does the work depend on information that is not written down?** A client's history, a team's unwritten rules, how a particular machine behaves in cold weather. Tools work from what is recorded; people work from what is known.
+5. **When the output is wrong, who notices, and what does it cost?** Work where errors are expensive and must be caught by a person creates a seat for that person.
+
+A career stream that scores well on three or more of these is resilient in the sense employers care about: the work still needs someone. A stream that scores poorly on all five is not doomed, but it is being reshaped, and the reshaped version is smaller and more senior.
 
 ## Which career streams are set to grow?
 
-Growth is concentrated where AI creates new needs or where human judgment and presence become more valuable, not less:
+Growth concentrates where AI creates new needs, or where human judgment and presence become more valuable rather than less:
 
-- **AI, data, and cybersecurity** — Someone has to build, feed, secure, and govern these systems. Demand here is expanding quickly.
-- **Healthcare and care work** — Ageing populations and irreplaceable human care make this one of the most durable growth areas of the century.
-- **Skilled trades and the green transition** — Electricians, technicians, and construction professionals are essential to electrification, infrastructure, and energy work that cannot be offshored or automated away.
-- **Complex advisory and relationship roles** — Senior finance, legal, and consultative work where trust and accountability are the product.
+- **AI, data, and cybersecurity.** Someone has to build, feed, secure, and govern these systems, and the operational side — keeping models and data pipelines running, controlling access, responding to incidents — is ordinary engineering with a new surface. Our [IT roles](/opportunities/it) cover the engineering side.
+- **Healthcare and care work.** Hands-on clinical care, allied health and clinical support cannot be delivered remotely or by a model: someone has to start the IV, notice the deterioration and take responsibility. See [healthcare opportunities](/opportunities/healthcare).
+- **Skilled trades and the electrification of everything.** Electricians, technicians and construction professionals are essential to infrastructure, energy and building work that has to happen on site, under code, by a licensed person. Explore [construction](/opportunities/construction) and [electrical](/opportunities/electrical) roles.
+- **Complex advisory and relationship work.** Senior finance, tax, legal and consultative roles where trust and accountability are the product, not the paperwork around it — [finance](/opportunities/finance) and [tax and legal](/opportunities/tax-legal) sit here.
+- **Field, plant and logistics roles.** Manufacturing, maintenance and distribution depend on equipment, shifts and physical throughput. See [manufacturing](/opportunities/manufacturing) and [distribution](/opportunities/distribution).
 
 ## Which career streams are most exposed?
 
@@ -1978,7 +1997,12 @@ The most exposed streams are those built primarily on routine information proces
 - Standardised, entry-level analytical and reporting work
 - Repetitive content, data-handling, and tier-one support roles
 
-Again, exposure means transformation first, not extinction. Many of these roles will persist in smaller numbers, reshaped around the exceptions and human touchpoints AI cannot handle.
+Again, exposure means transformation first, not extinction. The more useful exercise is to picture the reshaped version of each:
+
+- **Administrative processing** becomes an assistant role that owns a principal's time, the exceptions and the relationships. The typing goes; the judgment about what matters stays.
+- **Entry-level reporting** becomes analysis that owns the assumptions behind the model rather than the table it produces.
+- **Tier-one support** becomes escalation ownership: fewer people answering the easiest questions, more people authorised to resolve the harder ones.
+- **Routine content** becomes editing, briefing and defending a point of view to an audience.
 
 > Don't pick a career only by how "safe" it looks today. Pick one where adding AI makes you more valuable, not redundant.
 
@@ -1991,15 +2015,35 @@ Across every sector, the same four ingredients raise resilience:
 - **Regulated judgment** — interpreting rules, not just applying them
 - **Creative and strategic problem-solving** on genuinely novel problems
 
-The most future-proof position of all is a resilient role plus AI fluency. A nurse who uses AI documentation well, an electrician who works with smart diagnostics, an accountant who automates the routine and advises on the rest — these are the profiles employers will compete for.
+The most future-proof position of all is a resilient role plus AI fluency. A nurse who uses AI documentation well, an electrician who works with smart diagnostics, an accountant who automates the routine and advises on the rest — these are the profiles employers compete for. Our guide on [how to future-proof your career in the age of AI](/resources/blog/how-to-future-proof-your-career-in-the-age-of-ai) covers the skills side; this page is about the choice of direction.
+
+## The three ways out of an exposed seat
+
+If you are already in a role whose middle is checkable work, there are three moves, and they are not equal:
+
+- **Go up, inside the same function.** Take ownership of the exceptions, the client and the sign-off. This is the cheapest move — your domain knowledge carries over — and it usually means asking for the harder work before you feel ready for it.
+- **Go sideways to the adjacent durable version.** A bookkeeper becomes the person who owns the close; a support agent becomes the person who owns escalations; a marketing coordinator becomes the person who owns the brief and the result. Same industry, different seat.
+- **Go across to a licensed or physical trade.** The most durable work often requires a credential: an apprenticeship, a licence, clinical training. That is a real investment in time and income, and it is the right move for some people and the wrong one for others — but it should be a decision, not a fallback.
+
+What does not work is waiting to see. The reshaped version of an exposed role is more senior than the original, so the people who move first get the seat.
+
+## What to ask an employer before you accept
+
+If you want a role that stays valuable, the interview works both ways. Ask:
+
+- **What will I own in the first ninety days that is mine to decide?** If the answer is a list of tasks, the seat is a task seat.
+- **Who reviews my work, and what do they look for?** A team with a review habit trains people; a team without one consumes them.
+- **How does this team use AI today, and what is it not allowed to touch?** The answer tells you whether you will be supervising tools or competing with them.
+- **What happened to the last person in this role?** Promotion, sideways move, or departure — it predicts your own path more honestly than the job description does.
+- **Is there a training budget or a mentor, and is it real?** Ask what someone used it for last year.
 
 ## How to use this when planning your next move
 
-- **If you are early in your career**, weight your choice toward growing, resilient streams — and build AI fluency from day one.
-- **If you are mid-career in an exposed role**, look for the adjacent, more durable version of your work, and start the reskilling now rather than later.
-- **If you are in a resilient field**, protect your advantage by adopting the tools before they become table stakes.
+- **If you are early in your career**, weight your choice toward resilient streams — and build AI fluency from day one, because it is the multiplier on everything else.
+- **If you are mid-career in an exposed role**, look for the adjacent, more durable version of your work, and start now rather than at the next reorganisation.
+- **If you are in a resilient field**, protect your advantage by adopting the tools before they become table stakes, and by moving toward the judgement work your licence or experience entitles you to.
 
-We cover the practical skills side of this in [how to future-proof your career in the age of AI](/resources/blog/how-to-future-proof-your-career-in-the-age-of-ai). And when you are ready to act, our recruiters place talent across exactly the resilient, growing sectors described here — from [healthcare](/opportunities/healthcare) and the [skilled trades](/opportunities/construction) to [technology](/opportunities/it). [Browse open roles](/opportunities) or [start a conversation](/contact).`,
+When you are ready to act, our recruiters place talent across the sectors described here — from [healthcare](/opportunities/healthcare) and the [skilled trades](/opportunities/construction) to [technology](/opportunities/it). [Browse opportunities by sector](/opportunities) or [start a conversation](/contact) about the version of your work that is growing.`,
   },
   {
     slug: "how-to-future-proof-your-career-in-the-age-of-ai",
@@ -2009,7 +2053,18 @@ We cover the practical skills side of this in [how to future-proof your career i
     category: "Career",
     author: "Aisha Rahman",
     date: "2026-08-07",
-    body: `The phrase "AI-proof job" is a little misleading. Almost every role will be touched by AI in some way. The realistic goal is not to find work AI can never reach — it is to become the kind of professional who gets more valuable as the tools improve. That is entirely achievable, and it comes down to skills and habits more than job titles.
+    body: `The phrase "AI-proof job" is a little misleading. Almost every role will be touched by AI in some way, and the ones that are not tend to be small, physical and badly paid. The realistic goal is not to find work AI can never reach — it is to become the kind of professional who gets more valuable as the tools improve. That is achievable, and it comes down to skills and habits more than job titles: knowing which part of your work is yours to own, learning to supervise the tools rather than compete with them, and being able to show both.
+
+## What "future-proof" actually means
+
+It is worth being concrete, because the phrase gets used loosely. A future-proof position has four observable features:
+
+- **You own something** — an outcome, a client, a system, a signature — that a manager can name without checking your job description.
+- **You use AI as a tool** in your own work, and you can say what you check and why.
+- **You work where accountability sits** — the licence, the escalation, the judgment call, the person the client asks for.
+- **You are learning something transferable** each quarter, not just getting faster at the same task.
+
+If you look at your week and none of those four is true, that is the signal to act — not a forecast about your industry.
 
 ## What skills make you future-proof?
 
@@ -2017,17 +2072,18 @@ The durable advantages fall into two groups: the human skills AI cannot replicat
 
 ### The human skills AI can't replicate
 
-- **Judgment under ambiguity** — deciding well when the data is incomplete and the rules don't quite fit
-- **Communication and persuasion** — turning complex ideas into decisions and trust
-- **Relationship-building** — the human bonds behind every hire, deal, and care outcome
-- **Hands-on expertise** — physical skill in the real, messy world
-- **Ethical accountability** — being the person responsible for the outcome
+- **Judgment under ambiguity** — deciding well when the data is incomplete and the rules don't quite fit. This is what you are paid for at senior level, and it is trained by making decisions and living with them.
+- **Communication and persuasion** — turning complex ideas into decisions and trust. A clear written argument, a good meeting and a short email that gets a decision are still rare and still compound.
+- **Relationship-building** — the human bonds behind every hire, deal, and care outcome. Clients ask for people, not platforms.
+- **Hands-on expertise** — physical skill in the real, messy world, where the conditions change and something has to work at the end of it.
+- **Ethical accountability** — being the person responsible for the outcome. Regulated work requires a named human; so does any work a customer will complain about.
 
 ### The AI-fluency that multiplies them
 
-- Knowing what your field's AI tools can and cannot do
-- Directing them precisely — good prompts, good guardrails, good verification
-- Spotting when the AI is confidently wrong, which is the skill that separates professionals from passengers
+- **Knowing what your field's tools can and cannot do.** Not in general — in your specific work: what a drafting tool gets wrong in your documents, what a summariser loses in your notes, what a coding assistant will confidently invent.
+- **Directing them precisely** — good briefs, good guardrails, good verification. The skill is in the specification and the check, not in the prompt phrase everyone copies.
+- **Spotting when the output is confidently wrong.** This is the skill that separates professionals from passengers. In every job it looks the same: you check the figure, the citation, the edge case, the line that would fail in production, and you can say how you checked.
+- **Keeping a record of what you verified.** If you cannot say what you checked, you cannot claim the judgment.
 
 > The winners won't be the people who avoid AI or the people who blindly trust it. They'll be the people who supervise it well.
 
@@ -2035,20 +2091,53 @@ The durable advantages fall into two groups: the human skills AI cannot replicat
 
 Skills open the door; habits keep you in the room.
 
-- **Treat learning as continuous** — the half-life of a specific tool is short; the habit of learning is permanent.
-- **Adopt tools early in your own work** — hands-on fluency beats theoretical awareness every time.
-- **Move toward the harder problems** — volunteer for the ambiguous, high-stakes work AI cannot own.
-- **Build a visible track record** — quantified wins and a strong professional profile travel with you.
+- **Treat learning as continuous.** The half-life of a specific tool is short; the habit of learning is permanent. A small amount every week beats a course once a year.
+- **Adopt tools early in your own work.** Hands-on fluency beats theoretical awareness every time, and it is the only kind you can talk about credibly in an interview.
+- **Move toward the harder problems.** Volunteer for the ambiguous, high-stakes work that needs a person. That is where the accountability and the pay sit.
+- **Build a visible track record.** Keep a short record of what you changed and what happened — not quantified wins you cannot evidence, but specifics: the process you fixed, the account you kept, the error you caught.
+- **Keep your network warm.** Most durable moves happen through people who already know your work. A recruiter you spoke to last year is part of that network.
+
+## A ninety-day plan that actually changes something
+
+Advice about "building AI fluency" only works if it becomes a few concrete actions. Ninety days is enough to change how you are seen in your current role.
+
+**Days 1–30: audit your own work.** Write down the tasks in your week and mark each one as checkable (a tool could draft it and someone could verify it against a description) or judgement (the answer depends on context, a person or a physical world). The checkable list is what you should be delegating; the judgement list is what you should be marketing. Take the one checkable task that eats most of your time and try a tool on it — carefully, on work that is not confidential or regulated unless your employer has said otherwise.
+
+**Days 31–60: build one piece of evidence.** Choose something small you can finish: a short write-up of a process you improved, a working sample, a certification, a completed internal project. The point is to have one thing you can point to and describe in three sentences — what the problem was, what you did, what changed.
+
+**Days 61–90: make it visible.** Put it on your profile and in your CV. Tell your manager what you have taken on. Ask for the harder work explicitly: "I have freed up two hours a week on the report pack; I would like to own the variance explanation for the next close." That sentence is how seats change.
+
+## How to show it — without overclaiming
+
+Employers are rightly sceptical of "AI skills" on a CV. What reads as credible is specific and modest:
+
+- **Describe the task, not the tool.** "Automated the monthly report assembly and now own the variance commentary" tells an employer what you can do; "proficient in AI" tells them nothing.
+- **Say what you checked.** One line on how you verified output is worth more than a list of product names.
+- **Bring a sample to the interview** if you can, redacted.
+- **Be honest about what you have not done.** A candidate who says "I have used it for drafting, not for anything regulated" is more credible than one who claims everything.
+
+If a role you want involves AI governance or review, read our guide to [AI in recruitment](/resources/blog/ai-in-recruitment-what-employers-should-know) — it sets out what employers have to be able to answer about screening tools, which is the same question you will be asked from the other side of the desk.
 
 ## Should you change fields or deepen your current one?
 
-For most people, the answer is deepen and adapt, not abandon. If your field is resilient — healthcare, skilled trades, regulated finance and law, complex engineering — the smart move is to add AI fluency and rise into the higher-judgment work. If your role is highly exposed, look first for the adjacent, more durable version of what you already do; your existing domain knowledge is an asset worth keeping.
+For most people, the answer is deepen and adapt, not abandon. If your field is resilient — healthcare, skilled trades, regulated finance and law, complex engineering — the smart move is to add AI fluency and rise into the higher-judgment work. Your licence, your domain knowledge and your client relationships are assets that do not transfer cheaply to a new field.
 
-If you are unsure which category you are in, our guide to [careers most and least exposed to AI](/resources/blog/careers-most-and-least-exposed-to-ai) is a good place to start.
+If your role is highly exposed, look first for the adjacent, more durable version of what you already do, and only then consider retraining into something licensed or physical. That is a bigger investment — an apprenticeship or a credential takes time and often a pay cut — and it is the right call for some people. What matters is deciding deliberately rather than drifting. Our guide to [the careers most and least exposed to AI](/resources/blog/careers-most-and-least-exposed-to-ai) sets out the five questions to apply to any path.
+
+## Choose the employer, not just the job
+
+The same title at two employers can be two different futures. Ask in the interview:
+
+- What will I own in the first ninety days that is mine to decide?
+- Who reviews my work, and what do they look for?
+- How does the team use AI today, and what is it not allowed to touch?
+- What happened to the last person in this role?
+
+A team that invests in review and training turns a junior seat into a career; a team that does not consumes people. That has always been true, and AI has made the difference sharper.
 
 ## Make your next move a deliberate one
 
-Future-proofing is not a one-time decision; it is a direction. Choose roles and employers that invest in their people, keep building both your human edge and your AI fluency, and revisit the plan every year. When you are ready to take a concrete step, our specialist recruiters can match you to employers who value exactly this kind of adaptable, forward-looking talent. [Browse current opportunities](/opportunities) or [talk to a recruiter](/contact) about your next move.`,
+Future-proofing is not a one-time decision; it is a direction. Choose roles and employers that invest in their people, keep building both your human edge and your AI fluency, and revisit the plan once a year — what you own, what you use, who reviews it, what you learned. When you are ready to take a concrete step, our specialist recruiters can match you to employers who value exactly this kind of adaptable, forward-looking talent. [Browse opportunities](/opportunities) or [talk to a recruiter](/contact) about your next move.`,
   },
   {
     slug: "ai-in-recruitment-what-employers-should-know",
